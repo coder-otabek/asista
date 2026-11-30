@@ -1,0 +1,6 @@
+// ASISTA native Android ilovasi (WebView qobigʻi): Teacher va Student — bitta loyihadan, ikki flavor
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.9.1' }
+}
+allprojects { repositories { google(); mavenCentral() } }

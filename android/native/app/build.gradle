@@ -1,0 +1,46 @@
+plugins { id 'com.android.application' }
+
+// Server manzili: domen ulanganda faqat shu qatorni oʻzgartiring
+def HOST = 'unevilly-nonparochial-celestina.ngrok-free.dev'
+
+android {
+    namespace 'uz.asista.app'
+    compileSdk 36
+    defaultConfig {
+        minSdk 24
+        targetSdk 36
+        versionCode 12
+        versionName '2.2.0'
+        buildConfigField 'String', 'HOST', "\"${HOST}\""
+    }
+    buildFeatures { buildConfig true }
+    flavorDimensions 'role'
+    productFlavors {
+        teacher {
+            dimension 'role'
+            applicationId 'uz.asista.teacher'
+            resValue 'string', 'app_name', 'ASISTA Teacher'
+            buildConfigField 'String', 'START_PATH', '"/asista/?app=teacher"'
+            buildConfigField 'String', 'ROLE', '"teacher"'
+        }
+        student {
+            dimension 'role'
+            applicationId 'uz.asista.student'
+            resValue 'string', 'app_name', 'ASISTA Student'
+            buildConfigField 'String', 'START_PATH', '"/asista/l/?app=student"'
+            buildConfigField 'String', 'ROLE', '"student"'
+        }
+    }
+    signingConfigs {
+        release {
+            storeFile file('/opt/asista/android/keys/asista-release.keystore')
+            storePassword System.getenv('ASISTA_KS_PASS')
+            keyAlias 'asista'
+            keyPassword System.getenv('ASISTA_KS_PASS')
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

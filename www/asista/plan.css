@@ -1,0 +1,78 @@
+/* Dars eslatkichi (faqat oʻqituvchi) */
+.rcol{position:sticky;top:0;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 220px);max-height:calc(100dvh - 220px);min-height:0}
+.rcol>.ear{position:static;max-height:none;flex:1 1 auto;min-height:150px}
+.plan{flex:0 1 auto;max-height:calc((100dvh - 220px)*.62);min-height:0;overflow-y:auto;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;
+  border:1px solid color-mix(in srgb,var(--acc) 22%,transparent)}
+.plan:empty{display:none}
+.plh{display:flex;align-items:center;gap:6px}
+.plh h3{margin:0;flex:1;font-size:14px;font-weight:700;line-height:1.25}.plh small{font-weight:500;color:var(--mut)}
+.plb{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--mut);flex:none}.plb:hover{background:var(--fill);color:var(--acc)}
+.plb svg,.pic svg,.pok{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#plx[aria-pressed=true]{color:var(--acc)}
+.plan.shut{gap:0;padding-bottom:14px}
+.plm{margin:0;font-size:12.5px;color:var(--mut)}
+.plo{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;position:relative}
+.plo li{position:relative;padding-left:24px}
+.plo li::before{content:"";position:absolute;left:5px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--mut);opacity:.6;z-index:1}
+.plo li::after{content:"";position:absolute;left:9px;top:50%;width:2px;height:calc(100% + 8px);background:var(--line)}
+.plo li:last-child::after{display:none}
+.plo li.done::before,.plo li.cur::before{background:var(--ok);opacity:1}
+.plo li.done::after{background:var(--ok)}
+.plo li.cur::before{box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 25%,transparent),0 0 12px var(--ok)}
+.pst{width:100%;display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;background:var(--raise);border:1px solid var(--line);text-align:left;font-weight:600;font-size:14px;transition:background .2s,border-color .2s,transform .15s}
+.pst:hover{border-color:color-mix(in srgb,var(--acc) 45%,transparent)}.pst:active{transform:scale(.98)}
+.pic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--fill);color:var(--acc);flex:none}
+.pnm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pmn,.ptm{font:600 11.5px var(--mono);color:var(--mut);flex:none;font-variant-numeric:tabular-nums}
+.ptm.over{color:var(--warn)}
+.plo li.cur .pst{background:color-mix(in srgb,var(--ok) 14%,var(--surface));border-color:color-mix(in srgb,var(--ok) 70%,transparent);box-shadow:0 0 18px -6px var(--ok)}
+.plo li.cur .pic{background:color-mix(in srgb,var(--ok) 22%,transparent);color:var(--ok)}
+.plo li.done .pst{opacity:.72}.plo li.done .pic,.pok{color:var(--ok)}
+.pnx{align-self:stretch}
+.pnx.nudge{animation:plN 1.6s ease-in-out infinite}
+@keyframes plN{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 30%,transparent)}}
+#plt{border-radius:12px;resize:vertical;font:13px/1.5 var(--ui);width:100%;min-height:110px}
+.plr{display:flex;gap:6px;flex-wrap:wrap}
+body.pj .plan{display:none!important}
+@media (max-width:1180px){
+  .rcol{display:contents}
+  .plan{order:-1;max-height:none}
+  .plo{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:2px;scrollbar-width:none}
+  .plo li{padding-left:0;flex:none}.plo li::before,.plo li::after{display:none}
+  .pst{padding:7px 10px;font-size:13px}.pnm{max-width:150px}
+  .plh h3{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.pnx.nudge{animation:none}}
+/* tor doskada boʻsh doska yozuvlari sigʻsin (keng ekranda ham doska tor boʻlishi mumkin) */
+.board:not(.mini){container-type:inline-size}
+body:not(.pj):not(.spj) .board .hint .big{font-size:clamp(34px,11cqi,92px)}
+@container (max-width:900px){.board[data-skin=gologramma] #hint{padding:30px 10px!important}.board[data-skin=gologramma] #hint::before,.board[data-skin=gologramma] .hart{display:none!important}}
+.rcol>.ear{overflow:hidden}.rcol>.ear .tr{min-height:48px}
+@media (max-height:820px){.rcol .ear .hintline{display:none}}
+/* eslatkich: bosqich izohi */
+.psay{margin:6px 2px 0;font-size:12.5px;line-height:1.4;color:var(--mut)}.psay em{font-style:normal;color:var(--ok);font-weight:600;white-space:nowrap}
+@media (max-width:1180px){.psay{display:none}}
+/* tayyorlangan darslar */
+#plw{margin-bottom:22px}
+.plw-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.plw-h h2,.plw-s{margin:0;font-size:18px}
+.plw-s{margin:24px 0 10px}
+.plc{cursor:default}.plc:hover{transform:none}
+.plw-e{padding:22px}
+.npf{display:flex;flex-direction:column;gap:12px}.npf label>span,.npl{display:block;font-size:13px;font-weight:600;margin:0 0 5px}
+.npf .inp{width:100%}.npf textarea.inp{border-radius:14px;resize:vertical;font:14px/1.5 var(--ui)}
+.npm{display:flex;flex-direction:column;gap:2px;margin-top:8px;max-height:170px;overflow-y:auto}
+.npf .err{color:var(--bad);margin:0;font-size:13px}.npf .err:empty{display:none}
+.pv-t{font-size:22px;font-weight:800;width:100%;margin-top:4px;border-radius:12px}
+.pv-acts{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+.pv-s{border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:12px;background:var(--raise)}
+.pv-sh{display:flex;align-items:center;gap:8px}.pv-sh>b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accsoft);color:var(--acc);flex:none}
+.pv-sh .inp{flex:1;font-weight:600}.pv-sh .pv-m{flex:0 0 76px}
+.pv-say{width:100%;margin-top:8px;border-radius:12px;resize:vertical;font:13px/1.45 var(--ui)}
+.pv-b{margin:10px 0 0!important}
+.pv-c{position:relative;min-width:0}.pv-c>.vc{height:100%}
+.pv-x{position:absolute;top:2px;right:2px;width:26px;height:26px;border-radius:50%;background:color-mix(in srgb,var(--bad) 16%,var(--surface));color:var(--bad);font:700 12px var(--ui);z-index:2}
+.pv-h{font-size:15px;margin:18px 0 6px}
+.hplans{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:18px;font-family:var(--ui)}
+.hplans>span{font-size:13px;opacity:.7;width:100%}
+.hplans .chip{font-size:15px}
+body.pj .hplans{display:none}

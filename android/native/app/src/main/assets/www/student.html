@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="/asista/i18n.js?v=7"></script>
+<title>ASISTA dars</title>
+<meta name="description" content="ASISTA: dars konspekti, doska va mini-test talabalar uchun.">
+<link rel="manifest" href="/asista/manifest-student.webmanifest"><script src="/asista/pwa.js?v=13"></script><meta name="theme-color" content="#1463ff"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="ASISTA"><link rel="apple-touch-icon" href="/asista/icon-180.png">
+<link rel="icon" href="/asista/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/asista/style.css?v=60">
+<style>
+.shead{padding:26px 28px;margin-bottom:16px}
+.shead h1{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.08;margin:6px 0 8px}
+.sec{margin-top:16px}
+.sec>h2{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}
+.summary{font-size:17px;line-height:1.6;max-width:68ch;margin:0}
+.q{padding:14px 0;border-bottom:1px solid var(--line)}.q:last-of-type{border:0}
+.q b{display:block;margin-bottom:4px}
+.q .opt.sel{background:var(--accsoft);color:var(--acc);font-weight:600}
+.score{font-family:var(--mono);font-size:44px;font-weight:600;letter-spacing:-.04em}
+.lines{display:flex;flex-direction:column;gap:6px;max-height:150px;overflow-y:auto}
+.lines p{margin:0;padding:8px 12px;border-radius:12px 12px 12px 4px;background:var(--raise);font-size:14px;animation:in .3s}
+.codein{font-family:var(--mono);font-size:28px;padding:8px 14px;letter-spacing:.2em;text-transform:uppercase;text-align:center;width:100%;max-width:260px}
+.livepill.ok::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:pu 1.3s infinite}
+.askbar .inp{background:var(--raise)}
+#lost.on{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.cfb{margin-left:auto;font-family:var(--ui);font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;color:var(--wb-ink);border:1.5px solid var(--wb-line);background:none}
+.cfb.on{color:var(--wb-red);border-color:var(--wb-red)}
+.pq{display:block;font-size:19px;margin-bottom:4px}
+.opt .pc{float:right;font-family:var(--mono);font-weight:600}
+#pollbox{border:2px solid var(--acc)}
+.lc.mine{color:inherit;text-decoration:none}.lc.mine h2{font-size:18px;margin:10px 0 4px}.chip.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}.chip.warn{background:color-mix(in srgb,var(--warn) 15%,transparent);color:var(--warn)}
+.sh{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:22px 0 12px}
+#bm svg{flex:none}#bm.rec{background:color-mix(in srgb,var(--bad) 16%,var(--surface));color:var(--bad);box-shadow:none}
+#bm.rec::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--bad);animation:pu 1s infinite}
+.note-c{margin-bottom:14px;display:flex;flex-direction:column;gap:10px}.nt{margin:2px 0 0;font-size:18px}
+.note-c .board.mini{margin:4px 6px 4px}
+.aud-p{display:flex;flex-direction:column;gap:6px}.aud-p audio{width:100%}
+.lines-d summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--mut)}.lines-d p{margin:6px 0 0;padding:8px 12px;border-radius:12px;background:var(--raise);font-size:14px}
+.thread{display:flex;flex-direction:column;gap:6px}
+.bub{max-width:85%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.45}.bub b{display:block;font-size:12px;margin-bottom:2px;opacity:.75}
+.bub.me{align-self:flex-end;background:var(--accsoft);border-bottom-right-radius:4px}.bub.them{align-self:flex-start;background:color-mix(in srgb,var(--ok) 13%,var(--raise));border-bottom-left-radius:4px}
+.bub.wait{align-self:flex-start;color:var(--mut);background:var(--raise)}
+.askn{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}.askn textarea{flex:1;min-width:200px;border-radius:14px;resize:vertical;font:inherit}
+.spj-bar{display:none}
+/* ---- talaba: katta ekran (monitordek yotiq) ---- */
+body.spj{overflow:hidden;position:fixed;inset:0;width:100%}
+body.spj .side,body.spj .top,body.spj .shead,body.spj #lsec,body.spj #pollbox,body.spj #done,body.spj #namebox,body.spj #retry,body.spj .askbar{display:none!important}
+body.spj #lstage{position:fixed;inset:0;z-index:60;margin:0;background:var(--wb-bg)}
+body.spj #lb{position:absolute;inset:0;min-height:0;height:100%;margin:0;border-radius:0;overflow-y:auto;overflow-x:hidden;
+  box-shadow:inset 0 0 0 6px var(--wb-frame);padding:calc(14px + env(safe-area-inset-top,0px)) calc(22px + env(safe-area-inset-right,0px)) 70px calc(22px + env(safe-area-inset-left,0px));
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 26px}
+body.spj .wbt{font-size:clamp(28px,4.6vmax,64px)}
+body.spj #lb .vc>b{font-size:clamp(20px,3.1vmax,46px)}
+body.spj #lb .vc>p,body.spj #lb .note,body.spj #lb .stp,body.spj #lb .cmp ul{font-size:clamp(15px,2.2vmax,32px)}
+body.spj #lb .tbl{font-size:clamp(14px,2vmax,28px)}body.spj #lb .fml{font-size:clamp(22px,3.2vmax,48px)}
+body.spj #lb .vc svg{max-height:70vmin}
+body.spj #lb .cfb{display:none}
+body.spj .spj-bar{display:flex;position:absolute;right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:3;gap:6px;align-items:center;padding:5px;border-radius:99px;
+  background:color-mix(in srgb,var(--surface) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 26px -8px rgba(0,0,0,.4),0 0 0 1px var(--line)}
+body.spj .spj-bar .ib{width:34px;height:34px}
+#spjbm.rec{background:color-mix(in srgb,var(--bad) 16%,var(--surface));color:var(--bad)}
+/* telefon tik ushlangan, aylanish yoʻq: butun sahnani 90° buramiz */
+body.spj.rot #lstage{inset:auto;top:0;left:100vw;width:100vh;height:100vw;transform-origin:top left;transform:rotate(90deg)}
+/* burilganda telefon "tepasi" (soat, chuqurcha) oʻng tomonda qoladi — oʻsha tomonga chekka */
+body.spj.rot #lb{padding:calc(16px + env(safe-area-inset-left,0px)) calc(20px + env(safe-area-inset-bottom,0px)) 64px calc(20px + max(env(safe-area-inset-top,0px),28px))}
+body.spj #lstage{touch-action:pan-y;will-change:transform}
+body.spj.rot #lstage{touch-action:pan-x}
+body.spj #lstage::after{content:"";position:absolute;left:50%;top:6px;width:44px;height:5px;margin-left:-22px;border-radius:9px;background:var(--wb-ink);opacity:.18;z-index:4;pointer-events:none}
+#spjon span{white-space:nowrap}
+/* telefonda efir sahifasi ixchamroq */
+@media (max-width:560px){.shead{padding:16px 16px}.shead h1{font-size:24px;margin:2px 0 4px}#spjon{padding:9px 12px}#spjon span{display:none}
+  #lstage .board{padding:20px 16px;gap:14px}#lstage .board .vc>b{font-size:26px}#lstage .board .vc>p{font-size:21px}#lstage .wbt{font-size:38px}#lstage .note{font-size:21px}}
+.hello{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 14px}.hello h1{margin:2px 0 0;font-size:28px;letter-spacing:-.03em}
+.joinc{max-width:520px;margin:0 auto 10px;display:flex;flex-direction:column;gap:14px;padding:18px}
+.scan-btn{display:flex;align-items:center;gap:14px;width:100%;padding:18px;border-radius:20px;text-align:left;color:#fff;background:linear-gradient(150deg,var(--acc),var(--acc-2));box-shadow:0 14px 30px -14px color-mix(in srgb,var(--acc) 80%,transparent);transition:transform .2s}
+.scan-btn:active{transform:scale(.98)}.scan-btn svg{flex:none;animation:pgFloat 2.6s ease-in-out infinite}
+.scan-btn b{display:block;font-size:18px}.scan-btn small{display:block;opacity:.85;font-size:13px}
+.scanner{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:1/1;max-height:70vh}
+.scanner video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.scan-frame{position:absolute;inset:14%;border-radius:22px;box-shadow:0 0 0 999px rgba(0,0,0,.45);pointer-events:none}
+.scan-frame::before{content:"";position:absolute;inset:0;border-radius:inherit;border:3px solid rgba(255,255,255,.9);-webkit-mask:linear-gradient(#000 0 0) top/100% 22% no-repeat,linear-gradient(#000 0 0) bottom/100% 22% no-repeat;mask:linear-gradient(#000 0 0) top/100% 22% no-repeat,linear-gradient(#000 0 0) bottom/100% 22% no-repeat}
+.scan-frame{overflow:hidden}
+/* chiziq faqat transform bilan harakatlanadi — GPU da, QR tahlili asosiy oqimni band qilsa ham silliq */
+.scan-frame i{position:absolute;left:6%;right:6%;top:4%;height:92%;pointer-events:none;will-change:transform;animation:scanLine 2.4s cubic-bezier(.45,.05,.55,.95) infinite alternate}
+.scan-frame i::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+/* iz bayroqdek chiziq ortidan: pastga tushganda tepada, tepaga chiqqanda pastda; tezlikka qarab choʻziladi */
+.scan-frame i::after{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1.5px);height:56px;transform-origin:50% 100%;will-change:transform;
+  background:linear-gradient(to top,color-mix(in srgb,var(--acc) 55%,transparent),transparent);
+  animation:scanTrail 4.8s linear infinite}
+@keyframes scanLine{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,100%,0)}}
+@keyframes scanTrail{0%{transform:scaleY(.1);animation-timing-function:ease-out}25%{transform:scaleY(1);animation-timing-function:ease-in}49.99%{transform:scaleY(.1)}
+  50%{transform:scaleY(-.1);animation-timing-function:ease-out}75%{transform:scaleY(-1);animation-timing-function:ease-in}100%{transform:scaleY(-.1)}}
+@media (prefers-reduced-motion:reduce){.scan-frame i{animation-duration:5s}}
+.scan-x{position:absolute;top:10px;right:10px;background:rgba(255,255,255,.9);color:#111}
+.scan-hint{position:absolute;left:0;right:0;bottom:10px;margin:0;text-align:center;color:#fff;font-weight:600;font-size:14px;text-shadow:0 1px 4px #000}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:13px}.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.joinc .codein{max-width:none;flex:1;min-width:0;font-size:24px;padding:10px 14px}
+body.need-join #lstage,body.need-join .askbar,body.need-join #lsec,body.need-join #pollbox,body.need-join #done,body.need-join #spjon{display:none!important}
+.join-gate{text-align:center;max-width:520px;margin:16px auto;padding:28px 22px;border:2px solid var(--acc)}
+.join-gate h2{font-size:22px!important;letter-spacing:-.02em;text-transform:none!important;color:var(--fg)!important;margin:10px 0 6px!important}
+.jg-ico{width:60px;height:60px;margin:0 auto;border-radius:18px;display:grid;place-items:center;background:var(--accsoft);color:var(--acc);animation:pgFloat 2.6s ease-in-out infinite}
+.askbar{position:sticky;bottom:12px;z-index:30;margin:18px auto 0;width:min(760px,100%);display:grid;grid-template-columns:auto auto auto minmax(0,1fr);gap:8px;align-items:center;padding:8px;border-radius:24px;
+  background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 40px -10px rgba(0,0,0,.35),0 0 0 1px var(--line)}
+.askbar form{display:flex;gap:8px;min-width:0}.askbar .inp{background:var(--raise);min-width:0;flex:1}
+@media (max-width:640px){.askbar{grid-template-columns:1fr 1fr auto;bottom:8px}.askbar form{grid-column:1/-1}.askbar #bm,.askbar #lost{width:100%;justify-content:center}.askbar #hand .hl{display:none}}
+#hand.on{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+#s-room{padding-bottom:24px}
+.st .screens>.screen{max-width:1040px;margin:0 auto}
+.st .brand small{color:var(--acc)}
+.hello{margin:2px 0 14px}.hello h2{margin:2px 0 0;font-size:26px;letter-spacing:-.03em}
+.leave-ov{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:16px;background:rgba(5,10,20,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:in .2s}
+.leave-card{width:100%;max-width:400px;background:var(--surface);border-radius:26px;padding:26px 22px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:in .3s cubic-bezier(.3,1.4,.5,1)}
+.leave-card h2{font-size:21px;margin:12px 0 6px}.leave-card p{margin:0 0 18px;line-height:1.5}
+#lstage{position:relative}
+.spj-open{position:absolute;top:14px;right:14px;z-index:6;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:99px;font-weight:700;font-size:13px;
+  color:var(--wb-ink);background:color-mix(in srgb,var(--wb-bg) 80%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 14px -4px rgba(0,0,0,.25),0 0 0 1px var(--wb-line);transition:transform .2s}
+.spj-open:hover{transform:scale(1.05)}.spj-open:active{transform:scale(.95)}
+@media (max-width:560px){.spj-open span{display:none}.spj-open{padding:9px}}
+body.spj .spj-open{display:none}
+#pollbox.poll-done{border-color:var(--ok)}
+#pollbox.poll-out{animation:pollOut .45s ease forwards}
+@keyframes pollOut{to{opacity:0;transform:translateY(-12px) scale(.97)}}
+body.spj #lb.fitting{inset:0 auto auto 0;overflow:hidden;box-sizing:border-box;align-content:start}
+@media print{.noprint{display:none!important}body.st{background:#fff}.card,.board{box-shadow:none!important}.board{border:2px solid #ccd}.vc header .btn{display:none}*{animation:none!important}.ln{stroke-dashoffset:0!important}}
+</style>
+<link rel="preload" href="/asista/logo.png" as="image">
+</head>
+<body class="st"><div class="safe-top" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="rough2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter></defs></svg>
+<div class="app">
+<aside class="side noprint">
+  <button class="brand" id="home" title="Asosiy oyna"><img src="/asista/logo.png" alt=""><div><b>ASISTA</b><small>Talaba</small></div></button>
+  <button class="nav" data-go="join"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M8 12h8"/></svg><span class="nl"><span class="nl-l">Darsga qoʻshilish</span><span class="nl-s">Skaner</span></span></button>
+  <button class="nav" data-go="groups"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.7-4 12.3-4 13 0"/><path d="M16 4.5a3.5 3.5 0 010 7M18.5 14c2 .7 3 2.6 3 5"/></svg><span class="nl">Guruhlarim</span></button>
+  <button class="nav" data-go="chat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg><span class="nl">Xabarlar</span><span class="nbadge" id="mbadge" hidden></span></button>
+  <button class="nav" data-go="my"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14h8"/></svg><span class="nl">Darslarim</span></button>
+  <button class="nav" data-go="saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="nl"><span class="nl-l">Saqlanganlar</span><span class="nl-s">Saqlangan</span></span><span class="nbadge" id="sbadge" hidden></span></button>
+  <button class="nav" data-go="prof"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span class="nl">Profil</span></button>
+  <button class="who" id="who"><div class="av" id="wav">?</div><div style="min-width:0"><b id="whoName">Mehmon</b><small id="whoRole">Talaba</small></div></button>
+</aside>
+<main>
+  <header class="top noprint"><div class="tt"><p class="eyebrow" id="crumb">Talaba</p><h1 id="ttl">Darsga qoʻshilish</h1></div><span id="pill"></span>
+    <button class="ib bell" id="bellBtn" aria-label="Bildirishnomalar" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg><span class="bcount" hidden></span></button>
+    <button class="ib" id="theme" aria-label="Kun / tun"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14A8 8 0 0110 4a8 8 0 1010 10z"/></svg></button></header>
+  <div class="screens">
+    <section class="screen" id="s-join"></section>
+    <section class="screen" id="s-groups"><div id="sgr"><div class="spin"></div></div></section>
+    <section class="screen" id="s-chat"><div id="chatbox"></div></section>
+    <section class="screen" id="s-my"><div id="my"><div class="spin"></div></div></section>
+    <section class="screen" id="s-saved"><div id="notes"><div class="spin"></div></div></section>
+    <section class="screen" id="s-prof"></section>
+    <section class="screen" id="s-room"><div id="root"><div class="spin"></div></div></section>
+  </div>
+</main></div>
+<div id="toast" role="status"></div>
+<div class="bell-panel" id="bellPanel" hidden></div>
+<script src="/asista/board.js?v=9a"></script>
+<script src="/asista/fx.js?v=6"></script>
+<script src="/asista/account.js?v=18"></script>
+<script src="/asista/student.js?v=41"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/asista/sw.js",{scope:"/asista/"}).catch(()=>{})</script>
+</body>
+</html>

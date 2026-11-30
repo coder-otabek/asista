@@ -1,0 +1,366 @@
+{
+ "Skaner": {
+  "ru": "Сканер",
+  "en": "Scan"
+ },
+ "Saqlangan": {
+  "ru": "Сохр.",
+  "en": "Saved"
+ },
+ "Tahrirlash": {
+  "ru": "Изменить",
+  "en": "Edit"
+ },
+ "Qizil boʻr": {
+  "ru": "Красный мел",
+  "en": "Red chalk"
+ },
+ "Til": {
+  "ru": "Язык",
+  "en": "Language"
+ },
+ "Ilova tili": {
+  "ru": "Язык приложения",
+  "en": "App language"
+ },
+ "Talab": null,
+ "Dilshod Karimov": null,
+ "Alisher Navoiy": null,
+ "Iqtisodiyot kafedrasi": null,
+ "mikrofon,": {
+  "ru": "микрофон,",
+  "en": "microphone,"
+ },
+ "proyektor.": {
+  "ru": "проектор.",
+  "en": "projector."
+ },
+ "oxirgi": {
+  "ru": "последние",
+  "en": "last"
+ },
+ "hafta": {
+  "ru": "нед.",
+  "en": "weeks"
+ },
+ "daq": {
+  "ru": "мин",
+  "en": "min"
+ },
+ "ism@gmail.com": {
+  "ru": "name@gmail.com",
+  "en": "name@gmail.com"
+ },
+ "Efir": {
+  "ru": "Эфир",
+  "en": "Live"
+ },
+ "Darslar": {
+  "ru": "Уроки",
+  "en": "Lessons"
+ },
+ "Baza": {
+  "ru": "База",
+  "en": "Library"
+ },
+ "Panel": {
+  "ru": "Панель",
+  "en": "Panel"
+ },
+ "Xabarlar": {
+  "ru": "Чаты",
+  "en": "Chats"
+ },
+ "Guruhlar": {
+  "ru": "Группы",
+  "en": "Groups"
+ },
+ "Profil": {
+  "ru": "Профиль",
+  "en": "Profile"
+ },
+ "Xabar yozish": {
+  "ru": "Написать",
+  "en": "Send message"
+ },
+ "akkauntsiz": {
+  "ru": "без аккаунта",
+  "en": "no account"
+ },
+ "Fanlar": {
+  "ru": "Предметы",
+  "en": "Subjects"
+ },
+ "Yopish": {
+  "ru": "Закрыть",
+  "en": "Close"
+ },
+ "Efir boshqa oynada davom etmoqda": {
+  "ru": "Эфир продолжается в другом окне",
+  "en": "The live class continues in another window"
+ },
+ "Efir yakunlangan": {
+  "ru": "Эфир завершён",
+  "en": "The live class has ended"
+ },
+ "Efir davom etmoqda": {
+  "ru": "Эфир продолжается",
+  "en": "The live class continues"
+ },
+ "Ochiq efiringiz davom ettirildi": {
+  "ru": "Ваш открытый эфир продолжен",
+  "en": "Your open live class was resumed"
+ },
+ "Jonli efiringiz ochiq": {
+  "ru": "Ваш эфир открыт",
+  "en": "Your live class is open"
+ },
+ "Shu yerda davom ettirish": {
+  "ru": "Продолжить здесь",
+  "en": "Continue here"
+ },
+ "Internet yoʻq: efir aloqa tiklanganda yakunlanadi": {
+  "ru": "Нет интернета: эфир завершится, когда связь восстановится",
+  "en": "No internet: the live class will end once the connection is back"
+ },
+ "Server bilan aloqa yoʻq. Qayta urinib koʻring": {
+  "ru": "Нет связи с сервером. Попробуйте ещё раз",
+  "en": "No connection to the server. Try again"
+ },
+ "Qayta yuborish": {
+  "ru": "Отправить снова",
+  "en": "Send again"
+ },
+ "Masalan: Fotosintez qaysi darsda tushuntirilgan?": {
+  "ru": "Например: на каком занятии объяснялся фотосинтез?",
+  "en": "E.g. which lesson explained photosynthesis?"
+ },
+ "Fotosintez qaysi darsda tushuntirilgan?": {
+  "ru": "На каком занятии объяснялся фотосинтез?",
+  "en": "Which lesson explained photosynthesis?"
+ },
+ "Nyuton qonunlari haqida dars": {
+  "ru": "Занятие о законах Ньютона",
+  "en": "Lesson on Newton's laws"
+ },
+ "Amir Temur davri mavzusi": {
+  "ru": "Тема эпохи Амира Темура",
+  "en": "The Amir Temur era"
+ },
+ "Doska koʻrinishi": {
+  "ru": "Вид доски",
+  "en": "Board layout"
+ },
+ "Tanlaganingiz talabalar ekranida ham shunday chiqadi.": {
+  "ru": "Ваш выбор увидят и студенты.",
+  "en": "Students will see the same layout."
+ },
+ "Kartochkalar joylashuvi": {
+  "ru": "Расположение карточек",
+  "en": "Card arrangement"
+ },
+ "Oddiy doska": {
+  "ru": "Обычная доска",
+  "en": "Standard board"
+ },
+ "Gologramma": {
+  "ru": "Голограмма",
+  "en": "Hologram"
+ },
+ "Boʻr doska": {
+  "ru": "Меловая доска",
+  "en": "Chalkboard"
+ },
+ "Daftar": {
+  "ru": "Тетрадь",
+  "en": "Notebook"
+ },
+ "Toza ekran": {
+  "ru": "Чистый экран",
+  "en": "Clean screen"
+ },
+ "Bitta ustun": {
+  "ru": "Один столбец",
+  "en": "One column"
+ },
+ "Ikki ustun": {
+  "ru": "Два столбца",
+  "en": "Two columns"
+ },
+ "Uch ustun": {
+  "ru": "Три столбца",
+  "en": "Three columns"
+ },
+ "Oxirgisi katta": {
+  "ru": "Последняя крупно",
+  "en": "Latest large"
+ },
+ "Konspekt yonda": {
+  "ru": "Конспект сбоку",
+  "en": "Notes on the side"
+ },
+ "Avto": {
+  "ru": "Авто",
+  "en": "Auto"
+ },
+ "Dars eslatkichi": {
+  "ru": "Шпаргалка урока",
+  "en": "Lesson guide"
+ },
+ "(Ustoz uchun)": {
+  "ru": "(для учителя)",
+  "en": "(teacher only)"
+ },
+ "Har qatorga bitta bosqich, oxiriga daqiqasini yozing.": {
+  "ru": "Один этап в строке, в конце — минуты.",
+  "en": "One step per line, minutes at the end."
+ },
+ "AI tuzsin": {
+  "ru": "Составит ИИ",
+  "en": "Let AI plan"
+ },
+ "Bekor": {
+  "ru": "Отмена",
+  "en": "Cancel"
+ },
+ "Keyingi bosqich": {
+  "ru": "Следующий этап",
+  "en": "Next step"
+ },
+ "Yakunlash": {
+  "ru": "Завершить",
+  "en": "Finish"
+ },
+ "Reja bajarildi ✓": {
+  "ru": "План выполнен ✓",
+  "en": "Plan done ✓"
+ },
+ "Yashirish": {
+  "ru": "Скрыть",
+  "en": "Hide"
+ },
+ "Koʻrsatish": {
+  "ru": "Показать",
+  "en": "Show"
+ },
+ "Kamida bitta bosqich yozing": {
+  "ru": "Напишите хотя бы один этап",
+  "en": "Write at least one step"
+ },
+ "Dars mavzusi:": {
+  "ru": "Тема урока:",
+  "en": "Lesson topic:"
+ },
+ "AI tuzyapti…": {
+  "ru": "ИИ составляет…",
+  "en": "AI is planning…"
+ },
+ "Tayyorlangan darslar": {
+  "ru": "Подготовленные уроки",
+  "en": "Prepared lessons"
+ },
+ "+ Darsni tayyorlash": {
+  "ru": "+ Подготовить урок",
+  "en": "+ Prepare a lesson"
+ },
+ "▶ Darsni boshlash": {
+  "ru": "▶ Начать урок",
+  "en": "▶ Start lesson"
+ },
+ "Koʻrish": {
+  "ru": "Открыть",
+  "en": "Open"
+ },
+ "Oʻtilgan darslar": {
+  "ru": "Проведённые уроки",
+  "en": "Past lessons"
+ },
+ "Darsni oldindan tayyorlang": {
+  "ru": "Подготовьте урок заранее",
+  "en": "Prepare your lesson in advance"
+ },
+ "Darsni tayyorlash": {
+  "ru": "Подготовка урока",
+  "en": "Prepare a lesson"
+ },
+ "Mavzu *": {
+  "ru": "Тема *",
+  "en": "Topic *"
+ },
+ "Fan": {
+  "ru": "Предмет",
+  "en": "Subject"
+ },
+ "Davomiyligi, daqiqa": {
+  "ru": "Длительность, мин",
+  "en": "Duration, min"
+ },
+ "Maʼlumotlaringiz": {
+  "ru": "Ваши материалы",
+  "en": "Your notes"
+ },
+ "Kitob va fayllar": {
+  "ru": "Книги и файлы",
+  "en": "Books and files"
+ },
+ "Kitob yoki faylni yuklang": {
+  "ru": "Загрузите книгу или файл",
+  "en": "Upload a book or file"
+ },
+ "AI darsni tayyorlasin": {
+  "ru": "ИИ подготовит урок",
+  "en": "Let AI prepare the lesson"
+ },
+ "AI tayyorlayapti…": {
+  "ru": "ИИ готовит…",
+  "en": "AI is preparing…"
+ },
+ "Dars tayyor": {
+  "ru": "Урок готов",
+  "en": "Lesson ready"
+ },
+ "Saqlash": {
+  "ru": "Сохранить",
+  "en": "Save"
+ },
+ "Qayta tayyorlash": {
+  "ru": "Подготовить заново",
+  "en": "Regenerate"
+ },
+ "Talabalarga savollar": {
+  "ru": "Вопросы студентам",
+  "en": "Questions for students"
+ },
+ "Uyga vazifa": {
+  "ru": "Домашнее задание",
+  "en": "Homework"
+ },
+ "Tayyor darslaringiz:": {
+  "ru": "Ваши готовые уроки:",
+  "en": "Your prepared lessons:"
+ },
+ "Reja oʻchirildi": {
+  "ru": "План удалён",
+  "en": "Plan deleted"
+ },
+ "Saqlandi": {
+  "ru": "Сохранено",
+  "en": "Saved"
+ },
+ "Qayta tayyorlandi": {
+  "ru": "Подготовлено заново",
+  "en": "Regenerated"
+ },
+ "Kamida bitta bosqich qoladi": {
+  "ru": "Должен остаться хотя бы один этап",
+  "en": "At least one step must remain"
+ },
+ "Oʻzingizga eslatma": {
+  "ru": "Заметка для себя",
+  "en": "Note to yourself"
+ },
+ "oʻtilgan": {
+  "ru": "проведён",
+  "en": "taught"
+ }
+}

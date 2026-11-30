@@ -1,0 +1,3154 @@
+{
+"Server javobi notoʻgʻri": {
+"ru": "Ответ сервера неверный",
+"en": "Server response is incorrect"
+},
+"Jonli dars": {
+"ru": "Прямой эфир",
+"en": "Live class"
+},
+"Darslarim": {
+"ru": "Мои занятия",
+"en": "My lessons"
+},
+"Guruhlar": {
+"ru": "Группы",
+"en": "Groups"
+},
+"Talabalar xabarlari": {
+"ru": "Сообщения студентов",
+"en": "Student messages"
+},
+"Bilimlar bazasi": {
+"ru": "База знаний",
+"en": "Knowledge base"
+},
+"Profil": {
+"ru": "Профиль",
+"en": "Profile"
+},
+"Tinglayapman": {
+"ru": "Слушаю",
+"en": "Listening"
+},
+"Toʻxtatildi": {
+"ru": "Остановлено",
+"en": "Paused"
+},
+"Kutilmoqda": {
+"ru": "Ожидание",
+"en": "Pending"
+},
+"Toʻxtatish": {
+"ru": "Остановить",
+"en": "Stop"
+},
+"Davom etish": {
+"ru": "Продолжить",
+"en": "Resume"
+},
+"Namuna dars": {
+"ru": "Пример урока",
+"en": "Sample lesson"
+},
+"Dars davom etmoqda": {
+"ru": "Урок продолжается",
+"en": "Lesson in progress"
+},
+"Tayyor": {
+"ru": "Готово",
+"en": "Ready"
+},
+"Bugun fotosintez jarayonini koʻrib chiqamiz.": {
+"ru": "Сегодня рассмотрим процесс фотосинтеза.",
+"en": "Today we will study the process of photosynthesis."
+},
+"Fotosintez bu oʻsimliklar yorugʻlik energiyasi yordamida organik modda hosil qilish jarayonidir.": {
+"ru": "Фотосинтез — это процесс образования органических веществ растениями с использованием световой энергии.",
+"en": "Photosynthesis is the process by which plants produce organic matter using light energy."
+},
+"Jarayon xloroplastlarda kechadi, unda xlorofill yorugʻlikni yutadi.": {
+"ru": "Процесс происходит в хлоропластах, где хлорофилл поглощает свет.",
+"en": "The process occurs in chloroplasts, where chlorophyll absorbs light."
+},
+"Avval yorugʻlik bosqichi: suv parchalanadi va kislorod ajralib chiqadi.": {
+"ru": "Сначала световая фаза: вода расщепляется, выделяется кислород.",
+"en": "First the light phase: water is split and oxygen is released."
+},
+"Keyin qorongʻulik bosqichi: karbonat angidrid glyukozaga aylanadi.": {
+"ru": "Затем темновая фаза: углекислый газ превращается в глюкозу.",
+"en": "Then the dark phase: carbon dioxide is converted into glucose."
+},
+"Umumiy tenglama: olti molekula karbonat angidrid va olti molekula suvdan bir molekula glyukoza va olti molekula kislorod hosil boʻladi.": {
+"ru": "Общее уравнение: из шести молекул CO₂ и шести молекул воды образуется одна молекула глюкозы и шесть молекул кислорода.",
+"en": "Overall equation: six molecules of CO₂ and six molecules of water yield one molecule of glucose and six molecules of oxygen."
+},
+"Hayotiy misol: xonadagi gullar kunduzi kislorod chiqaradi, shuning uchun ularni yorug' joyga qoʻyamiz.": {
+"ru": "Живой пример: домашние цветы днем выделяют кислород, поэтому их ставят на светлое место.",
+"en": "Real‑life example: houseplants release oxygen during the day, so we place them in a bright spot."
+},
+"Namuna dars tugadi. «Darsni tugatish» ni bosing.": {
+"ru": "Пример урока завершён. Нажмите «Завершить урок».",
+"en": "Sample lesson finished. Press “End lesson.”"
+},
+"Nutq shu yerda matnga aylanadi.": {
+"ru": "Речь будет преобразована в текст здесь.",
+"en": "Speech will be transcribed to text here."
+},
+"Asosiy fikrlar dars davomida shu yerga yigʻiladi.": {
+"ru": "Ключевые идеи собираются здесь в течение урока.",
+"en": "Key points are collected here during the lesson."
+},
+"Chizyapman": {
+"ru": "Рисую",
+"en": "Drawing"
+},
+"Talab va taklif grafigi": {
+"ru": "График спроса и предложения",
+"en": "Supply‑demand chart"
+},
+"Muhim fikrlar": {
+"ru": "Важные мысли",
+"en": "Important notes"
+},
+"Qayta yaratish": {
+"ru": "Пересоздать",
+"en": "Regenerate"
+},
+"Oʻchirish": {
+"ru": "Удалить",
+"en": "Delete"
+},
+"» kartochkasini boshqacha koʻrinishda yoki yangi misol bilan qayta yarat. Aynan 1 ta kartochka qaytar.": {
+"ru": "» пересоздать карточку в другом виде или с новым примером. Верните ровно одну карточку.",
+"en": "» regenerate the card in a different style or with a new example. Return exactly one card."
+},
+"Muvozanat": {
+"ru": "Баланс",
+"en": "Balance"
+},
+"Muvozanat paydo boʻlishini kuting": {
+"ru": "Ожидайте появления баланса",
+"en": "Waiting for balance to appear"
+},
+"Grafik oʻchirildi": {
+"ru": "График удалён",
+"en": "Chart removed"
+},
+"Tinglanmoqda · toʻxtatish": {
+"ru": "Слушаем · пауза",
+"en": "Listening · pause"
+},
+"Darsni boshlash": {
+"ru": "Начать урок",
+"en": "Start lesson"
+},
+"Brauzer audio yozishni qoʻllamaydi": {
+"ru": "Браузер не поддерживает запись аудио",
+"en": "Browser does not support audio recording"
+},
+"Nutq:": {
+"ru": "Речь:",
+"en": "Speech:"
+},
+"Bu brauzer ovozni tanimaydi. «AI (Whisper)» ni tanlang": {
+"ru": "Этот браузер не распознаёт голос. Выберите «AI (Whisper)»",
+"en": "This browser does not recognize speech. Choose “AI (Whisper)”"
+},
+"Mikrofonga ruxsat berilmadi": {
+"ru": "Доступ к микрофону запрещён",
+"en": "Microphone permission denied"
+},
+"Gapiring — AI tinglab, doskaga chizadi": {
+"ru": "Говорите — AI слушает и рисует на доске",
+"en": "Speak — AI listens and draws on the board"
+},
+"Escape": {
+"ru": "Escape",
+"en": "Escape"
+},
+"Tavsiya": {
+"ru": "Рекомендация",
+"en": "Suggestion"
+},
+"Yaxshi": {
+"ru": "Хорошо",
+"en": "Good"
+},
+"Avval darsni boshlang yoki gap yozing": {
+"ru": "Сначала начните урок или введите текст",
+"en": "Start the lesson first or type a message"
+},
+"AI dars xulosasi": {
+"ru": "Итоги урока AI",
+"en": "AI lesson summary"
+},
+"AI darsni tahlil qilyapti: konspekt, test va tavsiyalar…": {
+"ru": "AI анализирует урок: конспект, тест и рекомендации…",
+"en": "AI is analyzing the lesson: notes, quiz and suggestions…"
+},
+"Xatolik": {
+"ru": "Ошибка",
+"en": "Error"
+},
+"Yopish": {
+"ru": "Закрыть",
+"en": "Close"
+},
+"Qayta urinish": {
+"ru": "Повторить попытку",
+"en": "Retry"
+},
+"Uyga vazifa": {
+"ru": "Домашнее задание",
+"en": "Homework"
+},
+"Talabalar uchun mini-test": {
+"ru": "Мини‑тест для студентов",
+"en": "Mini‑test for students"
+},
+"Oʻqituvchiga AI feedback": {
+"ru": "AI‑обратная связь для преподавателя",
+"en": "AI feedback for teacher"
+},
+"Davomat dars bilan saqlanadi:": {
+"ru": "Посещаемость сохраняется с уроком:",
+"en": "Attendance is saved with the lesson:"
+},
+"Darsni saqlash": {
+"ru": "Сохранить урок",
+"en": "Save lesson"
+},
+"Dars arxivga saqlandi": {
+"ru": "Урок сохранён в архиве",
+"en": "Lesson archived"
+},
+"Hammasi": {
+"ru": "Все",
+"en": "All"
+},
+"Hali saqlangan dars yoʻq.": {
+"ru": "Сохранённых уроков пока нет.",
+"en": "No saved lessons yet."
+},
+"Havolani nusxalang:": {
+"ru": "Скопируйте ссылку:",
+"en": "Copy the link:"
+},
+"Talabalar uchun sahifa": {
+"ru": "Страница для студентов",
+"en": "Student page"
+},
+"Konspekt, doska va mini-test. Natijalar shu yerga keladi.": {
+"ru": "Конспект, доска и мини‑тест. Результаты появятся здесь.",
+"en": "Notes, board and mini‑test. Results will appear here."
+},
+"Talabalar havolasi": {
+"ru": "Ссылка для студентов",
+"en": "Student link"
+},
+"Nusxalash": {
+"ru": "Копировать",
+"en": "Copy"
+},
+"ta talaba · oʻrtacha": {
+"ru": "ta студент · среднее",
+"en": "ta students · average"
+},
+"hali hech kim topshirmagan": {
+"ru": "пока никто не сдал",
+"en": "no one has submitted yet"
+},
+"Davomat": {
+"ru": "Посещаемость",
+"en": "Attendance"
+},
+"nafar efirga ulangan": {
+"ru": "на подключено к эфиру",
+"en": "connected to the broadcast"
+},
+"efirsiz oʻtilgan yoki hech kim ulanmagan": {
+"ru": "прошло без эфира или никто не подключён",
+"en": "held without broadcast or no one connected"
+},
+"Mini-test": {
+"ru": "Мини‑тест",
+"en": "Mini‑test"
+},
+"Tahrirlash": {
+"ru": "Редактировать",
+"en": "Edit"
+},
+"Yangi havola yaratildi, eskisi oʻchdi": {
+"ru": "Создана новая ссылка, старая удалена",
+"en": "New link created, old one removed"
+},
+"Dars oʻchirildi": {
+"ru": "Урок удалён",
+"en": "Lesson deleted"
+},
+"Rostdan oʻchirilsinmi? Yana bosing": {
+"ru": "Действительно удалить? Нажмите ещё раз",
+"en": "Delete for sure? Press again"
+},
+"Savol matni": {
+"ru": "Текст вопроса",
+"en": "Question text"
+},
+"Toʻgʻri javob": {
+"ru": "Правильный ответ",
+"en": "Correct answer"
+},
+"Variant": {
+"ru": "Вариант",
+"en": "Option"
+},
+"Darsni tahrirlash": {
+"ru": "Редактировать урок",
+"en": "Edit lesson"
+},
+"Mavzu": {
+"ru": "Тема",
+"en": "Topic"
+},
+"Fan": {
+"ru": "Предмет",
+"en": "Subject"
+},
+"Konspekt": {
+"ru": "Конспект",
+"en": "Notes"
+},
+"Kalit soʻzlar (vergul bilan)": {
+"ru": "Ключевые слова (через запятую)",
+"en": "Keywords (comma‑separated)"
+},
+"Uyga vazifa (har qatorda bittasi)": {
+"ru": "Домашнее задание (по одному на строку)",
+"en": "Homework (one per line)"
+},
+"Mini-test · toʻgʻri javobni doiracha bilan belgilang": {
+"ru": "Мини‑тест · отметьте правильный ответ кружком",
+"en": "Mini‑test · mark the correct answer with a circle"
+},
+"+ Savol qoʻshish": {
+"ru": "+ Добавить вопрос",
+"en": "+ Add question"
+},
+"Bekor qilish": {
+"ru": "Отмена",
+"en": "Cancel"
+},
+"Saqlash": {
+"ru": "Сохранить",
+"en": "Save"
+},
+"Dars yangilandi": {
+"ru": "Урок обновлён",
+"en": "Lesson updated"
+},
+"Oʻquv materiallari": {
+"ru": "Учебные материалы",
+"en": "Learning materials"
+},
+"Darslik, maʼruza matni yoki dastur yuklang. AI doskaga chizganda, xulosa va reja tuzganda avvalo shu materiallarga tayanadi va kartochkada manbani koʻrsatadi.": {
+"ru": "Загрузите учебник, текст лекции или программу. AI опирается на эти материалы при рисовании на доске, формировании выводов и плана, и указывает источник в карточке.",
+"en": "Upload a textbook, lecture text or program. AI relies on these materials when drawing on the board, summarizing and planning, and shows the source on the card."
+},
+"Faylni shu yerga tashlang yoki tanlang": {
+"ru": "Перетащите файл сюда или выберите",
+"en": "Drag a file here or select"
+},
+"PDF, Word (.docx) yoki matn · 15 MB gacha": {
+"ru": "PDF, Word (.docx) или текст · до 15 МБ",
+"en": "PDF, Word (.docx) or text · up to 15 MB"
+},
+"ming belgi ·": {
+"ru": "тысяч символов ·",
+"en": "thousand characters ·"
+},
+"Hali material yoʻq.": {
+"ru": "Материалов пока нет.",
+"en": "No material yet."
+},
+"qoʻshildi": {
+"ru": "добавлено",
+"en": "added"
+},
+"Tasdiqlang": {
+"ru": "Подтвердить",
+"en": "Confirm"
+},
+"Material oʻchirildi": {
+"ru": "Материал удалён",
+"en": "Material deleted"
+},
+"Elastiklik qaysi darsda tushuntirilgan?": {
+"ru": "В какой теме объясняется эластичность?",
+"en": "In which lesson is elasticity explained?"
+},
+"Inflyatsiya haqida dars": {
+"ru": "Урок об инфляции",
+"en": "Lesson on inflation"
+},
+"Xarajatlar mavzusi": {
+"ru": "Тема расходов",
+"en": "Expenses topic"
+},
+"AI darslarni qidiryapti…": {
+"ru": "AI ищет уроки…",
+"en": "AI searching for lessons…"
+},
+"Konspektni ochish": {
+"ru": "Открыть конспект",
+"en": "Open notes"
+},
+"Profilni tahrirlash": {
+"ru": "Редактировать профиль",
+"en": "Edit profile"
+},
+"Oʻtilgan darslar": {
+"ru": "Пройденные уроки",
+"en": "Past lessons"
+},
+"Doskadagi vizuallar": {
+"ru": "Визуалы на доске",
+"en": "Board visuals"
+},
+"Dars soatlari": {
+"ru": "Часы уроков",
+"en": "Lesson hours"
+},
+"Haftalik darslar soni": {
+"ru": "Количество уроков в неделю",
+"en": "Weekly lessons count"
+},
+"Shu hafta": {
+"ru": "Эта неделя",
+"en": "This week"
+},
+"Oʻrtacha dars:": {
+"ru": "Средний урок:",
+"en": "Average lesson:"
+},
+"Hali dars yoʻq.": {
+"ru": "Уроков пока нет.",
+"en": "No lessons yet."
+},
+"Keyingi dars ·": {
+"ru": "Следующий урок ·",
+"en": "Next lesson ·"
+},
+"Takrorlash.": {
+"ru": "Повторить.",
+"en": "Review."
+},
+"Tayyorgarlik roʻyxati": {
+"ru": "Список подготовки",
+"en": "Preparation list"
+},
+"Doskaga tayyorlanadigan vizuallar": {
+"ru": "Визуалы для подготовки к доске",
+"en": "Board preparation visuals"
+},
+"Hayotiy misollar": {
+"ru": "Практические примеры",
+"en": "Real-life examples"
+},
+"Talabalarga savollar": {
+"ru": "Вопросы студентам",
+"en": "Questions for students"
+},
+"Soʻnggi dars ·": {
+"ru": "Последний урок ·",
+"en": "Last lesson ·"
+},
+"AI feedback hali yoʻq": {
+"ru": "AI‑feedback пока нет",
+"en": "No AI feedback yet"
+},
+"Jonli darsni tugatib saqlaganingizdan keyin AI tushuntirish ketma-ketligi, misollar va keyingi dars boʻyicha tavsiyalarni shu yerda beradi.": {
+"ru": "После завершения и сохранения живого урока AI предоставит здесь последовательность объяснений, примеры и рекомендации для следующего урока.",
+"en": "After you finish and save the live lesson, AI will provide here an explanation sequence, examples, and suggestions for the next lesson."
+},
+"Jonli darsni boshlash": {
+"ru": "Начать живой урок",
+"en": "Start live lesson"
+},
+"Keyingi mavzu (boʻsh qoldirsangiz, AI oʻtilgan darslar davomini tanlaydi)": {
+"ru": "Следующая тема (если оставить пустым, AI выберет продолжение пройденных уроков)",
+"en": "Next topic (leave empty for AI to choose continuation of past lessons)"
+},
+"Qayta tuzish": {
+"ru": "Перестроить",
+"en": "Redo"
+},
+"Reja tuzilgan:": {
+"ru": "План составлен:",
+"en": "Plan created:"
+},
+"Keyingi dars rejasi": {
+"ru": "План следующего урока",
+"en": "Next lesson plan"
+},
+"AI soʻnggi darslaringiz va tavsiyalar asosida vaqt taqsimoti, vizuallar, misollar va tayyorgarlik roʻyxatini tuzadi.": {
+"ru": "AI составит распределение времени, визуалы, примеры и список подготовки на основе ваших последних уроков и рекомендаций.",
+"en": "AI will create a time allocation, visuals, examples, and preparation list based on your recent lessons and suggestions."
+},
+"Darslar tarixi boʻsh": {
+"ru": "История уроков пуста",
+"en": "Lesson history empty"
+},
+"Ochish": {
+"ru": "Открыть",
+"en": "Open"
+},
+"Qayta ulanmoqda…": {
+"ru": "Переподключение…",
+"en": "Reconnecting…"
+},
+"Efirda ·": {
+"ru": "В эфире ·",
+"en": "On air ·"
+},
+"Talabalarga efir": {
+"ru": "Эфир для студентов",
+"en": "Student broadcast"
+},
+"Efir yangi kod bilan tiklandi:": {
+"ru": "Эфир восстановлен новым кодом:",
+"en": "Broadcast restored with new code:"
+},
+"Talabalar doskani telefonida koʻradi": {
+"ru": "Студенты видят доску на телефоне",
+"en": "Students view the board on phone"
+},
+"QR kodni skanerlashsin yoki havolani oching. Doskadagi har bir oʻzgarish ularga darhol boradi.": {
+"ru": "Сканируйте QR‑код или откройте ссылку. Любое изменение на доске сразу появляется у них.",
+"en": "Scan the QR code or open the link. Every change on the board is instantly sent to them."
+},
+"Efir havolasi": {
+"ru": "Ссылка на эфир",
+"en": "Broadcast link"
+},
+"Ulangan talabalar:": {
+"ru": "Подключённые студенты:",
+"en": "Connected students:"
+},
+"Guruh uchun dars (aʼzolarga eslatma boradi)": {
+"ru": "Урок для группы (будет напоминание членам)",
+"en": "Group lesson (members will get a reminder)"
+},
+"Guruhsiz, kod bilan har kim kiradi": {
+"ru": "Без группы, любой может войти по коду",
+"en": "No group, anyone can join with code"
+},
+"Efirni toʻxtatish": {
+"ru": "Остановить эфир",
+"en": "Stop broadcast"
+},
+"aʼzo": {
+"ru": "участник",
+"en": "member"
+},
+"· faqat aʼzolar": {
+"ru": "· только участники",
+"en": "· members only"
+},
+"Guruhga bogʻlandi, aʼzolarga eslatma ketdi": {
+"ru": "Присоединился к группе, участникам отправлено напоминание",
+"en": "Joined group, reminder sent to members"
+},
+"Guruhdan ajratildi": {
+"ru": "Отсоединён от группы",
+"en": "Removed from group"
+},
+"Efir toʻxtatildi": {
+"ru": "Эфир остановлен",
+"en": "Broadcast stopped"
+},
+"✋ Qoʻl koʻtarganlar": {
+"ru": "✋ Поднявшие руку",
+"en": "✋ Hands raised"
+},
+"Tushirish": {
+"ru": "Снять",
+"en": "Dismiss"
+},
+"Kelmaganlar:": {
+"ru": "Не пришедшие:",
+"en": "Absent:"
+},
+"Davomat:": {
+"ru": "Посещаемость:",
+"en": "Attendance:"
+},
+"Davomat: hali hech kim": {
+"ru": "Посещаемость: пока никого",
+"en": "Attendance: no one yet"
+},
+"Talabalar savollari shu yerda chiqadi.": {
+"ru": "Вопросы студентов появятся здесь.",
+"en": "Student questions will appear here."
+},
+"Talaba soʻradi:": {
+"ru": "Студент спросил:",
+"en": "Student asked:"
+},
+"Shu savolga javob beruvchi tushuntirishni doskaga chiz.": {
+"ru": "Нарисуйте на доске объяснение, отвечающее на этот вопрос.",
+"en": "Draw on the board an explanation answering this question."
+},
+"Javobni ochish": {
+"ru": "Открыть ответ",
+"en": "Open answer"
+},
+"AI soʻnggi gaplaringizdan savol tuzyapti…": {
+"ru": "AI формирует вопрос из ваших последних реплик…",
+"en": "AI is forming a question from your recent statements…"
+},
+"Talabalarga yuborishdan oldin tekshiring": {
+"ru": "Проверьте перед отправкой студентам",
+"en": "Check before sending to students"
+},
+"Savol": {
+"ru": "Вопрос",
+"en": "Question"
+},
+"Toʻgʻri javobni doiracha bilan belgilang.": {
+"ru": "Отметьте правильный ответ кружком",
+"en": "Mark the correct answer with a circle"
+},
+"Talabalarga yuborish": {
+"ru": "Отправить студентам",
+"en": "Send to students"
+},
+"Savol talabalarga yuborildi": {
+"ru": "Вопрос отправлен студентам",
+"en": "Question sent to students"
+},
+"Guruh aʼzolariga eslatma yuborildi": {
+"ru": "Участникам группы отправлено напоминание",
+"en": "Reminder sent to group members"
+},
+"Akkaunt yaratish": {
+"ru": "Создать аккаунт",
+"en": "Create account"
+},
+"ASISTA ga kirish": {
+"ru": "Войти в ASISTA",
+"en": "Log in to ASISTA"
+},
+"Oʻqituvchi sifatida roʻyxatdan oʻting. Darslaringiz faqat sizga koʻrinadi.": {
+"ru": "Зарегистрируйтесь как преподаватель. Ваши уроки видны только вам.",
+"en": "Register as a teacher. Your lessons are visible only to you."
+},
+"Siz gapirasiz, AI doskaga chizadi.": {
+"ru": "Вы говорите, AI рисует на доске.",
+"en": "You speak, AI draws on the board."
+},
+"Kim sifatida": {
+"ru": "В качестве",
+"en": "As"
+},
+"Login yoki email": {
+"ru": "Логин или email",
+"en": "Login or email"
+},
+"Parol": {
+"ru": "Пароль",
+"en": "Password"
+},
+"Roʻyxatdan oʻtish": {
+"ru": "Регистрация",
+"en": "Sign up"
+},
+"Kirish": {
+"ru": "Войти",
+"en": "Log in"
+},
+"Akkauntingiz bormi?": {
+"ru": "У вас уже есть аккаунт?",
+"en": "Already have an account?"
+},
+"Akkauntingiz yoʻqmi?": {
+"ru": "Нет аккаунта?",
+"en": "Don’t have an account?"
+},
+"Darsga qoʻshilish · QR yoki kod": {
+"ru": "Присоединиться к уроку · QR или код",
+"en": "Join class · QR or code"
+},
+"Xush kelibsiz,": {
+"ru": "Добро пожаловать,",
+"en": "Welcome,"
+},
+"Bu ilova oʻqituvchilar uchun": {
+"ru": "Это приложение для преподавателей",
+"en": "This app is for teachers"
+},
+"Bu ilova talabalar uchun": {
+"ru": "Это приложение для студентов",
+"en": "This app is for students"
+},
+"Siz talaba akkaunti bilan kirdingiz. Talabalar uchun": {
+"ru": "Вы вошли под учётной записью студента. Для студентов",
+"en": "You are logged in with a student account. For students"
+},
+"ilovasini oʻrnating.": {
+"ru": "установите приложение.",
+"en": "install the app."
+},
+"Siz oʻqituvchi akkaunti bilan kirdingiz. Oʻqituvchilar uchun": {
+"ru": "Вы вошли под учётной записью преподавателя. Для преподавателей",
+"en": "You are logged in with a teacher account. For teachers"
+},
+"Boshqa akkaunt bilan kirish": {
+"ru": "Войти другим аккаунтом",
+"en": "Log in with another account"
+},
+"Parolni oʻzgartirish": {
+"ru": "Сменить пароль",
+"en": "Change password"
+},
+"Yangi parol (kamida 6 belgi)": {
+"ru": "Новый пароль (не менее 6 символов)",
+"en": "New password (min 6 characters)"
+},
+"Parol oʻzgartirildi": {
+"ru": "Пароль изменён",
+"en": "Password changed"
+},
+"Haftalik darslar": {
+"ru": "Еженедельные занятия",
+"en": "Weekly lessons"
+},
+"Oʻqituvchilar": {
+"ru": "Преподаватели",
+"en": "Teachers"
+},
+"Oʻrtacha test natijasi": {
+"ru": "Средний результат теста",
+"en": "Average test score"
+},
+"Hozir jonli efirda:": {
+"ru": "Сейчас в прямом эфире:",
+"en": "Live now:"
+},
+"ta dars": {
+"ru": "уроков",
+"en": "lessons"
+},
+"Oʻqituvchi": {
+"ru": "Преподаватель",
+"en": "Teacher"
+},
+"Darslar": {
+"ru": "Уроки",
+"en": "Lessons"
+},
+"Soat": {
+"ru": "Час",
+"en": "Hour"
+},
+"Vizual": {
+"ru": "Визуальный",
+"en": "Visual"
+},
+"Test topshirgan": {
+"ru": "Сдал тест",
+"en": "Test taken"
+},
+"Oʻrtacha natija": {
+"ru": "Средний результат",
+"en": "Average score"
+},
+"Oxirgi dars": {
+"ru": "Последний урок",
+"en": "Last lesson"
+},
+"hali yoʻq": {
+"ru": "пока нет",
+"en": "none yet"
+},
+"Tugallanmagan dars topildi": {
+"ru": "Найден незавершённый урок",
+"en": "Unfinished lesson found"
+},
+"Mavzusiz": {
+"ru": "Без темы",
+"en": "No topic"
+},
+"Davom ettirish": {
+"ru": "Продолжить",
+"en": "Continue"
+},
+"Dars tiklandi": {
+"ru": "Урок восстановлен",
+"en": "Lesson restored"
+},
+"Guruh oching, talabalarni havola yoki QR bilan taklif qiling va guruhga dars oʻting.": {
+"ru": "Создайте группу, пригласите студентов по ссылке или QR и проведите урок в группе.",
+"en": "Create a group, invite students via link or QR, and hold the lesson in the group."
+},
+"Dars ketmoqda ·": {
+"ru": "Урок идёт ·",
+"en": "Lesson in progress ·"
+},
+"Keyingi dars:": {
+"ru": "Следующий урок:",
+"en": "Next lesson:"
+},
+"Hali guruh yoʻq": {
+"ru": "Группы пока нет",
+"en": "No group yet"
+},
+"Guruh ochsangiz, talabalar taklif havolasi orqali qoʻshiladi. Guruhga dars boshlaganingizda hammasiga eslatma boradi.": {
+"ru": "Когда вы создадите группу, студенты присоединятся по ссылке‑приглашению. При начале занятия в группе будет напоминание для всех",
+"en": "When you create a group, students will join via the invitation link. When the lesson starts, everyone in the group will receive a reminder"
+},
+"Guruh nomi": {
+"ru": "Название группы",
+"en": "Group name"
+},
+"Yaratish": {
+"ru": "Создать",
+"en": "Create"
+},
+"Guruh": {
+"ru": "Группа",
+"en": "Group"
+},
+"Efirga qaytish": {
+"ru": "Вернуться в эфир",
+"en": "Return to broadcast"
+},
+"Guruhga dars boshlash": {
+"ru": "Начать урок в группе",
+"en": "Start lesson in group"
+},
+"Taklif havolasi": {
+"ru": "Ссылка‑приглашение",
+"en": "Invitation link"
+},
+"Talaba havolani ochsa yoki QR ni skanerlasa, akkaunti bilan guruhga qoʻshiladi. Kod:": {
+"ru": "Если студент откроет ссылку или отсканирует QR‑код, он присоединится к группе со своим аккаунтом. Код:",
+"en": "If a student opens the link or scans the QR code, they will join the group with their account. Code:"
+},
+"Guruh darslariga faqat aʼzolar kira oladi": {
+"ru": "Только участники могут входить в групповые занятия",
+"en": "Only members can join group lessons"
+},
+"Aʼzolar": {
+"ru": "Участники",
+"en": "Members"
+},
+"Talabani qidirish: ism, login, email yoki telefon": {
+"ru": "Поиск студента: имя, логин, email или телефон",
+"en": "Search student: name, login, email or phone"
+},
+"ta darsda qatnashgan": {
+"ru": "присутствовал(а) на уроках",
+"en": "attended lessons"
+},
+"Hozir darsda": {
+"ru": "Сейчас на уроке",
+"en": "Currently in lesson"
+},
+"Hali aʼzo yoʻq. Taklif havolasini ulashing yoki qidirib qoʻshing.": {
+"ru": "Участников нет. Поделитесь ссылкой‑приглашением или найдите и добавьте их",
+"en": "No members yet. Share the invitation link or search to add them"
+},
+"Dars jadvali": {
+"ru": "Расписание уроков",
+"en": "Lesson schedule"
+},
+"Rejalashtirilgan dars yoʻq.": {
+"ru": "Запланированных уроков нет",
+"en": "No scheduled lessons"
+},
+"Dars mavzusi": {
+"ru": "Тема урока",
+"en": "Lesson topic"
+},
+"Jadvalga qoʻshish": {
+"ru": "Добавить в расписание",
+"en": "Add to schedule"
+},
+"Aʼzolarga darhol, 10 daqiqa oldin va dars vaqtida eslatma boradi.": {
+"ru": "Участники получат напоминание сразу, за 10 минут до и во время урока",
+"en": "Members will get a reminder immediately, 10 minutes before, and during the lesson"
+},
+"Guruhni oʻchirish": {
+"ru": "Удалить группу",
+"en": "Delete group"
+},
+"Nomini oʻzgartirish": {
+"ru": "Переименовать",
+"en": "Rename"
+},
+"Saqlandi": {
+"ru": "Сохранено",
+"en": "Saved"
+},
+"Guruh oʻchirildi": {
+"ru": "Группа удалена",
+"en": "Group deleted"
+},
+"Vaqtni tanlang": {
+"ru": "Выберите время",
+"en": "Select time"
+},
+"Jadvalga qoʻshildi, aʼzolarga xabar ketdi": {
+"ru": "Добавлено в расписание, сообщение отправлено участникам",
+"en": "Added to schedule, notification sent to members"
+},
+"Talaba topilmadi. Talaba avval ASISTA da roʻyxatdan oʻtishi kerak.": {
+"ru": "Студент не найден. Сначала студент должен зарегистрироваться в ASISTA",
+"en": "Student not found. The student must first register in ASISTA"
+},
+"Guruhga qoʻshildi": {
+"ru": "Добавлен в группу",
+"en": "Added to group"
+},
+"Talaba": {
+"ru": "Студент",
+"en": "Student"
+},
+"Darslarda qatnashgan": {
+"ru": "Посещал(а) занятия",
+"en": "Attended lessons"
+},
+"Soʻnggi darslari": {
+"ru": "Последние занятия",
+"en": "Recent lessons"
+},
+"test yoʻq": {
+"ru": "Тестов нет",
+"en": "No tests"
+},
+"Guruhdan chiqarish": {
+"ru": "Удалить из группы",
+"en": "Remove from group"
+},
+"Orqaga": {
+"ru": "Назад",
+"en": "Back"
+},
+"Rostdan chiqarilsinmi? Yana bosing": {
+"ru": "Действительно удалить? Нажмите ещё раз",
+"en": "Confirm deletion? Tap again"
+},
+"Guruhdan chiqarildi": {
+"ru": "Удалён из группы",
+"en": "Removed from group"
+},
+"Talabalar yozganda yoki saqlangan joydan savol berganda suhbatlar shu yerda chiqadi.": {
+"ru": "Когда студенты пишут или задают вопросы из сохранённого места, чат появляется здесь",
+"en": "When students write or ask questions from saved location, chats appear here"
+},
+"Biologiya": {
+"ru": "Биология",
+"en": "Biology"
+},
+"Fotosintez": {
+"ru": "Фотосинтез",
+"en": "Photosynthesis"
+},
+"Matematika": {
+"ru": "Математика",
+"en": "Mathematics"
+},
+"«Pifagor teoremasini eslaymiz»": {
+"ru": "«Вспомним теорему Пифагора»",
+"en": "\"Recall the Pythagorean theorem\""
+},
+"Pifagor teoremasi": {
+"ru": "Теорема Пифагора",
+"en": "Pythagorean theorem"
+},
+"Fizika": {
+"ru": "Физика",
+"en": "Physics"
+},
+"«Kuch nimaga teng?»": {
+"ru": "«К чему равна сила?»",
+"en": "\"What is force equal to?\""
+},
+"Nyutonning 2-qonuni": {
+"ru": "Второй закон Ньютона",
+"en": "Newton's second law"
+},
+"Tarix": {
+"ru": "История",
+"en": "History"
+},
+"«Temuriylar davlati qachon tuzilgan?»": {
+"ru": "«Когда было образовано государство Тимуридов?»",
+"en": "\"When was the Timurid state founded?\""
+},
+"Siz gapiring.": {
+"ru": "Вы говорите.",
+"en": "You speak."
+},
+"Ustoz:": {
+"ru": "Учитель:",
+"en": "Teacher:"
+},
+"AI doskaga yozdi ✓": {
+"ru": "AI записал на доску ✓",
+"en": "AI wrote to the board ✓"
+},
+"AI kaliti sozlanmagan, oddiy rejimda ishlayapti": {
+"ru": "Ключ AI не настроен, работает в обычном режиме",
+"en": "AI key not configured, operating in normal mode"
+},
+"Server bilan aloqa yoʻq. Sahifani yangilang": {
+"ru": "Нет связи с сервером. Обновите страницу",
+"en": "No connection to server. Refresh the page"
+},
+"Havolani oʻqituvchingizdan qayta soʻrang yoki efir kodini kiriting.": {
+"ru": "Запросите ссылку у преподавателя снова или введите код эфира",
+"en": "Ask your teacher for the link again or enter the broadcast code"
+},
+"Efir kodini kiritish": {
+"ru": "Ввод кода эфира",
+"en": "Enter broadcast code"
+},
+"Dars": {
+"ru": "Урок",
+"en": "Lesson"
+},
+"Chop etish yoki PDF": {
+"ru": "Печать или PDF",
+"en": "Print or PDF"
+},
+"Javoblarni yuborish": {
+"ru": "Отправить ответы",
+"en": "Submit answers"
+},
+"Ismingizni yozing, natija oʻqituvchiga shu ism bilan boradi": {
+"ru": "Введите своё имя, результат будет отправлен преподавателю под этим именем",
+"en": "Enter your name, the result will be sent to the teacher under this name"
+},
+"Hamma savolga javob bering": {
+"ru": "Ответьте на все вопросы",
+"en": "Answer all questions"
+},
+"Siz bu testni avval topshirgansiz, birinchi natijangiz saqlangan.": {
+"ru": "Вы уже проходили этот тест, первый результат сохранён",
+"en": "You have already taken this test, the first result is saved"
+},
+"Barakalla, hammasi toʻgʻri.": {
+"ru": "Поздравляем, всё правильно",
+"en": "Well done, everything is correct"
+},
+"Toʻgʻri javoblar yashil bilan belgilandi.": {
+"ru": "Правильные ответы отмечены зелёным",
+"en": "Correct answers are highlighted in green"
+},
+"Natija oʻqituvchiga yuborildi.": {
+"ru": "Результат отправлен преподавателю",
+"en": "Result sent to the teacher"
+},
+"Darsga qoʻshilish": {
+"ru": "Присоединиться к уроку",
+"en": "Join lesson"
+},
+"Guruhlarim": {
+"ru": "Мои группы",
+"en": "My groups"
+},
+"Xabarlar": {
+"ru": "Сообщения",
+"en": "Messages"
+},
+"Saqlanganlar": {
+"ru": "Сохранённое",
+"en": "Saved items"
+},
+"Darsdan chiqmoqchimisiz?": {
+"ru": "Вы хотите выйти из урока?",
+"en": "Do you want to leave the lesson?"
+},
+"Dars davom etmoqda. Chiqsangiz, doskadagi oʻzgarishlar va oʻqituvchi tushuntirishini kuzatmay qolasiz. Qaytib kirsangiz, davomat qayta soʻraladi.": {
+"ru": "Урок продолжается. При выходе вы пропустите изменения на доске и объяснения преподавателя. При повторном входе посещаемость будет запрошена снова.",
+"en": "The lesson is ongoing. If you leave, you will miss board updates and the teacher’s explanations. Re‑entering will prompt attendance again."
+},
+"Darsda qolish": {
+"ru": "Остаться в уроке",
+"en": "Stay in lesson"
+},
+"Chiqish": {
+"ru": "Выйти",
+"en": "Leave"
+},
+"Mehmon": {
+"ru": "Гость",
+"en": "Guest"
+},
+"Akkauntsiz": {
+"ru": "Без аккаунта",
+"en": "Without account"
+},
+"Xush kelibsiz": {
+"ru": "Добро пожаловать",
+"en": "Welcome"
+},
+"Salom,": {
+"ru": "Привет,",
+"en": "Hello,"
+},
+"QR kodni skanerlash": {
+"ru": "Сканировать QR‑код",
+"en": "Scan QR code"
+},
+"Oʻqituvchi ekranidagi QR ga kamerani tuting": {
+"ru": "Наведите камеру на QR‑код учителя",
+"en": "Point camera at the teacher’s QR code"
+},
+"Skanerni yopish": {
+"ru": "Закрыть сканер",
+"en": "Close scanner"
+},
+"QR kodni ramka ichiga joylang": {
+"ru": "Поместите QR‑код в рамку",
+"en": "Place QR code inside the frame"
+},
+"yoki kodni kiriting": {
+"ru": "или введите код",
+"en": "or enter code"
+},
+"Ulanish": {
+"ru": "Подключиться",
+"en": "Connect"
+},
+"Talaba akkauntini yarating: darslaringiz barcha qurilmalarda saqlanadi": {
+"ru": "Создайте студенческий аккаунт: ваши уроки сохраняются на всех устройствах",
+"en": "Create a student account: your lessons are saved across all devices"
+},
+"Kod 5 belgidan iborat": {
+"ru": "Код состоит из 5 символов",
+"en": "Code consists of 5 characters"
+},
+"Qatnashgan": {
+"ru": "Участвовал",
+"en": "Participated"
+},
+"Test topshirilmagan": {
+"ru": "Тест не сдан",
+"en": "Test not submitted"
+},
+"Vazifa:": {
+"ru": "Задание:",
+"en": "Task:"
+},
+"Hali dars yoʻq": {
+"ru": "Сейчас уроков нет",
+"en": "No lessons at the moment"
+},
+"Jonli darsga qoʻshilsangiz yoki oʻqituvchi yuborgan havolani ochsangiz, darslaringiz shu yerda saqlanib boradi.": {
+"ru": "Если вы присоединитесь к живому уроку или откроете ссылку, отправленную преподавателем, ваши уроки будут сохраняться здесь",
+"en": "If you join a live lesson or open the teacher’s link, your lessons will be stored here"
+},
+"Akkaunt yaratsangiz, darslaringiz, test natijalari va saqlanganlaringiz istalgan telefonda koʻrinadi, guruhlarga qoʻshila olasiz. Hozirgi telefondagilar ham akkauntga oʻtkaziladi.": {
+"ru": "Создав аккаунт, вы сможете видеть уроки, результаты тестов и сохранённые материалы на любом телефоне, а также присоединяться к группам. Текущие данные телефона также будут перенесены в аккаунт",
+"en": "Creating an account lets you view lessons, test results and saved items on any phone and join groups. Current phone data will also be transferred to the account"
+},
+"Qatnashgan darslar": {
+"ru": "Пройденные уроки",
+"en": "Attended lessons"
+},
+"Topshirilgan testlar": {
+"ru": "Сданные тесты",
+"en": "Submitted tests"
+},
+"Saqlangan joylar": {
+"ru": "Сохранённые места",
+"en": "Saved locations"
+},
+"Guruhlar talaba akkaunti bilan ishlaydi": {
+"ru": "Группы работают со студенческим аккаунтом",
+"en": "Groups operate with a student account"
+},
+"Oʻqituvchingiz guruhiga qoʻshilish, dars boshlanganda eslatma olish uchun akkaunt yarating.": {
+"ru": "Присоединитесь к группе преподавателя, создайте аккаунт, чтобы получать напоминания при начале урока",
+"en": "Join your teacher’s group, create an account to receive reminders when a lesson starts"
+},
+"Guruh kodi (6 belgi) yoki havola": {
+"ru": "Код группы (6 символов) или ссылка",
+"en": "Group code (6 characters) or link"
+},
+"Qoʻshilish": {
+"ru": "Присоединиться",
+"en": "Join"
+},
+"Dars ketmoqda · Kirish": {
+"ru": "Урок идёт · Вход",
+"en": "Lesson in progress · Enter"
+},
+"Rejalashtirilgan dars yoʻq": {
+"ru": "Запланированных уроков нет",
+"en": "No scheduled lessons"
+},
+"Hali guruhda emassiz": {
+"ru": "Вы ещё не в группе",
+"en": "You are not in a group yet"
+},
+"Oʻqituvchi bergan havolani oching yoki guruh kodini yuqoriga kiriting.": {
+"ru": "Откройте ссылку, предоставленную преподавателем, или введите код группы выше",
+"en": "Open the link provided by the teacher or enter the group code above"
+},
+"Dars eslatmalari": {
+"ru": "Уведомления о занятиях",
+"en": "Class reminders"
+},
+"Guruhda dars boshlanganda telefoningizga xabar keladi": {
+"ru": "При начале занятия в группе вам придёт сообщение",
+"en": "When a class starts in the group, you’ll receive a notification"
+},
+"Yoqish": {
+"ru": "Включить",
+"en": "Turn on"
+},
+"» guruhiga qoʻshildingiz": {
+"ru": "» вы присоединились к группе",
+"en": "» you joined the group"
+},
+"Guruhdan chiqdingiz": {
+"ru": "Вы вышли из группы",
+"en": "You left the group"
+},
+"Yoqilgan ✓": {
+"ru": "Включено ✓",
+"en": "Enabled ✓"
+},
+"Eslatmalar yoqildi": {
+"ru": "Уведомления включены",
+"en": "Reminders turned on"
+},
+"Guruhga taklif": {
+"ru": "Пригласить в группу",
+"en": "Invite to group"
+},
+"Oʻqituvchi:": {
+"ru": "Преподаватель:",
+"en": "Teacher:"
+},
+"Guruhga qoʻshilish": {
+"ru": "Присоединиться к группе",
+"en": "Join group"
+},
+"Guruhga qoʻshilish uchun talaba akkaunti kerak.": {
+"ru": "Для присоединения к группе нужен студенческий аккаунт",
+"en": "A student account is required to join the group"
+},
+"Guruhga qoʻshildingiz": {
+"ru": "Вы присоединились к группе",
+"en": "You have joined the group"
+},
+"Jonli dars · ASISTA": {
+"ru": "Прямой эфир · ASISTA",
+"en": "Live class · ASISTA"
+},
+"Jonli dars · kod": {
+"ru": "Прямой эфир · код",
+"en": "Live class · code"
+},
+"Dars boshlanishi kutilmoqda": {
+"ru": "Ожидание начала занятия",
+"en": "Waiting for class to start"
+},
+"Katta ekran: doskani butun ekranda, monitordek yotiq koʻrish": {
+"ru": "Большой экран: доска на весь экран, как на мониторе",
+"en": "Large screen: board full‑screen, monitor‑style view"
+},
+"Doska boʻsh": {
+"ru": "Доска пуста",
+"en": "Board is empty"
+},
+"Oʻqituvchi gapira boshlaganda shu yerda paydo boʻladi.": {
+"ru": "Когда преподаватель начнёт говорить, это появится здесь",
+"en": "When the teacher starts speaking, it will appear here"
+},
+"Katta ekrandan chiqish": {
+"ru": "Выйти из полноэкранного режима",
+"en": "Exit large screen"
+},
+"Jonli": {
+"ru": "В прямом эфире",
+"en": "Live"
+},
+"Saqlab qoʻyish": {
+"ru": "Сохранить",
+"en": "Save"
+},
+"Oʻqituvchi hozir aytmoqda": {
+"ru": "Преподаватель сейчас говорит",
+"en": "Teacher is speaking now"
+},
+"Doskani va oʻqituvchi tushuntirishini saqlab qoʻyish": {
+"ru": "Сохранить доску и объяснение преподавателя",
+"en": "Save board and teacher’s explanation"
+},
+"Qoʻl koʻtarish": {
+"ru": "Поднять руку",
+"en": "Raise hand"
+},
+"Oʻqituvchiga savol yozing…": {
+"ru": "Напишите вопрос преподавателю…",
+"en": "Write a question to the teacher…"
+},
+"Tushunmadim": {
+"ru": "Не понял",
+"en": "I don’t understand"
+},
+"Qoʻl": {
+"ru": "Рука",
+"en": "Hand"
+},
+"Yuborish": {
+"ru": "Отправить",
+"en": "Send"
+},
+"Belgilandi": {
+"ru": "Отмечено",
+"en": "Marked"
+},
+"Oʻqituvchi buni koʻradi": {
+"ru": "Преподаватель видит это",
+"en": "Teacher sees this"
+},
+"Qoʻlingiz koʻtarildi, oʻqituvchi koʻradi": {
+"ru": "Ваша рука поднята, преподаватель видит",
+"en": "Your hand is raised, teacher sees it"
+},
+"Qoʻl tushirildi": {
+"ru": "Рука опущена",
+"en": "Hand lowered"
+},
+"Oʻqituvchiga bildirildi": {
+"ru": "Сообщено преподавателю",
+"en": "Notified the teacher"
+},
+"Savolingiz oʻqituvchiga yuborildi": {
+"ru": "Ваш вопрос отправлен преподавателю",
+"en": "Your question was sent to the teacher"
+},
+"Toʻgʻri topdingiz!": {
+"ru": "Верно!",
+"en": "Correct!"
+},
+"Toʻgʻri javob yashil bilan belgilandi.": {
+"ru": "Правильный ответ отмечен зелёным",
+"en": "Correct answer highlighted in green"
+},
+"Javobingiz qabul qilindi. Natija tez orada ochiladi.": {
+"ru": "Ваш ответ принят. Результат будет доступен скоро",
+"en": "Your answer was accepted. Results will be available soon"
+},
+"Javobni tanlang.": {
+"ru": "Выберите ответ",
+"en": "Select an answer"
+},
+"Dars yakunlandi": {
+"ru": "Занятие завершено",
+"en": "Class finished"
+},
+"Oʻqituvchi darsni saqladi. Konspektni oʻqing va mini-testni topshiring.": {
+"ru": "Преподаватель сохранил занятие. Читайте конспект и сдайте мини‑тест",
+"en": "Teacher saved the class. Read the notes and submit the mini‑test"
+},
+"Konspekt va test tayyor": {
+"ru": "Конспект и тест готовы",
+"en": "Notes and test ready"
+},
+"Davomatdan oʻting": {
+"ru": "Пройдите посещаемость",
+"en": "Mark attendance"
+},
+"Dars davomatdan oʻtgach ochiladi. Ism familiyangizni yozing, oʻqituvchi sizni shu ism bilan koʻradi.": {
+"ru": "Занятие откроется после отметки посещаемости. Введите имя и фамилию, преподаватель увидит их",
+"en": "Class opens after attendance is marked. Enter your name and surname, the teacher will see them"
+},
+"Darsga kirish": {
+"ru": "Войти в занятие",
+"en": "Enter class"
+},
+"Ism familiyangizni yozing": {
+"ru": "Введите имя и фамилию",
+"en": "Enter your name and surname"
+},
+"Davomatga yozildingiz, dars ochildi": {
+"ru": "Вы отметились, занятие открыто",
+"en": "Attendance recorded, class opened"
+},
+"Saqlandi: doska va ovozli tushuntirish. «Mening darslarim»da topasiz": {
+"ru": "Сохранено: доска и аудио‑объяснение. Найдёте в «Мои занятия»",
+"en": "Saved: board and audio explanation. Find it in “My classes”"
+},
+"Yozilmoqda · toʻxtatish": {
+"ru": "Запись · остановка",
+"en": "Recording · stop"
+},
+"Yozilmoqda": {
+"ru": "Запись",
+"en": "Recording"
+},
+"· toʻxtatish": {
+"ru": "· остановка",
+"en": "· stop"
+},
+"Doska saqlandi, tushuntirish yozilmoqda": {
+"ru": "Доска сохранена, пишется объяснение",
+"en": "Board saved, explanation being written"
+},
+"Doska saqlandi. Ovoz yozilmadi: mikrofonga ruxsat bering": {
+"ru": "Доска сохранена. Не записан звук: предоставьте доступ к микрофону",
+"en": "Board saved. No audio recorded: grant microphone permission"
+},
+"Oʻqituvchi efirni yakunladi": {
+"ru": "Учитель завершил трансляцию",
+"en": "Teacher ended the broadcast"
+},
+"Oʻqituvchi efiri hozircha topilmadi. Internetni tekshirib, qayta urinib koʻring.": {
+"ru": "Трансляция учителя пока не найдена. Проверьте интернет и попробуйте снова",
+"en": "Teacher's broadcast not found yet. Check your internet and try again"
+},
+"Qayta ulanish": {
+"ru": "Повторное подключение",
+"en": "Reconnect"
+},
+"Hali saqlangan joy yoʻq": {
+"ru": "Пока нет сохранённого места",
+"en": "No saved location yet"
+},
+"Jonli darsda tushunmagan joyingizda «Saqlab qoʻyish» tugmasini bosing. Doska va oʻqituvchining tushuntirishi shu yerga saqlanadi.": {
+"ru": "Во время живого урока нажмите «Сохранить», если что‑то не поняли. Доска и объяснение учителя сохранятся здесь",
+"en": "During a live lesson tap “Save” if you didn’t understand something. The board and teacher’s explanation will be saved here"
+},
+"Doska boʻsh edi": {
+"ru": "Доска пуста",
+"en": "Board is empty"
+},
+"Oʻqituvchi tushuntirishi": {
+"ru": "Объяснение учителя",
+"en": "Teacher’s explanation"
+},
+"Ovoz yozilmagan.": {
+"ru": "Аудио не записано",
+"en": "Audio not recorded"
+},
+"Oʻqituvchi aytgan gaplar (": {
+"ru": "Фразы учителя (",
+"en": "Teacher’s phrases ("
+},
+"bilan suhbatni ochish": {
+"ru": "открыть чат с",
+"en": "open chat with"
+},
+"Baribir tushunmadingizmi? Oʻqituvchidan soʻrang…": {
+"ru": "Все ещё не понятно? Спросите учителя…",
+"en": "Still don’t get it? Ask the teacher…"
+},
+"Oʻqituvchidan soʻrash": {
+"ru": "Спросить учителя",
+"en": "Ask the teacher"
+},
+"Savolingizni yozing": {
+"ru": "Введите ваш вопрос",
+"en": "Type your question"
+},
+"Bu brauzerda kamera ishlamaydi, kodni kiriting": {
+"ru": "Камера не работает в этом браузере, введите код",
+"en": "Camera not supported in this browser, enter code"
+},
+"Kameraga ruxsat berilmadi. Sozlamalardan ruxsat bering yoki kodni kiriting": {
+"ru": "Доступ к камере запрещён. Разрешите в настройках или введите код",
+"en": "Camera permission denied. Allow it in settings or enter code"
+},
+"Skaner yuklanmadi, kodni kiriting": {
+"ru": "Сканер не загрузился, введите код",
+"en": "Scanner failed to load, enter code"
+},
+"Darsga ulanmoqda…": {
+"ru": "Подключаемся к уроку…",
+"en": "Connecting to class…"
+},
+"Bu ASISTA efir kodi emas": {
+"ru": "Это не код трансляции ASISTA",
+"en": "This is not an ASISTA broadcast code"
+},
+"Savol yoki fikringizni yozing": {
+"ru": "Введите ваш вопрос или комментарий",
+"en": "Write your question or comment"
+},
+"Darsga qoʻshilsangiz yoki guruhga kirsangiz, oʻqituvchilaringiz shu yerda chiqadi.": {
+"ru": "Если вы присоединитесь к уроку или группе, учителя появятся здесь",
+"en": "When you join a class or group, your teachers will appear here"
+},
+"Tasdiqlangan": {
+"ru": "Подтверждён",
+"en": "Verified"
+},
+"Tasdiqlanmagan": {
+"ru": "Не подтверждён",
+"en": "Unverified"
+},
+"Email": {
+"ru": "Электронная почта",
+"en": "Email"
+},
+"Telefon raqami": {
+"ru": "Номер телефона",
+"en": "Phone number"
+},
+"Tez kunda": {
+"ru": "Скоро",
+"en": "Coming soon"
+},
+"Google bilan bogʻlash · tez kunda": {
+"ru": "Подключить Google · скоро",
+"en": "Link with Google · coming soon"
+},
+"kirish uchun": {
+"ru": "для входа",
+"en": "to sign in"
+},
+"Almashtirish": {
+"ru": "Сменить",
+"en": "Change"
+},
+"Kod yuborish": {
+"ru": "Отправить код",
+"en": "Send code"
+},
+"Bekor": {
+"ru": "Отмена",
+"en": "Cancel"
+},
+"Email biriktiring: tasdiqlangach u bilan ham kira olasiz va xabarnomalar oladi.": {
+"ru": "Привяжите email: после подтверждения вы сможете входить и получать уведомления",
+"en": "Link an email: after verification you can sign in and receive notifications"
+},
+"Telefon raqamini biriktiring: tasdiqlangach raqam bilan ham kira olasiz.": {
+"ru": "Привяжите номер телефона: после подтверждения вы сможете входить по номеру",
+"en": "Link a phone number: after verification you can sign in with it"
+},
+"Biriktirish": {
+"ru": "Привязать",
+"en": "Link"
+},
+"Tasdiqlangan email bilan login qilish mumkin.": {
+"ru": "Вход возможен только с подтверждённым email",
+"en": "Login is possible only with a verified email"
+},
+"Tasdiqlanmagan raqam faqat profilda koʻrinadi, login uchun ishlamaydi.": {
+"ru": "Неподтверждённый номер виден только в профиле и не используется для входа",
+"en": "Unverified number is visible only in profile and cannot be used for login"
+},
+"Rasm yuklash": {
+"ru": "Загрузить изображение",
+"en": "Upload image"
+},
+"Rasmni oʻchirish": {
+"ru": "Удалить изображение",
+"en": "Delete image"
+},
+"JPG, PNG yoki WEBP · markazidan kvadrat qilib qirqiladi": {
+"ru": "JPG, PNG или WEBP · будет обрезано до квадрата",
+"en": "JPG, PNG or WEBP · will be cropped to a square"
+},
+"Lavozim": {
+"ru": "Должность",
+"en": "Position"
+},
+"Dotsent": {
+"ru": "Доцент",
+"en": "Associate Professor"
+},
+"Kafedra": {
+"ru": "Кафедра",
+"en": "Department"
+},
+"Universitet": {
+"ru": "Университет",
+"en": "University"
+},
+"Fanlar (vergul bilan)": {
+"ru": "Предметы (через запятую)",
+"en": "Subjects (comma‑separated)"
+},
+"Bitta dars, daqiqa": {
+"ru": "Один урок, минута",
+"en": "One lesson, minute"
+},
+"Oʻzingiz haqingizda: taʼlim, tajriba, qiziqishlar…": {
+"ru": "О себе: образование, опыт, интересы…",
+"en": "About you: education, experience, interests…"
+},
+"Avtobiografiya": {
+"ru": "Автобиография",
+"en": "Autobiography"
+},
+"Tasdiqlash": {
+"ru": "Подтвердить",
+"en": "Confirm"
+},
+"Bildirishnomalar": {
+"ru": "Уведомления",
+"en": "Notifications"
+},
+"Guruhda dars boshlanganda yoki dars vaqti yaqinlashganda telefoningizga xabar keladi.": {
+"ru": "Когда в группе начинается урок или приближается время занятия, на ваш телефон приходит сообщение.",
+"en": "When a class starts in the group or the lesson time approaches, you’ll receive a notification on your phone."
+},
+"Bildirishnomalarni yoqish": {
+"ru": "Включить уведомления",
+"en": "Enable notifications"
+},
+"Parolni yangilash": {
+"ru": "Обновить пароль",
+"en": "Update password"
+},
+"Joriy va yangi parolni yozing": {
+"ru": "Введите текущий и новый пароль",
+"en": "Enter current and new password"
+},
+"Parol yangilandi. Boshqa qurilmalardagi sessiyalar yopildi": {
+"ru": "Пароль обновлён. Сессии на других устройствах закрыты",
+"en": "Password updated. Sessions on other devices have been closed"
+},
+"Bildirishnomalar yoqildi": {
+"ru": "Уведомления включены",
+"en": "Notifications enabled"
+},
+"Rasm oʻchirildi": {
+"ru": "Изображение удалено",
+"en": "Image deleted"
+},
+"Emailda @ belgisi boʻlishi kerak": {
+"ru": "В адресе электронной почты должен быть символ @",
+"en": "Email must contain @"
+},
+"Email toʻliq emas, masalan: ism@gmail.com": {
+"ru": "Неполный email, например: name@gmail.com",
+"en": "Incomplete email, e.g., name@gmail.com"
+},
+"Enter": {
+"ru": "Enter",
+"en": "Enter"
+},
+"Yangi raqamga SMS orqali kelgan kodni kiriting": {
+"ru": "Введите код, полученный по SMS на новый номер",
+"en": "Enter the code sent via SMS to the new number"
+},
+"Yangi emailga kelgan kodni kiriting": {
+"ru": "Введите код, полученный на новый email",
+"en": "Enter the code sent to the new email"
+},
+"SMS orqali kelgan kodni kiriting": {
+"ru": "Введите код, полученный по SMS",
+"en": "Enter the code received via SMS"
+},
+"Emailga kelgan kodni kiriting": {
+"ru": "Введите код, полученный на email",
+"en": "Enter the code received via email"
+},
+"Tasdiqlandi": {
+"ru": "Подтверждено",
+"en": "Confirmed"
+},
+"Avtobiografiya hali yozilmagan.": {
+"ru": "Автобиография ещё не написана.",
+"en": "Autobiography not written yet."
+},
+"· tasdiqlanmagan": {
+"ru": "· не подтверждено",
+"en": "· not confirmed"
+},
+"iPhoneʼda bildirishnoma uchun ASISTA ni bosh ekranga oʻrnating": {
+"ru": "Установите ASISTA на главный экран iPhone для уведомлений",
+"en": "Add ASISTA to the iPhone home screen for notifications"
+},
+"Bu brauzer bildirishnomalarni qoʻllamaydi": {
+"ru": "Этот браузер не поддерживает уведомления",
+"en": "This browser does not support notifications"
+},
+"Bildirishnomaga ruxsat berilmadi. Brauzer sozlamalaridan ruxsat bering": {
+"ru": "Разрешение на уведомления отклонено. Дайте разрешение в настройках браузера",
+"en": "Notification permission denied. Grant permission in browser settings"
+},
+"Server bildirishnomaga sozlanmagan": {
+"ru": "Сервер не настроен для уведомлений",
+"en": "Server not configured for notifications"
+},
+"Yoqilgan": {
+"ru": "Включено",
+"en": "On"
+},
+"Bloklangan": {
+"ru": "Заблокировано",
+"en": "Blocked"
+},
+"Qoʻllanmaydi": {
+"ru": "Не поддерживается",
+"en": "Unsupported"
+},
+"Oʻchiq": {
+"ru": "Открыто",
+"en": "Open"
+},
+"Hammasini oʻqildi": {
+"ru": "Все прочитано",
+"en": "All read"
+},
+"Hozircha bildirishnoma yoʻq.": {
+"ru": "Пока уведомлений нет.",
+"en": "No notifications yet."
+},
+"Suhbatlar": {
+"ru": "Чаты",
+"en": "Chats"
+},
+"Suhbatni tanlang": {
+"ru": "Выберите чат",
+"en": "Select chat"
+},
+"Siz:": {
+"ru": "Вы:",
+"en": "You:"
+},
+"Suhbatni boshlang": {
+"ru": "Начать чат",
+"en": "Start chat"
+},
+"Hali suhbat yoʻq.": {
+"ru": "Чаты отсутствуют.",
+"en": "No chats yet."
+},
+"📌 Saqlangan joy:": {
+"ru": "📌 Сохранённое место:",
+"en": "📌 Saved location:"
+},
+"Birinchi xabarni yozing.": {
+"ru": "Напишите первое сообщение.",
+"en": "Write the first message."
+},
+"Xabar yozing…": {
+"ru": "Введите сообщение…",
+"en": "Type a message…"
+},
+"Xabar": {
+"ru": "Сообщение",
+"en": "Message"
+},
+"AI javob qoralamasi": {
+"ru": "Черновик ответа AI",
+"en": "AI response draft"
+},
+"oʻqildi": {
+"ru": "прочитано",
+"en": "read"
+},
+"Narx": {
+"ru": "Цена",
+"en": "Price"
+},
+"Miqdor": {
+"ru": "Количество",
+"en": "Quantity"
+},
+"Manba:": {
+"ru": "Источник:",
+"en": "Source:"
+},
+"qoʻnganda": {
+"ru": "при звонке",
+"en": "when ringing"
+},
+"Oʻrnatildi ✓": {
+"ru": "Установлено ✓",
+"en": "Installed ✓"
+},
+"Endi ASISTA ni bosh ekrandagi belgidan oching.": {
+"ru": "Теперь откройте ASISTA через значок на главном экране.",
+"en": "Now open ASISTA from the home‑screen icon."
+},
+"(«На экран Домой» / «Bosh ekranga»)": {
+"ru": "(«На экран Домой» / «Bosh ekranga»)",
+"en": "(«To Home Screen» / «Bosh ekranga»)"
+},
+") tugmasini bosing": {
+"ru": ") нажмите кнопку",
+"en": ") tap the button"
+},
+"Roʻyxatdan": {
+"ru": "Зарегистрируйтесь",
+"en": "Register"
+},
+"ni toping. Koʻrinmasa,": {
+"ru": "найдите. Если не видно,",
+"en": "find it. If not visible,"
+},
+"ni bosing": {
+"ru": "нажмите",
+"en": "tap"
+},
+"Oʻng yuqoridagi": {
+"ru": "В правом верхнем углу",
+"en": "Top right corner"
+},
+"Yuqori oʻngdagi": {
+"ru": "В правом верхнем",
+"en": "Top right"
+},
+"Pastdagi": {
+"ru": "Внизу",
+"en": "Bottom"
+},
+"Ulashish": {
+"ru": "Поделиться",
+"en": "Share"
+},
+"tugmasini bosing": {
+"ru": "нажмите кнопку",
+"en": "press the button"
+},
+"Roʻyxatni pastga surib,": {
+"ru": "Проведите список вниз,",
+"en": "Swipe the list down,"
+},
+"belgisini bosing": {
+"ru": "нажмите значок",
+"en": "tap the icon"
+},
+"menyuni bosing": {
+"ru": "нажмите меню",
+"en": "tap the menu"
+},
+"Menyuni oching va": {
+"ru": "Откройте меню и",
+"en": "Open the menu and"
+},
+"Brauzer menyusini oching": {
+"ru": "Откройте меню браузера",
+"en": "Open the browser menu"
+},
+"Koʻrinmasa, havolani": {
+"ru": "Если не отображается, ссылку",
+"en": "If not visible, the link"
+},
+"Chrome": {
+"ru": "Chrome",
+"en": "Chrome"
+},
+"da oching": {
+"ru": "откройте в",
+"en": "open in"
+},
+"Darsni qulay kuzatish, ovozli saqlash va katta ekran uchun ASISTA ni telefoningizga oʻrnating.": {
+"ru": "Установите ASISTA на телефон для удобного просмотра урока, сохранения аудио и большого экрана.",
+"en": "Install ASISTA on your phone for comfortable lesson viewing, audio saving and large‑screen use."
+},
+"Doskani toʻliq ekranda, brauzer panellarisiz ishlatish uchun ASISTA ni telefoningizga oʻrnating.": {
+"ru": "Установите ASISTA на телефон для полного экрана без панелей браузера.",
+"en": "Install ASISTA on your phone to use full‑screen without browser panels."
+},
+"Brauzerda oching": {
+"ru": "Откройте в браузере",
+"en": "Open in browser"
+},
+"Bu ilova ichidagi brauzerda ASISTA ni oʻrnatib boʻlmaydi. Havolani": {
+"ru": "Внутри приложения установить ASISTA нельзя. Откройте ссылку",
+"en": "ASISTA cannot be installed in the in‑app browser. Open the link"
+},
+"Safari": {
+"ru": "Safari",
+"en": "Safari"
+},
+"da oching.": {
+"ru": "в Safari.",
+"en": "in Safari."
+},
+"Yuqoridagi": {
+"ru": "Вышеприведённый",
+"en": "Above"
+},
+"«Brauzerda ochish»": {
+"ru": "«Открыть в браузере»",
+"en": "«Open in browser»"
+},
+"ASISTA ilovasini oʻrnating": {
+"ru": "Установите приложение ASISTA",
+"en": "Install the ASISTA app"
+},
+"Bosh ekrandagi": {
+"ru": "С главного экрана",
+"en": "From the home screen"
+},
+"belgisidan oching": {
+"ru": "откройте значок",
+"en": "open the icon"
+},
+"Ilovani ochib shu kodni kiriting": {
+"ru": "Откройте приложение и введите этот код",
+"en": "Open the app and enter this code"
+},
+"Ilovani oʻrnatish": {
+"ru": "Установить приложение",
+"en": "Install app"
+},
+"Hozircha brauzerda davom etish": {
+"ru": "Продолжить в браузере",
+"en": "Continue in browser"
+},
+"Pifagor": {
+"ru": "Пифагор",
+"en": "Pythagoras"
+},
+"Nyuton": {
+"ru": "Ньютон",
+"en": "Newton"
+},
+"Python": {
+"ru": "Python",
+"en": "Python"
+},
+"Glowing hover": {
+"ru": "Светящееся наведение",
+"en": "Glowing hover"
+},
+"Pill animatsiyalar": {
+"ru": "Анимация «pill»",
+"en": "Pill animations"
+},
+"Proyektor rejimi": {
+"ru": "Режим проектора",
+"en": "Projector mode"
+},
+"Mavzuni almashtirish": {
+"ru": "Сменить тему",
+"en": "Switch topic"
+},
+"Nutqni tanish usuli": {
+"ru": "Метод распознавания речи",
+"en": "Speech recognition method"
+},
+"Yoki gap yozing: masalan, fotosintez qanday kechadi": {
+"ru": "Или введите запрос, например, как происходит фотосинтез",
+"en": "Or type a query, e.g., how photosynthesis occurs"
+},
+"Masalan: Elastiklik qaysi darsda tushuntirilgan?": {
+"ru": "Например: в каком уроке объясняется гибкость?",
+"en": "Example: Which lesson covers elasticity?"
+},
+"Mikrofon": {
+"ru": "Микрофон",
+"en": "Microphone"
+},
+"Chiqish (Esc)": {
+"ru": "Выход (Esc)",
+"en": "Exit (Esc)"
+},
+"Proyektor rejimidan chiqish": {
+"ru": "Выйти из режима проектора",
+"en": "Exit projector mode"
+},
+"AI oʻquv doskasi": {
+"ru": "AI учебная доска",
+"en": "AI learning board"
+},
+"Rahbariyat": {
+"ru": "Руководство",
+"en": "Management"
+},
+"AI tinglash": {
+"ru": "AI прослушивание",
+"en": "AI listening"
+},
+"Brauzer": {
+"ru": "Браузер",
+"en": "Browser"
+},
+"Oʻzbekcha": {
+"ru": "Узбекский",
+"en": "Uzbek"
+},
+"English": {
+"ru": "English",
+"en": "English"
+},
+"Tozalash": {
+"ru": "Очистить",
+"en": "Clear"
+},
+"Darsni tugatish": {
+"ru": "Завершить урок",
+"en": "Finish lesson"
+},
+"Mikrofonni yoqing yoki bir mavzuni sinab koʻring.": {
+"ru": "Включите микрофон или попробуйте тему",
+"en": "Turn on the microphone or try a topic"
+},
+"Nyuton qonuni": {
+"ru": "Закон Ньютона",
+"en": "Newton's law"
+},
+"Qayta chizish": {
+"ru": "Перерисовать",
+"en": "Redraw"
+},
+"Talab": {
+"ru": "Студент",
+"en": "Student"
+},
+"Taklif": {
+"ru": "Предложение",
+"en": "Suggestion"
+},
+"Auditoriya": {
+"ru": "Аудитория",
+"en": "Classroom"
+},
+"AI har bir gapni tinglaydi va mavzuga mos grafik, jadval yoki misolni doskaga yozadi. Tugmalar:": {
+"ru": "AI слушает каждое предложение и записывает на доску график, таблицу или пример, соответствующий теме. Кнопки:",
+"en": "AI listens to each sentence and writes a relevant chart, table or example on the board. Buttons:"
+},
+"Barcha darslar": {
+"ru": "Все занятия",
+"en": "All lessons"
+},
+"Fanlar boʻyicha": {
+"ru": "По предметам",
+"en": "By subjects"
+},
+"Soʻnggi darslar": {
+"ru": "Последние занятия",
+"en": "Recent lessons"
+},
+"Monitoring jazolash uchun emas, taʼlim sifatini oshirish uchun.": {
+"ru": "Мониторинг — не для наказания, а для повышения качества обучения.",
+"en": "Monitoring is for improving education quality, not for punishment."
+},
+"Faollik": {
+"ru": "Активность",
+"en": "Engagement"
+},
+"oxirgi 8 hafta, darslar soni": {
+"ru": "за последние 8 недель, количество занятий",
+"en": "last 8 weeks, lesson count"
+},
+"Keyingi darsga tayyorgarlik": {
+"ru": "Подготовка к следующему занятию",
+"en": "Preparation for the next lesson"
+},
+"Darslar tarixi": {
+"ru": "История занятий",
+"en": "Lesson history"
+},
+"ASISTA dars": {
+"ru": "Урок ASISTA",
+"en": "ASISTA lesson"
+},
+"Skaner": {
+"ru": "Сканер",
+"en": "Scanner"
+},
+"Saqlangan": {
+"ru": "Сохранено",
+"en": "Saved"
+},
+"Boʻr bilan chizish mumkin boʻlgan doska": {
+"ru": "Доска, на которой можно рисовать маркером",
+"en": "Board that can be drawn on with a marker"
+},
+"Boʻr ranglari": {
+"ru": "Цвета маркера",
+"en": "Marker colors"
+},
+"Asosiy boʻr": {
+"ru": "Основной маркер",
+"en": "Primary marker"
+},
+"Koʻk boʻr": {
+"ru": "Синий маркер",
+"en": "Blue marker"
+},
+"Qizil boʻr": {
+"ru": "Красный маркер",
+"en": "Red marker"
+},
+"Yashil boʻr": {
+"ru": "Зелёный маркер",
+"en": "Green marker"
+},
+"Bu sahifa doskadan oʻchirilgan": {
+"ru": "Эта страница удалена с доски",
+"en": "This page has been removed from the board"
+},
+"Siz izlagan sahifa topilmadi. Havola eskirgan, dars tugagan yoki manzil xato yozilgan boʻlishi mumkin.": {
+"ru": "Страница не найдена. Ссылка устарела, урок завершён или адрес введён неверно.",
+"en": "The page you’re looking for wasn’t found. The link may be expired, the lesson finished, or the address typed incorrectly."
+},
+"Bosh sahifa": {
+"ru": "Главная",
+"en": "Home"
+},
+"Orqaga qaytish": {
+"ru": "Назад",
+"en": "Back"
+},
+"Kutayotganingizda doskaga chizing ✎": {
+"ru": "Пока ждёте, рисуйте на доске ✎",
+"en": "While waiting, draw on the board ✎"
+},
+"Doskani tozalash": {
+"ru": "Очистить доску",
+"en": "Clear board"
+},
+"Iqtisodiyot kafedrasi": {
+"ru": "Кафедра экономики",
+"en": "Economics department"
+},
+"JSON notoʻgʻri": {
+"ru": "Неверный JSON",
+"en": "Invalid JSON"
+},
+"AI kaliti sozlanmagan": {
+"ru": "AI‑ключ не настроен",
+"en": "AI key not configured"
+},
+"AI javob bermadi, qayta urinib koʻring": {
+"ru": "AI не ответил, попробуйте снова",
+"en": "AI did not respond, please try again"
+},
+"Juda koʻp urinish, bir daqiqadan keyin qayta urining": {
+"ru": "Слишком много попыток, повторите через минуту",
+"en": "Too many attempts, try again in a minute"
+},
+"Login yoki email 3-64 belgi boʻlsin: lotin harflari, raqam va . _ - @ belgilari": {
+"ru": "Логин или email: 3‑64 символа, латиница, цифры и . _ - @",
+"en": "Login or email: 3‑64 characters, Latin letters, numbers and . _ - @"
+},
+"Parol kamida 6 belgi boʻlsin": {
+"ru": "Пароль минимум 6 символов",
+"en": "Password must be at least 6 characters"
+},
+"Bu login band, boshqasini tanlang": {
+"ru": "Этот логин занят, выберите другой",
+"en": "This login is taken, choose another"
+},
+"Login yoki parol notoʻgʻri": {
+"ru": "Неправильный логин или пароль",
+"en": "Incorrect login or password"
+},
+"Faqat talaba akkaunti uchun": {
+"ru": "Только для студенческих аккаунтов",
+"en": "For student accounts only"
+},
+"Joriy parol notoʻgʻri": {
+"ru": "Текущий пароль неверен",
+"en": "Current password is incorrect"
+},
+"Yangi parol kamida 6 belgi boʻlsin": {
+"ru": "Новый пароль минимум 6 символов",
+"en": "New password must be at least 6 characters"
+},
+"Juda koʻp yuklash, biroz kuting": {
+"ru": "Слишком много загрузок, подождите",
+"en": "Too many uploads, please wait"
+},
+"Fayl tanlanmagan": {
+"ru": "Файл не выбран",
+"en": "No file selected"
+},
+"Fayl 15 MB dan katta boʻlmasin": {
+"ru": "Файл не более 15 MB",
+"en": "File must not exceed 15 MB"
+},
+"Koʻpi bilan 30 ta material. Keraksizlarini oʻchiring": {
+"ru": "Максимум 30 материалов. Удалите лишние",
+"en": "Up to 30 items. Remove unnecessary ones"
+},
+"Juda koʻp soʻrov, biroz kuting": {
+"ru": "Слишком много запросов, подождите",
+"en": "Too many requests, please wait"
+},
+"Juda koʻp soʻrov": {
+"ru": "Слишком много запросов",
+"en": "Too many requests"
+},
+"Dars matni boʻsh": {
+"ru": "Текст урока пуст",
+"en": "Lesson text is empty"
+},
+"Savol boʻsh": {
+"ru": "Вопрос пуст",
+"en": "Question is empty"
+},
+"Hali saqlangan dars yoʻq. Jonli darsni tugatib saqlang, keyin shu yerdan qidirasiz.": {
+"ru": "Нет сохранённых уроков. Завершите живой урок и сохраните его, затем ищите здесь.",
+"en": "No saved lessons. Finish a live lesson and save it, then search here."
+},
+"Nutqni tanib boʻlmadi": {
+"ru": "Не удалось распознать речь",
+"en": "Speech could not be recognized"
+},
+"Dars topilmadi": {
+"ru": "Урок не найден",
+"en": "Lesson not found"
+},
+"Mavzu kerak": {
+"ru": "Требуется тема",
+"en": "Topic required"
+},
+"Mavzu boʻsh boʻlmasin": {
+"ru": "Тема не должна быть пустой",
+"en": "Topic must not be empty"
+},
+"Ism boʻsh boʻlmasin": {
+"ru": "Имя не должно быть пустым",
+"en": "Name must not be empty"
+},
+"Dars davomiyligi son boʻlsin": {
+"ru": "Продолжительность урока должна быть числом",
+"en": "Lesson duration must be a number"
+},
+"Hali dars yoʻq. Keyingi dars mavzusini yozing": {
+"ru": "Уроков пока нет. Введите тему следующего урока",
+"en": "No lessons yet. Enter the next lesson’s topic"
+},
+"Reja yoʻq": {
+"ru": "План отсутствует",
+"en": "No plan"
+},
+"Notoʻgʻri band": {
+"ru": "Неверный пункт",
+"en": "Invalid item"
+},
+"Dars boshlandi: «": {
+"ru": "Урок начался: «",
+"en": "Lesson started: «"
+},
+"jonli darsni boshladi. Kirish uchun bosing": {
+"ru": "начал живой урок. Нажмите для входа",
+"en": "started a live lesson. Tap to join"
+},
+"Jonli efir topilmadi yoki tugagan": {
+"ru": "Живой эфир не найден или завершён",
+"en": "Live broadcast not found or ended"
+},
+"Dars topilmadi yoki havola bekor qilingan": {
+"ru": "Урок не найден или ссылка аннулирована",
+"en": "Lesson not found or link revoked"
+},
+"Juda koʻp urinish, biroz kuting": {
+"ru": "Слишком много попыток, подождите",
+"en": "Too many attempts, please wait"
+},
+"Ismingizni yozing": {
+"ru": "Введите ваше имя",
+"en": "Enter your name"
+},
+"Sahifani yangilang": {
+"ru": "Обновите страницу",
+"en": "Refresh page"
+},
+"Juda tez, biroz kuting": {
+"ru": "Слишком быстро, подождите",
+"en": "Too fast, please wait"
+},
+"Bu dars faqat «": {
+"ru": "Этот урок только для «",
+"en": "This lesson is for «"
+},
+"» aʼzolari uchun. Talaba akkauntingiz bilan kiring va guruhga qoʻshiling": {
+"ru": "» участников. Войдите в аккаунт студента и присоединитесь к группе",
+"en": "» members. Log in with a student account and join the group"
+},
+"Efir toʻlgan": {
+"ru": "Эфир завершён",
+"en": "Broadcast ended"
+},
+"Juda koʻp savol, biroz kuting": {
+"ru": "Слишком много вопросов, подождите",
+"en": "Too many questions, please wait"
+},
+"Savolni yozing": {
+"ru": "Введите вопрос",
+"en": "Type the question"
+},
+"Avval ismingizni yozib darsga qoʻshiling": {
+"ru": "Сначала введите имя и присоединитесь к уроку",
+"en": "First enter your name and join the lesson"
+},
+"Soʻrovnoma yopilgan": {
+"ru": "Опрос закрыт",
+"en": "Poll closed"
+},
+"Variantni tanlang": {
+"ru": "Выберите вариант",
+"en": "Select an option"
+},
+"Avval biroz gapiring: savol shu gaplardan tuziladi": {
+"ru": "Сначала скажите немного: вопрос формируется из этих фраз",
+"en": "Speak a bit first: the question will be built from these phrases"
+},
+"AI savol tuza olmadi, qayta urinib koʻring": {
+"ru": "AI не смог сформировать вопрос, попробуйте снова",
+"en": "AI couldn’t generate a question, please try again"
+},
+"Savol va kamida 2 ta variant kerak": {
+"ru": "Нужен вопрос и минимум 2 варианта ответа",
+"en": "A question and at least 2 options are required"
+},
+"Soʻrovnoma yoʻq": {
+"ru": "Опрос отсутствует",
+"en": "No poll"
+},
+"Bu boʻlim faqat rahbariyat uchun": {
+"ru": "Этот раздел только для руководства",
+"en": "This section is for management only"
+},
+"Saqlangan joy topilmadi": {
+"ru": "Сохранённое место не найдено",
+"en": "Saved location not found"
+},
+"Bugun juda koʻp saqlandi": {
+"ru": "Сегодня слишком много сохранений",
+"en": "Too many saves today"
+},
+"Ovoz juda uzun": {
+"ru": "Запись слишком длинная",
+"en": "Audio too long"
+},
+"Ovoz yoʻq": {
+"ru": "Запись отсутствует",
+"en": "No audio"
+},
+"Javob matnini yozing": {
+"ru": "Введите текст ответа",
+"en": "Enter answer text"
+},
+"Email notoʻgʻri, masalan: ism@gmail.com": {
+"ru": "Неверный email, пример: ism@gmail.com",
+"en": "Invalid email, e.g., ism@gmail.com"
+},
+"Telefon raqami notoʻgʻri, masalan: +998 90 123 45 67": {
+"ru": "Неверный номер телефона, пример: +998 90 123 45 67",
+"en": "Invalid phone number, e.g., +998 90 123 45 67"
+},
+"Rasm tanlanmagan": {
+"ru": "Изображение не выбрано",
+"en": "No image selected"
+},
+"Rasm 8 MB dan katta boʻlmasin": {
+"ru": "Изображение не должно превышать 8 MB",
+"en": "Image must be ≤ 8 MB"
+},
+"Rasm oʻqilmadi. JPG, PNG yoki WEBP yuklang": {
+"ru": "Не удалось загрузить изображение. Загрузите JPG, PNG или WEBP",
+"en": "Image could not be read. Upload JPG, PNG or WEBP"
+},
+"SMS xizmati hali ulanmagan. Ulangach, tasdiqlash kodi shu raqamga yuboriladi": {
+"ru": "SMS‑служба не подключена. После подключения код подтверждения будет отправлен на этот номер",
+"en": "SMS service not connected. Once enabled, a verification code will be sent to this number"
+},
+"SMS provayderi sozlanmagan": {
+"ru": "SMS‑провайдер не настроен",
+"en": "SMS provider not configured"
+},
+"Email xizmati hali ulanmagan. Google orqali kirish qoʻshilganda email avtomatik tasdiqlanadi": {
+"ru": "Email‑служба не подключена. При входе через Google email будет подтверждён автоматически",
+"en": "Email service not connected. When logging in via Google, email will be auto‑verified"
+},
+"Email provayderi sozlanmagan": {
+"ru": "Email‑провайдер не настроен",
+"en": "Email provider not configured"
+},
+"Juda tez. Bir daqiqadan keyin qayta soʻrang": {
+"ru": "Слишком быстро. Попробуйте снова через минуту",
+"en": "Too fast. Try again in a minute"
+},
+"Avval": {
+"ru": "Сначала",
+"en": "First"
+},
+"telefon raqamini": {
+"ru": "номер телефона",
+"en": "phone number"
+},
+"kiriting va saqlang": {
+"ru": "введите и сохраните",
+"en": "enter and save"
+},
+"Juda tez. Bir daqiqadan keyin qayta urining": {
+"ru": "Слишком быстро. Попробуйте снова через минуту",
+"en": "Too fast. Try again in a minute"
+},
+"Bu": {
+"ru": "Это",
+"en": "This"
+},
+"boshqa akkauntga bogʻlangan": {
+"ru": "привязан к другому аккаунту",
+"en": "is linked to another account"
+},
+"xizmati ulangach, tasdiqlash kodi yuboriladi": {
+"ru": "после подключения службы будет отправлен код подтверждения",
+"en": "once the service is enabled, a verification code will be sent"
+},
+"Kod eskirgan. Yangi kod soʻrang": {
+"ru": "Код устарел. Запросите новый код",
+"en": "Code is outdated. Request a new code"
+},
+"Kod notoʻgʻri": {
+"ru": "Неверный код",
+"en": "Invalid code"
+},
+"Obuna notoʻgʻri": {
+"ru": "Неверная подписка",
+"en": "Invalid subscription"
+},
+"Guruh nomini yozing": {
+"ru": "Введите название группы",
+"en": "Enter group name"
+},
+"Koʻpi bilan 50 ta guruh": {
+"ru": "Не более 50 групп",
+"en": "Up to 50 groups"
+},
+"Talaba tanlanmagan": {
+"ru": "Студент не выбран",
+"en": "No student selected"
+},
+"Faqat talaba akkauntini qoʻshish mumkin": {
+"ru": "Можно добавить только аккаунт студента",
+"en": "Only student accounts can be added"
+},
+"Bu talaba guruhlaringizda yoʻq": {
+"ru": "Этого студента нет в ваших группах",
+"en": "This student is not in your groups"
+},
+"Oʻtgan vaqtni tanlab boʻlmaydi": {
+"ru": "Нельзя выбрать прошедшее время",
+"en": "Past time cannot be selected"
+},
+"»: yangi dars": {
+"ru": "»: новый урок",
+"en": "»: new lesson"
+},
+"Dars vaqti: «": {
+"ru": "Время урока: «",
+"en": "Lesson time: «"
+},
+"Guruh topilmadi. Havola yoki kodni tekshiring": {
+"ru": "Группа не найдена. Проверьте ссылку или код",
+"en": "Group not found. Check the link or code"
+},
+"Guruh topilmadi yoki havola yangilangan": {
+"ru": "Группа не найдена или ссылка обновлена",
+"en": "Group not found or link has been updated"
+},
+"Juda tez": {
+"ru": "Очень быстро",
+"en": "Very fast"
+},
+"Avval darsga kiring": {
+"ru": "Сначала зайдите в урок",
+"en": "Enter the lesson first"
+},
+"Juda koʻp ochiq oyna": {
+"ru": "Слишком много открытых окон",
+"en": "Too many open windows"
+},
+"sizga xabar yubordi": {
+"ru": "вам отправил сообщение",
+"en": "sent you a message"
+},
+"Oʻqituvchi tanlanmagan": {
+"ru": "Преподаватель не выбран",
+"en": "No teacher selected"
+},
+"Bu oʻqituvchi bilan suhbat yoʻq": {
+"ru": "С этим преподавателем нет чата",
+"en": "No chat with this teacher"
+},
+"Juda tez yozyapsiz, biroz kuting": {
+"ru": "Вы пишете слишком быстро, подождите",
+"en": "You are typing too fast, please wait a moment"
+},
+"Xabar boʻsh": {
+"ru": "Сообщение пустое",
+"en": "Message is empty"
+},
+"Bu oʻqituvchiga yozib boʻlmaydi": {
+"ru": "Нельзя писать этому преподавателю",
+"en": "Cannot write to this teacher"
+},
+"Ruxsat etilmagan manba": {
+"ru": "Недоступный источник",
+"en": "Unauthorized source"
+},
+"Soʻrov juda katta": {
+"ru": "Запрос слишком большой",
+"en": "Request is too large"
+},
+"Kirish talab qilinadi": {
+"ru": "Требуется вход",
+"en": "Login required"
+},
+"Bu boʻlim oʻqituvchilar uchun": {
+"ru": "Этот раздел для преподавателей",
+"en": "This section is for teachers"
+},
+"Server xatosi, qayta urinib koʻring": {
+"ru": "Ошибка сервера, попробуйте снова",
+"en": "Server error, please try again"
+},
+"Daqiqalik cheklov. key berilsa (talaba sid, oʻqituvchi id) shu boʻyicha, aks holda IP boʻyicha.": {
+"ru": "Ограничение по минутам. Если указан ключ (id студента, id преподавателя) — по нему, иначе по IP.",
+"en": "Minute limit. If a key is provided (student id, teacher id) it applies, otherwise it applies per IP."
+},
+"Talaba akkauntga kirganda, shu qurilmada akkauntsiz saqlangan narsalar akkauntga oʻtkaziladi.": {
+"ru": "При входе студента в аккаунт, данные, сохранённые без аккаунта на этом устройстве, переносятся в аккаунт.",
+"en": "When a student logs into an account, data saved locally without an account on that device is transferred to the account."
+},
+"Talaba oʻz ismi va guruhini oʻzgartiradi.": {
+"ru": "Студент может изменить своё имя и группу.",
+"en": "Student can change their name and group."
+},
+"Doska boʻsh. «": {
+"ru": "Доска пуста. «",
+"en": "Board is empty. «"
+},
+"» mavzusi boshlandi. Shu mavzu uchun 2 ta boshlangʻich kartochka chiz": {
+"ru": "» тема началась. Для этой темы нарисуйте 2 начальные карточки",
+"en": "» topic started. Draw 2 starter cards for this topic"
+},
+"(masalan taʼrif va bosqichlar yoki sxema).": {
+"ru": "(например определение и этапы или схема).",
+"en": "(e.g., definition and steps or diagram)."
+},
+"Efirni guruhga bogʻlaydi va aʼzolarga": {
+"ru": "Связывает эфир с группой и участниками",
+"en": "Links the broadcast to the group and members"
+},
+"Talabaning qurilmasi boʻyicha darslari: ochgan havolalari + davomatda qatnashganlari + test natijalari.": {
+"ru": "Уроки студента по устройству: открытые ссылки + посещённые занятия + результаты тестов.",
+"en": "Student's lessons by device: opened links + attended sessions + test results."
+},
+"Talabalar bitta Wi-Fi (bitta IP) ortida boʻladi: asosiy cheklov qurilma boʻyicha, IP boʻyicha esa juda keng.": {
+"ru": "Студенты находятся за одним Wi‑Fi (один IP): ограничение в основном по устройству, по IP — очень широкое.",
+"en": "Students share one Wi‑Fi (one IP): main restriction is device‑based, IP‑based is very broad."
+},
+"saqlab qoʻyish": {
+"ru": "Сохранить",
+"en": "Save"
+},
+"Talaba tugmani bosgan lahza: doska holati va soʻnggi gaplar darhol saqlanadi.": {
+"ru": "Момент нажатия кнопки студентом: состояние доски и последние сообщения сохраняются мгновенно.",
+"en": "When the student presses the button, the board state and recent messages are saved instantly."
+},
+"Yozib olingan ovoz va shu orada oʻqituvchi aytgan gaplar qoʻshiladi.": {
+"ru": "Записанный звук и произнесённые преподавателем фразы добавляются.",
+"en": "Recorded audio and teacher's spoken words are added."
+},
+"AI baʼzan LaTeX yozadi: oddiy matnga aylantiramiz.": {
+"ru": "AI иногда пишет LaTeX: преобразуем в обычный текст.",
+"en": "AI sometimes outputs LaTeX: we convert it to plain text."
+},
+"Har ikki rol uchun umumiy profil tahriri. Email/telefon oʻzgarsa — tasdiq bekor boʻladi.": {
+"ru": "Общий редактор профиля для обеих ролей. При изменении email/телефона подтверждение сбрасывается.",
+"en": "Shared profile editor for both roles. Changing email/phone invalidates verification."
+},
+"SMS / email yuborish. Provayder ulanmagan boʻlsa — xabar beriladi (keyin Eskiz.uz / SMTP ulanadi).": {
+"ru": "Отправка SMS/email. Если провайдер не подключён — будет сообщение (затем подключится Eskiz.uz/SMTP).",
+"en": "Send SMS/email. If provider is not connected – a notice is shown (later Eskiz.uz/SMTP will connect)."
+},
+"Talabaning shu oʻqituvchi darslaridagi davomati va test natijalari.": {
+"ru": "Продолжительность и результаты тестов студента в уроках этого преподавателя.",
+"en": "Student's duration and test results in this teacher's lessons."
+},
+"Oʻqituvchi oʻz guruhidagi talabaning profilini koʻradi (Telegram guruhidagidek).": {
+"ru": "Преподаватель видит профиль студента в своей группе (как в Telegram‑группе).",
+"en": "Teacher can view a student's profile in their group (like in a Telegram group)."
+},
+"Har daqiqada: 10 daqiqa qolganda va dars vaqti kelganda guruh aʼzolariga eslatma.": {
+"ru": "Каждую минуту: при оставшихся 10 минутах и в начале урока – напоминание участникам группы.",
+"en": "Every minute: reminder to group members when 10 minutes left and at lesson start."
+},
+"Ochiq yoʻllarda ixtiyoriy: cookie boʻlsa foydalanuvchi id si.": {
+"ru": "В открытых путях опционально: если есть cookie – пользовательский ID.",
+"en": "In open routes optionally: user ID if a cookie exists."
+},
+"Suhbatdagi talaba nomi: akkaunt boʻlsa profildan, boʻlmasa oxirgi xabardagi ism.": {
+"ru": "Имя студента в чате: из профиля если есть аккаунт, иначе из последнего сообщения.",
+"en": "Student name in chat: from profile if account exists, otherwise from last message."
+},
+"Talaba yoza oladigan oʻqituvchilar: guruhlari, qatnashgan darslari, saqlangan joylari, avvalgi suhbatlari.": {
+"ru": "Преподаватели, которым студент может писать: их группы, посещённые уроки, сохранённые места, предыдущие чаты.",
+"en": "Teachers a student can write to: their groups, attended lessons, saved locations, previous chats."
+},
+"oʻqituvchi": {
+"ru": "преподаватель",
+"en": "teacher"
+},
+"xabarlarini suhbatlarga bir marta koʻchiradi.": {
+"ru": "переносит их сообщения в чаты один раз",
+"en": "copies their messages to chats once"
+},
+"systemd socket activation: port systemdʼda ochiq turadi, qayta ishga tushishda soʻrovlar yoʻqolmaydi.": {
+"ru": "systemd socket activation: порт остаётся открытым в systemd, запросы не теряются при перезапуске.",
+"en": "systemd socket activation: the port stays open in systemd, requests are not lost on restart."
+},
+"Rahbariyat paneli": {
+"ru": "Панель руководства",
+"en": "Leadership panel"
+},
+"Tahlil qilyapman": {
+"ru": "Анализирую",
+"en": "Analyzing"
+},
+"Qayta chizyapman": {
+"ru": "Перерисовываю",
+"en": "Redrawing"
+},
+"Doskadagi «": {
+"ru": "На доске «",
+"en": "On the board «"
+},
+"Yangi variant chizildi": {
+"ru": "Создан новый вариант",
+"en": "New version drawn"
+},
+"Yangi variant topilmadi": {
+"ru": "Новый вариант не найден",
+"en": "No new version found"
+},
+"Muvozanat: narx": {
+"ru": "Баланс: цена",
+"en": "Balance: price"
+},
+", miqdor": {
+"ru": ", количество",
+"en": ", quantity"
+},
+"Grafik qayta chizildi": {
+"ru": "График перерисован",
+"en": "Chart redrawn"
+},
+"talaba": {
+"ru": "студент",
+"en": "student"
+},
+"vizual": {
+"ru": "визуальный",
+"en": "visual"
+},
+"kalit tushuncha ·": {
+"ru": "ключевое понятие ·",
+"en": "key concept ·"
+},
+"· davomat": {
+"ru": "· посещаемость",
+"en": "· attendance"
+},
+"Havola nusxalandi": {
+"ru": "Ссылка скопирована",
+"en": "Link copied"
+},
+"Eski havola ishlamay qoladi": {
+"ru": "Старая ссылка перестанет работать",
+"en": "Old link will stop working"
+},
+"Yangi havola": {
+"ru": "Новая ссылка",
+"en": "New link"
+},
+"Test natijalari": {
+"ru": "Результаты теста",
+"en": "Test results"
+},
+"Darsdagi doska": {
+"ru": "Доска в уроке",
+"en": "Lesson board"
+},
+"AI feedback": {
+"ru": "AI‑обратная связь",
+"en": "AI feedback"
+},
+"yuklanmoqda…": {
+"ru": "загружается…",
+"en": "loading…"
+},
+"AI javobi.": {
+"ru": "Ответ AI.",
+"en": "AI response."
+},
+"Test savollari": {
+"ru": "Тестовые вопросы",
+"en": "Test questions"
+},
+"h. oldin": {
+"ru": "ч. назад",
+"en": "h. ago"
+},
+"daqiqa ·": {
+"ru": "минут ·",
+"en": "min ·"
+},
+"kalit tushuncha": {
+"ru": "ключевое понятие",
+"en": "key concept"
+},
+"AI reja tuzyapti…": {
+"ru": "AI формирует план…",
+"en": "AI drafting plan…"
+},
+"Reja tayyor": {
+"ru": "План готов",
+"en": "Plan ready"
+},
+"AI reja tuzsin": {
+"ru": "AI составит план",
+"en": "AI will create plan"
+},
+"Jonli efir": {
+"ru": "Прямая трансляция",
+"en": "Live broadcast"
+},
+"Efir kodi": {
+"ru": "Код эфира",
+"en": "Broadcast code"
+},
+"keldi": {
+"ru": "пришел",
+"en": "joined"
+},
+"Hamma keldi ✓": {
+"ru": "Все пришли ✓",
+"en": "All joined ✓"
+},
+"ulangan": {
+"ru": "подключён",
+"en": "connected"
+},
+"nafar": {
+"ru": "человек",
+"en": "person"
+},
+"talaba umuman tushunmayapti": {
+"ru": "студент ничего не понимает",
+"en": "student doesn’t understand at all"
+},
+"tushunmadi": {
+"ru": "не понял",
+"en": "didn’t understand"
+},
+"Talaba savoli:": {
+"ru": "Вопрос студента:",
+"en": "Student’s question:"
+},
+"Tezkor savol ·": {
+"ru": "Быстрый вопрос ·",
+"en": "Quick question ·"
+},
+"javob": {
+"ru": "ответ",
+"en": "answer"
+},
+"Tezkor savol": {
+"ru": "Быстрый вопрос",
+"en": "Quick question"
+},
+"Boshqa savol": {
+"ru": "Другой вопрос",
+"en": "Other question"
+},
+"Savol tuzilmadi": {
+"ru": "Вопрос не сформирован",
+"en": "Question not created"
+},
+"Ism familiya": {
+"ru": "Имя фамилия",
+"en": "First and last name"
+},
+"Guruh (ixtiyoriy)": {
+"ru": "Группа (по желанию)",
+"en": "Group (optional)"
+},
+"Kafedra (ixtiyoriy)": {
+"ru": "Кафедра (по желанию)",
+"en": "Department (optional)"
+},
+"masalan: ism@gmail.com": {
+"ru": "например: name@gmail.com",
+"en": "e.g.: name@gmail.com"
+},
+"ASISTA Teacher": {
+"ru": "ASISTA Teacher",
+"en": "ASISTA Teacher"
+},
+"ASISTA Student": {
+"ru": "ASISTA Student",
+"en": "ASISTA Student"
+},
+"Joriy parol": {
+"ru": "Текущий пароль",
+"en": "Current password"
+},
+"gap ·": {
+"ru": "фраза ·",
+"en": "phrase ·"
+},
+"+ Yangi guruh": {
+"ru": "+ Новая группа",
+"en": "+ New group"
+},
+"Masalan: IQ-21 Mikroiqtisodiyot": {
+"ru": "Например: IQ-21 Микроэкономика",
+"en": "For example: IQ-21 Microeconomics"
+},
+"Yangi guruh": {
+"ru": "Новая группа",
+"en": "New group"
+},
+"Fan (ixtiyoriy)": {
+"ru": "Предмет (по желанию)",
+"en": "Subject (optional)"
+},
+"Guruh yaratildi": {
+"ru": "Группа создана",
+"en": "Group created"
+},
+"Davomiylik, daqiqa": {
+"ru": "Продолжительность, минут",
+"en": "Duration, minutes"
+},
+"Yangi havola yaratildi": {
+"ru": "Создана новая ссылка",
+"en": "New link created"
+},
+"«Fotosintez qanday kechadi?»": {
+"ru": "«Как происходит фотосинтез?»",
+"en": "\"How does photosynthesis occur?\""
+},
+"Amir Temur davlati": {
+"ru": "Государство Амир Темур",
+"en": "Amir Timur state"
+},
+"Ingliz tili": {
+"ru": "Английский язык",
+"en": "English"
+},
+"«Present Perfect qanday yasaladi?»": {
+"ru": "«Как образуется Present Perfect?»",
+"en": "\"How is the Present Perfect formed?\""
+},
+"Present Perfect": {
+"ru": "Present Perfect",
+"en": "Present Perfect"
+},
+"have / has + V3": {
+"ru": "have / has + V3",
+"en": "have / has + V3"
+},
+"Doska chizadi.": {
+"ru": "Доска рисует.",
+"en": "The board draws."
+},
+"Yangi xabar:": {
+"ru": "Новое сообщение:",
+"en": "New message:"
+},
+"· ASISTA": {
+"ru": "· ASISTA",
+"en": "· ASISTA"
+},
+"Ism familiyangiz": {
+"ru": "Имя и фамилия",
+"en": "First and last name"
+},
+"Talaba akkaunti": {
+"ru": "Учётная запись студента",
+"en": "Student account"
+},
+"Katta ekran": {
+"ru": "Большой экран",
+"en": "Large screen"
+},
+"Tushunmadim · belgilandi": {
+"ru": "Не понял · отмечено",
+"en": "Didn’t understand · marked"
+},
+"disabled": {
+"ru": "disabled",
+"en": "disabled"
+},
+"» guruhi": {
+"ru": "» группы",
+"en": "» group"
+},
+"Efir ochiq": {
+"ru": "Эфир открыт",
+"en": "Live broadcast open"
+},
+"pill livepill": {
+"ru": "pill livepill",
+"en": "pill livepill"
+},
+"card sec join-gate": {
+"ru": "card sec join-gate",
+"en": "card sec join-gate"
+},
+"Masalan: Aziza Karimova": {
+"ru": "Например: Азиза Каримова",
+"en": "For example: Aziza Karimova"
+},
+"Doska saqlandi": {
+"ru": "Доска сохранена",
+"en": "Board saved"
+},
+"Ovoz saqlanmadi:": {
+"ru": "Звук не сохранён:",
+"en": "Audio not saved:"
+},
+"rotate(90deg)": {
+"ru": "rotate(90deg)",
+"en": "rotate(90deg)"
+},
+"transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s,border-radius .3s": {
+"ru": "transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s,border-radius .3s",
+"en": "transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s,border-radius .3s"
+},
+"translateY(60%) scale(.4)": {
+"ru": "translateY(60%) scale(.4)",
+"en": "translateY(60%) scale(.4)"
+},
+"Efir tugadi": {
+"ru": "Эфир завершён",
+"en": "Live broadcast ended"
+},
+"Efir topilmadi": {
+"ru": "Эфир не найден",
+"en": "Live broadcast not found"
+},
+"Aloqa uzildi": {
+"ru": "Связь потеряна",
+"en": "Connection lost"
+},
+"javob berdi: «": {
+"ru": "ответил: «",
+"en": "replied: «"
+},
+"Kamera ochilmadi": {
+"ru": "Камера не открыта",
+"en": "Camera not opened"
+},
+"Yangi email": {
+"ru": "Новый email",
+"en": "New email"
+},
+"Masalan: IQ-21": {
+"ru": "Например: IQ-21",
+"en": "For example: IQ-21"
+},
+"Masalan: TDIU": {
+"ru": "Например: TDIU",
+"en": "For example: TDIU"
+},
+"Ilova tili": {
+"ru": "Язык приложения",
+"en": "App language"
+},
+"Rasm yangilandi": {
+"ru": "Изображение обновлено",
+"en": "Image updated"
+},
+"Profil saqlandi": {
+"ru": "Профиль сохранён",
+"en": "Profile saved"
+},
+"pill": {
+"ru": "pill",
+"en": "pill"
+},
+"unread": {
+"ru": "unread",
+"en": "unread"
+},
+"suyuq shisha": {
+"ru": "жидкое стекло",
+"en": "liquid glass"
+},
+"«Add to Home Screen»": {
+"ru": "«Add to Home Screen»",
+"en": "«Add to Home Screen»"
+},
+"«Add to Home screen»": {
+"ru": "«Add to Home screen»",
+"en": "«Add to Home screen»"
+},
+"«Install app»": {
+"ru": "«Install app»",
+"en": "«Install app»"
+},
+"Manzil satridagi": {
+"ru": "В строке адреса",
+"en": "In the address bar"
+},
+"ni tanlang": {
+"ru": "выберите",
+"en": "select"
+},
+"«View More»": {
+"ru": "«Посмотреть больше»",
+"en": "\"View More\""
+},
+"ni tasdiqlang": {
+"ru": "подтвердите",
+"en": "confirm"
+},
+"«Add to phone»": {
+"ru": "«Добавить на телефон»",
+"en": "\"Add to phone\""
+},
+"yoki": {
+"ru": "или",
+"en": "or"
+},
+"«Add page to»": {
+"ru": "«Добавить страницу в»",
+"en": "\"Add page to\""
+},
+"«Home screen»": {
+"ru": "«Главный экран»",
+"en": "\"Home screen\""
+},
+"«Add shortcut»": {
+"ru": "«Добавить ярлык»",
+"en": "\"Add shortcut\""
+},
+"«Add to…»": {
+"ru": "«Добавить в…»",
+"en": "\"Add to…\""
+},
+"hidden": {
+"ru": "скрытый",
+"en": "hidden"
+},
+"pg-alt": {
+"ru": "pg-alt",
+"en": "pg-alt"
+},
+"Efir kodi:": {
+"ru": "Код эфира:",
+"en": "Broadcast code:"
+},
+"Nusxalandi ✓": {
+"ru": "Скопировано ✓",
+"en": "Copied ✓"
+},
+"Liquid Glass shablon": {
+"ru": "Шаблон Liquid Glass",
+"en": "Liquid Glass template"
+},
+"T R M V S A B K time": {
+"ru": "T R M V S A B K time",
+"en": "T R M V S A B K time"
+},
+"Amir Temur": {
+"ru": "Амир Темур",
+"en": "Amir Temur"
+},
+"Alisher Navoiy": {
+"ru": "Алишер Навоий",
+"en": "Alisher Navoi"
+},
+"Liquid Dock": {
+"ru": "Liquid Dock",
+"en": "Liquid Dock"
+},
+"img,.av,.board,.board svg,.qr,svg.hdemo,video": {
+"ru": "img,.av,.board,.board svg,.qr,svg.hdemo,video",
+"en": "img,.av,.board,.board svg,.qr,svg.hdemo,video"
+},
+"Asosiy oyna": {
+"ru": "Главное окно",
+"en": "Main window"
+},
+"Kun / tun": {
+"ru": "День / ночь",
+"en": "Day / night"
+},
+"Nutq tili": {
+"ru": "Язык речи",
+"en": "Speech language"
+},
+"Ustoz nutqi": {
+"ru": "Голос учителя",
+"en": "Teacher voice"
+},
+"Proyektor boshqaruvi": {
+"ru": "Управление проектором",
+"en": "Projector control"
+},
+"Mikrofon (M)": {
+"ru": "Микрофон (M)",
+"en": "Microphone (M)"
+},
+"Talab siljishi": {
+"ru": "Сдвиг ученика",
+"en": "Student shift"
+},
+"Taklif siljishi": {
+"ru": "Сдвиг предложения",
+"en": "Suggestion shift"
+},
+"Sahifa topilmadi · ASISTA": {
+"ru": "Страница не найдена · ASISTA",
+"en": "Page not found · ASISTA"
+},
+"Xato 404": {
+"ru": "Ошибка 404",
+"en": "Error 404"
+},
+"sahifa topilmadi": {
+"ru": "страница не найдена",
+"en": "page not found"
+},
+"Dilshod Karimov": {
+"ru": "Дильшод Каримов",
+"en": "Dilshod Karimov"
+},
+"Xabar topilmadi": {
+"ru": "Сообщение не найдено",
+"en": "Message not found"
+},
+"Guruh topilmadi": {
+"ru": "Группа не найдена",
+"en": "Group not found"
+},
+"Siz «": {
+"ru": "Вы «",
+"en": "You «"
+},
+"Yangi xabar": {
+"ru": "Новое сообщение",
+"en": "New message"
+},
+"Suhbat topilmadi": {
+"ru": "Чат не найден",
+"en": "Chat not found"
+},
+"Talaba savoli topilmadi": {
+"ru": "Вопрос ученика не найден",
+"en": "Student question not found"
+},
+"Notoʻgʻri til": {
+"ru": "Неправильный язык",
+"en": "Incorrect language"
+}
+}

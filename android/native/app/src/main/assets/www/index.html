@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="uz" class="booting">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="/asista/i18n.js?v=7"></script>
+<title>ASISTA</title>
+<meta name="description" content="ASISTA: ustoz gapiradi, AI doskaga grafik, taʼrif va misollarni oʻzi chizadi.">
+<link rel="manifest" href="/asista/manifest.webmanifest"><script src="/asista/pwa.js?v=13"></script><meta name="theme-color" content="#1463ff"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="ASISTA"><link rel="apple-touch-icon" href="/asista/icon-180.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css?v=60">
+<link rel="preload" href="/asista/logo.png" as="image">
+</head>
+<body><div class="safe-top" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="rough2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter></defs></svg>
+<div class="app">
+<aside class="side">
+  <button class="brand" id="home" title="Asosiy oyna"><img src="logo.png" alt=""><div><b>ASISTA</b><small>AI oʻquv doskasi</small></div></button>
+  <button class="nav on" data-go="live"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg><span class="nl"><span class="nl-l">Jonli dars</span><span class="nl-s">Efir</span></span></button>
+  <button class="nav" data-go="groups"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.7-4 12.3-4 13 0"/><path d="M16 4.5a3.5 3.5 0 010 7M18.5 14c2 .7 3 2.6 3 5"/></svg><span class="nl">Guruhlar</span></button>
+  <button class="nav" data-go="lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14h8"/></svg><span class="nl"><span class="nl-l">Darslarim</span><span class="nl-s">Darslar</span></span></button>
+  <button class="nav" data-go="inbox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg><span class="nl">Xabarlar</span><span class="nbadge" id="nbadge" hidden></span></button>
+  <button class="nav" data-go="kb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="nl"><span class="nl-l">Bilimlar bazasi</span><span class="nl-s">Baza</span></span></button>
+  <button class="nav" data-go="admin" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="nl"><span class="nl-l">Rahbariyat</span><span class="nl-s">Panel</span></span></button>
+  <button class="nav" data-go="profile"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span class="nl">Profil</span></button>
+  <button class="who" id="who" title="Profil"><div class="av" data-me></div><div style="min-width:0"><b id="whoName">…</b><small id="whoRole"></small></div></button>
+</aside>
+<main>
+  <header class="top">
+    <div class="tt"><p class="eyebrow" id="crumb">&nbsp;</p><h1 id="ttl">Jonli dars</h1></div>
+    <span class="pill" id="stat">Tayyor</span>
+    <button class="ib" id="pjb" aria-label="Proyektor rejimi" title="Proyektor rejimi"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
+    <button class="ib bell" id="bellBtn" aria-label="Bildirishnomalar" title="Bildirishnomalar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg><span class="bcount" hidden></span></button>
+    <button class="ib" id="theme" aria-label="Mavzuni almashtirish" title="Kun / tun"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14A8 8 0 0110 4a8 8 0 1010 10z"/></svg></button>
+  </header>
+  <div class="screens">
+
+  <section class="screen on" id="s-live">
+    <div class="console">
+      <button class="mic" id="mic"></button>
+      <div class="sel"><select id="engine" aria-label="Nutqni tanish usuli"><option value="whisper">AI tinglash</option><option value="browser">Brauzer</option></select><select id="lang" aria-label="Nutq tili"><option value="uz-UZ">Oʻzbekcha</option><option value="ru-RU">Русский</option><option value="en-US">English</option></select></div>
+      <form class="say" id="f"><input class="inp" id="say" placeholder="Yoki gap yozing: masalan, fotosintez qanday kechadi" autocomplete="off"><button class="btn sec" type="submit">Yuborish</button></form>
+      <div class="cend"><button class="btn ghost" id="pollBtn" hidden><svg class="bi bi-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Tezkor savol</button><button class="btn ghost" id="live"></button><button class="btn ghost" id="go">Namuna dars</button><button class="btn ghost" id="rs"><svg class="bi bi-erase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21h10M5 15l9-9 5 5-9 9H6z"/><path d="M10 10l5 5"/></svg>Tozalash</button><button class="btn primary" id="fin"><svg class="bi bi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Darsni tugatish</button></div>
+    </div>
+    <div class="stage">
+      <div>
+        <div class="board" id="board">
+          <div class="wbt" id="wbt"></div>
+          <div class="hint" id="hint"><h2 class="big" id="hbig">Siz gapiring.<br>Doska chizadi.</h2>
+            <div class="hdemo2" id="hdemo" aria-hidden="true"></div>
+            <p class="hcap" id="hcap"></p><p>Mikrofonni yoqing yoki bir mavzuni sinab koʻring.</p>
+            <div class="chips"><button class="chip" data-say="Bugun fotosintez jarayonini oʻrganamiz: oʻsimlik yorugʻlik, suv va karbonat angidriddan glyukoza hosil qiladi">fotosintez</button><button class="chip" data-say="Pifagor teoremasi: toʻgʻri burchakli uchburchakda gipotenuza kvadrati katetlar kvadratlari yigʻindisiga teng">Pifagor teoremasi</button><button class="chip" data-say="Nyutonning ikkinchi qonuni: jismga taʼsir etuvchi kuch massa va tezlanish koʻpaytmasiga teng">Nyuton qonuni</button><button class="chip" data-say="Amir Temur davlatining tashkil topishi va uning asosiy bosqichlari">Amir Temur davlati</button><button class="chip" data-say="Ingliz tilida Present Perfect zamoni qanday yasaladi va qachon ishlatiladi">Present Perfect</button></div></div>
+          <div class="vc" id="chartc" hidden>
+            <header><span>Talab va taklif grafigi</span><button class="btn sec sm" id="reg">Qayta chizish</button><button class="btn red sm" id="del">Oʻchirish</button></header>
+            <svg viewBox="0 0 450 250" id="chart" role="img" aria-label="Talab va taklif grafigi" style="width:100%;height:auto">
+              <defs><clipPath id="clip"><rect x="50" y="20" width="340" height="200"/></clipPath></defs>
+              <g stroke="var(--wb-line)"><line x1="50" y1="70" x2="390" y2="70"/><line x1="50" y1="120" x2="390" y2="120"/><line x1="50" y1="170" x2="390" y2="170"/></g>
+              <path d="M50 20V220H390" fill="none" stroke="var(--wb-ink)" stroke-width="2.4" filter="url(#rough2)"/>
+              <text x="50" y="12" text-anchor="middle">Narx</text><text x="390" y="240" text-anchor="end">Miqdor</text>
+              <g clip-path="url(#clip)" filter="url(#rough2)"><line id="ld" class="ln" pathLength="1" stroke="var(--wb-blue)"/><line id="ls" class="ln" pathLength="1" stroke="var(--wb-red)"/></g>
+              <text id="td" style="fill:var(--wb-blue);font-weight:700">Talab</text><text id="ts" style="fill:var(--wb-red);font-weight:700">Taklif</text>
+              <g class="eq" id="eqg"><line id="eqv" stroke="var(--wb-ink)" stroke-dasharray="5 5"/><line id="eqh" stroke="var(--wb-ink)" stroke-dasharray="5 5"/><circle id="eqc" r="7" fill="var(--wb-red)" stroke="var(--wb-bg)" stroke-width="2"/><text id="eqt" style="fill:var(--wb-green);font-weight:700"></text></g>
+            </svg>
+            <div class="sl"><label for="sd">Talab siljishi</label><input type="range" id="sd" min="-20" max="20" value="0"><label for="ss">Taklif siljishi</label><input type="range" id="ss" min="-20" max="20" value="0"></div>
+            <div class="chips" style="justify-content:flex-start"><span class="chip" id="eqinfo">Muvozanat paydo boʻlishini kuting</span></div>
+          </div>
+          <div id="cards"></div>
+          <div class="vc nb"><header><span>Muhim fikrlar</span></header><div class="notes" id="notes"><span class="muted">Asosiy fikrlar dars davomida shu yerga yigʻiladi.</span></div></div>
+        </div>
+        <div class="tray" aria-hidden="true"><i></i><i></i><i></i><i></i><u></u></div>
+      </div>
+      <aside class="ear" id="speech" aria-label="Ustoz nutqi">
+        <div class="eh"><h3>Ustoz nutqi</h3><span class="aist" id="aist">Kutilmoqda</span></div>
+        <div class="row" style="gap:12px;flex-wrap:nowrap"><span class="timer" id="timer">00:00</span><div class="wave" aria-hidden="true" style="flex:1"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+        <div class="tr" id="tr" aria-live="polite"><p class="empty">Nutq shu yerda matnga aylanadi.</p></div>
+        <div class="aud" id="aud" hidden><div class="row" style="justify-content:space-between"><h3>Auditoriya</h3><span class="pill ok" id="audv"></span></div><div id="audr"></div><div id="audh"></div><span class="pill warn" id="audc" hidden></span><details class="auda" id="auda"></details><div id="audp"></div><div class="audq" id="audq"></div></div>
+        <p class="hintline">AI har bir gapni tinglaydi va mavzuga mos grafik, jadval yoki misolni doskaga yozadi. Tugmalar: <kbd>M</kbd> mikrofon, <kbd>P</kbd> proyektor.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="screen" id="s-lessons"><div class="filters" id="lf"></div><div class="lgrid" id="lg"></div></section>
+
+  <section class="screen" id="s-inbox"><div id="inl"></div></section>
+
+  <section class="screen" id="s-groups"><div id="grl"></div></section>
+
+  <section class="screen" id="s-kb"><div class="kb"><input class="inp" id="q" placeholder="Masalan: Elastiklik qaysi darsda tushuntirilgan?" autocomplete="off"><div id="kr"></div></div></section>
+
+  <section class="screen" id="s-admin">
+    <div class="grid4" id="adt" style="margin-top:0"></div>
+    <div class="two" style="margin-top:14px"><div class="card"><h2>Barcha darslar <span class="muted" style="font-weight:500;font-size:13px">oxirgi 8 hafta</span></h2><div id="adw"></div></div><div class="card"><h2>Fanlar boʻyicha</h2><div id="ads"></div></div></div>
+    <div class="card" style="margin-top:14px"><h2>Oʻqituvchilar <span class="muted" style="font-weight:500;font-size:13px" id="adn"></span></h2><div class="tblw"><table class="dt" id="adtab"></table></div></div>
+    <div class="card" style="margin-top:14px"><h2>Soʻnggi darslar</h2><div class="list" id="adr"></div></div>
+    <p class="muted" style="text-align:center;font-size:12px;margin:16px 0 0">Monitoring jazolash uchun emas, taʼlim sifatini oshirish uchun.</p>
+  </section>
+
+  <section class="screen" id="s-profile">
+    <div class="card prof" id="phero"></div>
+    <div class="grid4" id="stats"></div>
+    <div class="two" style="margin-top:14px"><div class="card"><h2>Faollik <span class="muted" style="font-weight:500;font-size:13px">oxirgi 8 hafta, darslar soni</span></h2><div id="act"></div></div><div class="card"><h2>Fanlar boʻyicha</h2><div id="subs"></div></div></div>
+    <div class="tabs ptabs" role="tablist"><button class="tab on" data-t="fb">AI feedback</button><button class="tab" data-t="pr">Keyingi darsga tayyorgarlik</button><button class="tab" data-t="mt">Oʻquv materiallari</button><button class="tab" data-t="hs">Darslar tarixi</button></div>
+    <div id="pt"></div>
+  </section>
+  </div>
+</main></div>
+<div id="pjbar" role="toolbar" aria-label="Proyektor boshqaruvi"><span class="timer" id="pjt">00:00</span><span class="pjv" id="pjv" hidden></span>
+  <button id="pjmic" title="Mikrofon (M)" aria-label="Mikrofon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+  <button id="pjx" title="Chiqish (Esc)" aria-label="Proyektor rejimidan chiqish"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3M9 9l6 6M15 9l-6 6"/></svg></button></div>
+<div id="ov"><div class="sheet" id="sheet"></div></div>
+<div id="toast" role="status"></div>
+<div class="bell-panel" id="bellPanel" hidden></div>
+<div id="auth" hidden><div class="authbox" id="authBox"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="board.js?v=9a"></script>
+<script src="fx.js?v=6"></script>
+<script src="lens.js?v=3"></script>
+<script src="account.js?v=18"></script>
+<script src="app.js?v=36"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/asista/sw.js",{scope:"/asista/"}).catch(()=>{})</script>
+</body>
+</html>

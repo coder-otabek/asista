@@ -1,0 +1,43 @@
+{
+ "packageId": "uz.asista.teacher",
+ "host": "unevilly-nonparochial-celestina.ngrok-free.dev",
+ "name": "ASISTA Teacher",
+ "launcherName": "ASISTA Teacher",
+ "display": "standalone",
+ "themeColor": "#1463ff",
+ "themeColorDark": "#070b12",
+ "navigationColor": "#000000",
+ "navigationColorDark": "#000000",
+ "navigationDividerColor": "#000000",
+ "navigationDividerColorDark": "#000000",
+ "backgroundColor": "#ffffff",
+ "enableNotifications": true,
+ "startUrl": "/asista/?app=teacher",
+ "iconUrl": "http://localhost:8096/asista/icon-teacher-512.png",
+ "maskableIconUrl": "http://localhost:8096/asista/icon-teacher-512.png",
+ "splashScreenFadeOutDuration": 300,
+ "signingKey": {
+  "path": "/opt/asista/android/keys/asista-release.keystore",
+  "alias": "asista"
+ },
+ "appVersionName": "1.0.2",
+ "appVersionCode": 3,
+ "shortcuts": [],
+ "generatorApp": "bubblewrap-cli",
+ "webManifestUrl": "http://localhost:8096/asista/manifest.webmanifest",
+ "fallbackType": "customtabs",
+ "features": {},
+ "alphaDependencies": {
+  "enabled": false
+ },
+ "enableSiteSettingsShortcut": true,
+ "isChromeOSOnly": false,
+ "isMetaQuest": false,
+ "fullScopeUrl": "https://unevilly-nonparochial-celestina.ngrok-free.dev/asista/",
+ "minSdkVersion": 24,
+ "orientation": "default",
+ "fingerprints": [],
+ "additionalTrustedOrigins": [],
+ "retainedBundles": [],
+ "appVersion": "1.0.2"
+}
