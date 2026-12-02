@@ -119,6 +119,30 @@ async def find_image(app, query):
     return f"/asista/api/public/img/{h}.webp", source
 
 
+IMGGEN = os.environ.get("IMGGEN_URL", "http://127.0.0.1:8130")
+
+
+async def draw_image(app, prompt, style):
+    """Lokal AI (SDXL-Lightning) ustoz gapiga mos rasm chizadi: (manzil, manba) yoki None — unda Wikipedia zaxira."""
+    prompt = re.sub(r"\s+", " ", str(prompt)).strip()[:400]
+    if len(prompt) < 8:
+        return None
+    style = style if style in ("photo", "3d", "illustration") else "illustration"
+    h = hashlib.sha256(f"gen|{style}|{prompt.lower()}".encode()).hexdigest()[:32]
+    if (IMG_DIR / f"{h}.webp").exists():
+        return f"/asista/api/public/img/{h}.webp", "ASISTA AI"
+    try:
+        async with app["http"].post(f"{IMGGEN}/gen", json={"prompt": prompt, "style": style}, timeout=aiohttp.ClientTimeout(total=45)) as r:
+            if r.status != 200:
+                return None
+            data = await r.read()
+        await asyncio.to_thread(save_webp, data, IMG_DIR / f"{h}.webp", (1024, 768), 85)
+    except (aiohttp.ClientError, asyncio.TimeoutError, OSError, ValueError) as e:
+        H.log.warning("Rasm chizilmadi (%s): %s", prompt[:60], e)
+        return None
+    return f"/asista/api/public/img/{h}.webp", "ASISTA AI"
+
+
 async def add_images(app, res):
     """AI javobidagi rasm kartochkalariga haqiqiy rasm qoʻyadi; topilmasa taʼrifga aylanadi."""
     cards = [c for c in (res.get("cards") if isinstance(res.get("cards"), list) else []) if isinstance(c, dict)]
@@ -126,7 +150,8 @@ async def add_images(app, res):
 
     async def one(c):
         c.pop("img", None)
-        got = await find_image(app, c.pop("query", "") or c.get("title", ""))
+        prompt, style, query = c.pop("prompt", ""), c.pop("style", ""), c.pop("query", "")
+        got = await draw_image(app, prompt, style) or await find_image(app, query or c.get("title", ""))
         if got:
             c["img"], c["source"] = got
         else:
@@ -144,33 +169,50 @@ async def public_img(request):
 
 
 # ---------------- reklama ----------------
+MEDIA_RE = re.compile(r"[0-9a-f]{32}\.(webp|mp4|webm)")
+
+
+def ad_media(name):
+    if not name:
+        return "", ""
+    return f"/asista/api/public/{'img' if name.endswith('.webp') else 'media'}/{name}", ("image" if name.endswith(".webp") else "video")
+
+
 def ad_row(r, stats=None):
-    d = {k: r[k] for k in ("id", "title", "text", "link", "advertiser", "place", "start", "until", "max_views", "cpm", "cpc", "active")}
-    d["image"] = f"/asista/api/public/img/{r['image']}" if r["image"] else ""
+    d = {k: r[k] for k in ("id", "title", "text", "link", "advertiser", "start", "until", "max_views", "cpm", "cpc", "active", "closable", "show_secs")}
+    d["media"], d["kind"] = ad_media(r["image"])
     if stats is not None:
-        v, c = stats.get(r["id"], (0, 0))
-        d.update(views=v, clicks=c, income=round(v * r["cpm"] / 1000 + c * r["cpc"]))
+        v, c, sec = stats.get(r["id"], (0, 0, 0))
+        d.update(views=v, clicks=c, secs=sec, avg=round(sec / v, 1) if v else 0, income=round(v * r["cpm"] / 1000 + c * r["cpc"]))
     return d
 
 
 def ad_totals(con):
-    return {r["ad_id"]: (r["v"], r["c"]) for r in con.execute("SELECT ad_id, SUM(views) v, SUM(clicks) c FROM ad_stats GROUP BY ad_id")}
+    return {r["ad_id"]: (r["v"], r["c"], r["s"]) for r in con.execute("SELECT ad_id, SUM(views) v, SUM(clicks) c, SUM(secs) s FROM ad_stats GROUP BY ad_id")}
 
 
 async def public_ad(request):
-    place = request.query.get("place", "")
-    if place not in PLACES or not H.kv_get("ads_on", True)[0]:
+    """Sayt birinchi ochilganda chiqadigan popup reklama (rasm yoki video)."""
+    if not H.kv_get("ads_on", True)[0]:
         return web.json_response({"ad": None})
     now = time.time()
     with H.db() as con:
-        rows = con.execute("SELECT * FROM ads WHERE active=1 AND place=? AND (start IS NULL OR start<=?) AND (until IS NULL OR until>?)",
-                           (place, now, now)).fetchall()
+        rows = con.execute("SELECT * FROM ads WHERE active=1 AND image IS NOT NULL AND image!='' AND (start IS NULL OR start<=?) AND (until IS NULL OR until>?)",
+                           (now, now)).fetchall()
         tot = ad_totals(con) if rows else {}
-    rows = [r for r in rows if not r["max_views"] or tot.get(r["id"], (0, 0))[0] < r["max_views"]]
+    rows = [r for r in rows if not r["max_views"] or tot.get(r["id"], (0, 0, 0))[0] < r["max_views"]]
     if not rows:
         return web.json_response({"ad": None})
-    r = secrets.choice(rows)
-    return web.json_response({"ad": {k: v for k, v in ad_row(r).items() if k in ("id", "title", "text", "link", "image")}},
+    # bitta odamga bitta reklama qayta-qayta chiqmasin: qurilma koʻrganlari (eskisidan yangisiga) keladi —
+    # koʻrilmaganlardan tasodifiy; hammasi koʻrilgan boʻlsa — eng uzoq vaqt oldin koʻrilgani
+    seen = [int(x) for x in request.query.get("seen", "").split(",") if x.isdigit()][-50:]
+    fresh = [r for r in rows if r["id"] not in seen]
+    if fresh:
+        r = secrets.choice(fresh)
+    else:
+        order = {a: i for i, a in enumerate(seen)}
+        r = min(rows, key=lambda x: order.get(x["id"], -1))
+    return web.json_response({"ad": {k: v for k, v in ad_row(r).items() if k in ("id", "title", "link", "media", "kind", "closable", "show_secs")}},
                              headers={"Cache-Control": "no-store"})
 
 
@@ -189,28 +231,44 @@ async def public_ad_hit(request):
     return web.json_response({"ok": True})
 
 
+async def public_ad_time(request):
+    """Reklama ekranda qancha turgani (soniya): popup yopilganda yoki sahifa yopilganda bir marta yuboriladi."""
+    b = await H.body(request)
+    sid = re.sub(r"[^A-Za-z0-9-]", "", str(b.get("sid", "")))[:64]
+    ad = int(request.match_info["id"])
+    try:
+        sec = max(0, min(600, round(float(b.get("s") or 0))))
+    except (TypeError, ValueError):
+        sec = 0
+    if not sid or not sec or H.limited(request, 300, "adip") or H.limited(request, 2, f"adt{ad}:", key=sid):
+        return web.json_response({"ok": True})
+    with H.db() as con:
+        if con.execute("SELECT 1 FROM ads WHERE id=?", (ad,)).fetchone():
+            con.execute("INSERT INTO ad_stats(ad_id,day,secs) VALUES(?,?,?) ON CONFLICT(ad_id,day) DO UPDATE SET secs=secs+?",
+                        (ad, time.strftime("%Y-%m-%d"), sec, sec))
+    return web.json_response({"ok": True})
+
+
 async def ads_list(request):
     require_owner(request)
     with H.db() as con:
         tot = ad_totals(con)
         rows = con.execute("SELECT * FROM ads ORDER BY id DESC").fetchall()
-        days = [dict(r) for r in con.execute("SELECT day, SUM(views) views, SUM(clicks) clicks FROM ad_stats GROUP BY day ORDER BY day DESC LIMIT 30")]
+        days = [dict(r) for r in con.execute("SELECT day, SUM(views) views, SUM(clicks) clicks, SUM(secs) secs FROM ad_stats GROUP BY day ORDER BY day DESC LIMIT 30")]
     return web.json_response({"ads": [ad_row(r, tot) for r in rows], "days": days, "on": H.kv_get("ads_on", True)[0]})
 
 
 async def ads_save(request):
     require_owner(request)
     b = await H.body(request)
-    link, title = str(b.get("link", "")).strip()[:500], str(b.get("title", "")).strip()[:80]
-    if not title or not re.match(r"https?://[^\s\"'<>]+$", link):
-        return H.err("Sarlavha va https:// bilan boshlanadigan havola kerak")
-    if b.get("place") not in PLACES:
-        return H.err("Joyni tanlang")
+    link, title = str(b.get("link", "")).strip()[:500], str(b.get("title", "")).strip()[:80] or "Reklama"
+    if not re.match(r"https?://[^\s\"'<>]+$", link):
+        return H.err("https:// bilan boshlanadigan havola kiriting")
 
     def ts(v):
         return float(v) if isinstance(v, (int, float)) and v > 0 else None
     vals = {"title": title, "text": str(b.get("text", "")).strip()[:200], "link": link, "advertiser": str(b.get("advertiser", "")).strip()[:80],
-            "place": b["place"], "start": ts(b.get("start")), "until": ts(b.get("until")), "max_views": to_int(b.get("max_views")),
+            "place": "popup", "closable": 1 if b.get("closable", True) else 0, "show_secs": max(3, min(120, to_int(b.get("show_secs")) or 15)), "start": ts(b.get("start")), "until": ts(b.get("until")), "max_views": to_int(b.get("max_views")),
             "cpm": to_int(b.get("cpm")), "cpc": to_int(b.get("cpc")), "active": 1 if b.get("active", True) else 0}
     ad = request.match_info.get("id")
     with H.db() as con:
@@ -222,29 +280,56 @@ async def ads_save(request):
     return web.json_response({"id": int(ad)})
 
 
+VIDEO_MAX = 60 * 1024 * 1024
+
+
 async def ads_image(request):
+    """Reklama fayli kompyuterdan: rasm (JPG/PNG/WEBP/GIF → webp) yoki video (MP4/WEBM, 60 MB gacha)."""
     require_owner(request)
     part = await (await request.multipart()).next()
     if not part or part.name != "file":
-        return H.err("Rasm tanlanmagan")
-    data = await part.read(decode=False)
-    if len(data) > 8 * 1024 * 1024:
-        return H.err("Rasm 8 MB dan katta boʻlmasin")
-    name = secrets.token_hex(16) + ".webp"
-    try:
-        await asyncio.to_thread(save_webp, data, IMG_DIR / name, (1200, 800), 85)
-    except Exception:
-        return H.err("Rasm oʻqilmadi. JPG, PNG yoki WEBP yuklang")
+        return H.err("Fayl tanlanmagan")
+    data = bytearray()
+    while chunk := await part.read_chunk(1 << 20):
+        data += chunk
+        if len(data) > VIDEO_MAX:
+            return H.err("Fayl 60 MB dan katta boʻlmasin")
+    data = bytes(data)
+    if data[4:8] == b"ftyp" or data[:4] == b"\x1a\x45\xdf\xa3":
+        name = secrets.token_hex(16) + (".mp4" if data[4:8] == b"ftyp" else ".webm")
+        await asyncio.to_thread((IMG_DIR / name).write_bytes, data)
+    else:
+        if len(data) > 8 * 1024 * 1024:
+            return H.err("Rasm 8 MB dan katta boʻlmasin")
+        name = secrets.token_hex(16) + ".webp"
+        try:
+            await asyncio.to_thread(save_webp, data, IMG_DIR / name, (1600, 1200), 85)
+        except Exception:
+            return H.err("Fayl oʻqilmadi. Rasm (JPG, PNG, WEBP) yoki video (MP4, WEBM) yuklang")
     with H.db() as con:
+        old = con.execute("SELECT image FROM ads WHERE id=?", (int(request.match_info["id"]),)).fetchone()
         con.execute("UPDATE ads SET image=? WHERE id=?", (name, int(request.match_info["id"])))
+    if old and old["image"] and MEDIA_RE.fullmatch(old["image"]):
+        (IMG_DIR / old["image"]).unlink(missing_ok=True)
     return web.json_response({"ok": True})
+
+
+async def public_media(request):
+    p = IMG_DIR / request.match_info["name"]
+    if not p.exists():
+        raise web.HTTPNotFound()
+    return web.FileResponse(p, headers={"Content-Type": "video/mp4" if p.suffix == ".mp4" else "video/webm", "Cache-Control": "public, max-age=2592000"})
 
 
 async def ads_delete(request):
     require_owner(request)
     ad = int(request.match_info["id"])
     with H.db() as con:
+        old = con.execute("SELECT image FROM ads WHERE id=?", (ad,)).fetchone()
         con.execute("DELETE FROM ads WHERE id=?", (ad,))
+    if old and old["image"] and MEDIA_RE.fullmatch(old["image"]):
+        (IMG_DIR / old["image"]).unlink(missing_ok=True)
+    with H.db() as con:
         con.execute("DELETE FROM ad_stats WHERE ad_id=?", (ad,))
     audit(request, "reklama oʻchirildi", ad)
     return web.json_response({"ok": True})
@@ -270,7 +355,7 @@ async def overview(request):
         out = {"teachers": one("SELECT COUNT(*) FROM users WHERE role!='student'"), "students": one("SELECT COUNT(*) FROM users WHERE role='student'"),
                "new_week": one("SELECT COUNT(*) FROM users WHERE created>?", now - 7 * 86400), "lessons": one("SELECT COUNT(*) FROM lessons"),
                "lessons_week": one("SELECT COUNT(*) FROM lessons WHERE created>?", now - 7 * 86400), "groups": one("SELECT COUNT(*) FROM groups"),
-               "attempts": one("SELECT COUNT(*) FROM attempts"), "ad_views": sum(v for v, _ in tot.values()), "ad_clicks": sum(c for _, c in tot.values()),
+               "attempts": one("SELECT COUNT(*) FROM attempts"), "ad_views": sum(t[0] for t in tot.values()), "ad_clicks": sum(t[1] for t in tot.values()), "ad_secs": sum(t[2] for t in tot.values()),
                "income": income}
         log_rows = [dict(r) for r in con.execute("SELECT a.action, a.info, a.created, u.login FROM audit a LEFT JOIN users u ON u.id=a.user_id ORDER BY a.id DESC LIMIT 40")]
     bk = sorted((H.BASE / "data" / "backups").glob("*"), key=lambda p: p.stat().st_mtime)
@@ -382,6 +467,12 @@ def init(server):
     H, IMG_DIR = server, server.BASE / "data" / "img"
     with H.db() as con:
         con.executescript(SCHEMA)
+        if "closable" not in {r[1] for r in con.execute("PRAGMA table_info(ads)")}:
+            con.execute("ALTER TABLE ads ADD COLUMN closable INTEGER NOT NULL DEFAULT 1")
+        if "show_secs" not in {r[1] for r in con.execute("PRAGMA table_info(ads)")}:
+            con.execute("ALTER TABLE ads ADD COLUMN show_secs INTEGER NOT NULL DEFAULT 15")
+        if "secs" not in {r[1] for r in con.execute("PRAGMA table_info(ad_stats)")}:
+            con.execute("ALTER TABLE ad_stats ADD COLUMN secs INTEGER NOT NULL DEFAULT 0")
 
 
 def setup(r):
@@ -389,7 +480,9 @@ def setup(r):
     r.add_get("/asista/admin", H.page("admin.html"))
     r.add_get(f"{a}/public/img/{{name:[0-9a-f]{{32}}\\.webp}}", public_img)
     r.add_get(f"{a}/public/ad", public_ad)
+    r.add_get(f"{a}/public/media/{{name:[0-9a-f]{{32}}\\.(?:mp4|webm)}}", public_media)
     r.add_post(f"{a}/public/ad/{{id:\\d+}}/{{kind:view|click}}", public_ad_hit)
+    r.add_post(f"{a}/public/ad/{{id:\\d+}}/time", public_ad_time)
     r.add_get(f"{a}/owner/overview", overview)
     r.add_get(f"{a}/owner/users", users_list)
     r.add_patch(f"{a}/owner/users/{{id:\\d+}}", user_edit)

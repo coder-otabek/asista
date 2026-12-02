@@ -832,3 +832,41 @@ body.pj .wbbar{display:none}
 .board .wbgone{display:none!important}
 body.pj .board.wbfit{height:100%;height:100dvh;min-height:0}
 body.spj #lb.wbfit{overflow:hidden}
+/* yuqori panel: ikonka tugmalar, hover/fokusda yozuv ochiladi (faqat sichqonchali katta ekranda) */
+@media (hover:hover) and (min-width:861px){
+  .console .xb{gap:0;min-width:44px;height:44px;padding:0 12px;justify-content:center;
+    transition:padding .4s cubic-bezier(.2,.8,.2,1),background .2s,color .2s,box-shadow .3s,transform .1s}
+  .console .mic.xb{padding:0 9px}
+  .console .xb .lbl{display:inline-block;max-width:0;opacity:0;overflow:hidden;white-space:nowrap;margin-left:0;
+    transition:max-width .45s cubic-bezier(.2,.8,.2,1),opacity .25s .05s,margin .45s cubic-bezier(.2,.8,.2,1)}
+  .console .xb:hover .lbl,.console .xb:focus-visible .lbl,.console .mic.live .lbl,.console #live.on .lbl{max-width:260px;opacity:1;margin-left:8px}
+  .console .xb:hover,.console .xb:focus-visible,.console #live.on{padding:0 18px 0 14px}
+  .console .mic.xb:hover,.console .mic.xb:focus-visible,.console .mic.live{padding:0 20px 0 9px}
+  .console .xb:hover svg{transform:scale(1.08)}
+  .console .xb svg{transition:transform .3s}
+}
+
+/* doska sahifalari */
+.board .vc[hidden]{display:none!important}
+.wbbar{align-items:center;gap:10px}
+.pgr{display:inline-flex;align-items:center;gap:4px;margin-right:auto;background:var(--raise);border:1px solid var(--line);border-radius:999px;padding:3px}
+.pgr button{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:none;color:var(--fg);cursor:pointer;transition:background .2s,opacity .2s}
+.pgr button:hover:not(:disabled){background:var(--fill)}
+.pgr button:disabled{opacity:.3;cursor:default}
+.pgr svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pgn{min-width:52px;text-align:center;font:600 14px var(--mono);font-variant-numeric:tabular-nums}
+#pjbar .pgr{background:none;border:0;padding:0}
+#pjbar .pgr .pga{display:none}
+
+/* reklama popup */
+.adpop{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:16px;background:rgba(6,10,18,.6);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}
+.adpop.on{opacity:1}
+.adpop-box{position:relative;max-width:min(720px,100%);transform:scale(.94);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.adpop.on .adpop-box{transform:none}
+.adpop-m{display:block;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);background:#000}
+.adpop-m img,.adpop-m video{display:block;max-width:100%;max-height:min(80vh,80dvh);width:auto;height:auto;margin:auto}
+.adpop-x{position:absolute;top:-14px;right:-14px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--fg);border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.3);cursor:pointer;transition:transform .2s}
+.adpop-x:hover{transform:rotate(90deg) scale(1.06)}
+.adpop-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.adpop-l{position:absolute;left:10px;bottom:10px;padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;pointer-events:none}
+@media (max-width:600px){.adpop-x{top:8px;right:8px}}

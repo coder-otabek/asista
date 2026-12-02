@@ -36,7 +36,7 @@
       var sw=document.querySelectorAll(".lang-sw [data-lang]");for(var i=0;i<sw.length;i++)sw[i].classList.toggle("on",sw[i].dataset.lang===l);
       if(l==="uz")return apply(null);
       if(I.dicts[l])return apply(I.dicts[l]);
-      var sc=document.createElement("script");sc.src="/asista/i18n-"+l+".js?v=9";document.head.appendChild(sc)},
+      var sc=document.createElement("script");sc.src="/asista/i18n-"+l+".js?v=11";document.head.appendChild(sc)},
     t:function(s){return D?tr(String(s)):String(s)},
     switcher:function(){return'<div class="lang-sw" role="group" aria-label="Til">'+Object.keys(LANGS).map(function(k){
       return'<button type="button" data-lang="'+k+'" class="'+(k===I.lang?"on":"")+'" data-noi18n>'+k.toUpperCase()+"</button>"}).join("")+"</div>"}};
@@ -54,18 +54,22 @@
       else if(!own&&LANGS[pl]&&pl!==I.lang){try{localStorage.setItem("asista_lang",pl)}catch(_){}I.set(pl,true)}}).catch(function(){})},function(){});
     return pr}}
 
-  if(L!=="uz")document.write('<script src="/asista/i18n-'+L+'.js?v=9"><\/script>');
+  if(L!=="uz")document.write('<script src="/asista/i18n-'+L+'.js?v=11"><\/script>');
 
   /* foydalanuvchi/AI kontenti — tarjima qilinmaydi (doska kartochkalari, mavzu, ismlar, chat, nutq) */
-  var SKIP="script,style,textarea,input,code,pre,[data-noi18n],.bt,.ch-pre,.ch-lines,.ch-note,.ch-tx b,.ch-top b,.acc-card h2,#cards,#lcards,#lsd,#notes,#lnotes,.wbt,#lwbt,#lt,.tr,#tr,#whoName";
+  var SKIP="script,style,textarea,input,code,pre,[data-noi18n],.pnm,.psay,.bt,.ch-pre,.ch-lines,.ch-note,.ch-tx b,.ch-top b,.acc-card h2,#cards,#lcards,#lsd,#notes,#lnotes,.wbt,#lwbt,#lt,.tr,#tr,#whoName";
   /* kartochka ichidagi tugmalar ("Tushunmadim", "Qayta chizish") — interfeys, tarjima qilinadi */
-  var ALLOW="#cards button,#lcards button,#lsd button";
+  var ALLOW="#cards button,#lcards button,#lsd button,#tr .empty";
   
   function tr(s){var k=s.trim();if(!k)return s;var v=D[k];
     if(v!=null)return s.replace(k,v);
     if(!FR||!/[A-Za-zʻʼ]{3}/.test(k))return s;
-    if(FR.rx)return s.replace(FR.rx,function(m,p,w){return p+D[w]});
-    return s.replace(FR,function(m){return D[m]})}
+    /* boʻlaklab tarjima: faqat tarjima qilinmagan oʻzbekcha soʻz qolmasa (aks holda «Войти va asosiy…» kabi aralash matn chiqardi) —
+       qolgan qism: raqam, belgi, email/havola yoki bosh harfli ism boʻlishi mumkin; kichik harfli soʻz qolsa — asl matn qoladi */
+    var left=k,out=FR.rx?s.replace(FR.rx,function(m,p,w){return p+D[w]}):s.replace(FR,function(m){return D[m]});
+    left=FR.rx?left.replace(FR.rx,"$1 "):left.replace(FR," ");
+    left=left.replace(/\S+@\S+|https?:\/\/\S+/g," ");
+    return /(^|[^A-Za-zʻʼ'’\u0400-\u04FF])[a-zʻʼ'’][a-zʻʼ'’-]{2,}/.test(left)?s:out}
   function esc(x){return x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
   function skip(el){return!el||(el.closest&&el.closest(SKIP)&&!el.closest(ALLOW))}
   /* asl (oʻzbekcha) matn tugunda saqlanadi: __o; koʻrsatilgani: __t. Ilova matnni oʻzgartirsa — yangi asl matn */

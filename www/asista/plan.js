@@ -25,13 +25,13 @@
     if(edit||!st){$("#pls").onclick=()=>{const steps=$("#plt").value.split("\n").map(l=>l.trim()).filter(Boolean).slice(0,12).map(l=>{const m=l.match(/^(.*?)[\s—–:-]+(\d{1,3})\s*(daq|daqiqa|min)?\.?$/i);return{name:(m?m[1]:l).replace(/^\d+[.)]\s*/,"").slice(0,60),min:m?Math.min(180,+m[2]):0}}).filter(s=>s.name);
         if(!steps.length){toast("Kamida bitta bosqich yozing");return}P={...(P||{}),steps:steps.map((s,i)=>({...((P&&P.steps&&P.steps.find(o=>o.name===s.name))||{}),...s})),cur:Math.min((P&&P.cur)||0,steps.length-1),at:S.secs,topic:(P&&P.topic)||""};edit=false;save();draw()};
       $("#pla").onclick=aiPlan;if($("#plc"))$("#plc").onclick=()=>{edit=false;draw()};return}
-    box.querySelectorAll(".pst").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(i===P.cur)return;P.cur=i;P.at=S.secs;show(i);save();draw()});
+    box.querySelectorAll(".pst").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(i!==P.cur){P.cur=i;P.at=S.secs}show(i);save();draw()});
     $("#pln").onclick=()=>{if(P.cur<P.steps.length-1){P.cur++;P.at=S.secs;show(P.cur)}else P.cur=P.steps.length;save();draw()};tick()}
   function form(){const v=P&&P.steps?P.steps.map(s=>s.name+(s.min?" — "+s.min:"")).join("\n"):"";
     return'<p class="plm">Har qatorga bitta bosqich, oxiriga daqiqasini yozing.</p><textarea class="inp" id="plt" rows="5" placeholder="Kirish — 5\nTakrorlash — 5\nYangi mavzu — 15\nMashq — 10\nXulosa — 5">'+esc(v)+"</textarea>"+
       '<div class="plr"><button class="btn primary sm" id="pls">Saqlash</button><button class="btn sec sm" id="pla">AI tuzsin</button>'+(P&&P.steps&&P.steps.length?'<button class="btn ghost sm" id="plc">Bekor</button>':"")+"</div>"}
   function list(){const n=P.steps.length,done=P.cur>=n;
-    return(P.topic?'<p class="plm">'+esc(P.topic)+(P.steps.some(s=>s.min)?" · "+P.steps.reduce((a,s)=>a+(s.min||0),0)+" daq":"")+"</p>":"")+'<ol class="plo">'+P.steps.map((s,i)=>
+    return(P.topic?'<p class="plm"><span data-noi18n>'+esc(P.topic)+"</span>"+(P.steps.some(s=>s.min)?" · "+P.steps.reduce((a,s)=>a+(s.min||0),0)+" daq":"")+"</p>":"")+'<ol class="plo">'+P.steps.map((s,i)=>
       '<li class="'+(i<P.cur?"done":i===P.cur?"cur":"")+'"><button class="pst" data-i="'+i+'"'+(i===P.cur?' aria-current="step"':"")+'><span class="pic">'+ico(s.name)+'</span><span class="pnm">'+esc(s.name)+'</span>'+
       (i<P.cur?'<svg class="pok" viewBox="0 0 24 24" aria-label="bajarildi"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>':i===P.cur?'<span class="ptm" id="ptm"></span>':s.min?'<span class="pmn">'+s.min+" daq</span>":"")+"</button>"+(i===P.cur&&(s.say||(s.cards||[]).length)?'<p class="psay">'+(s.say?esc(s.say):"")+((s.cards||[]).length?' <em>'+s.cards.length+" ta kartochka doskada</em>":"")+"</p>":"")+"</li>").join("")+"</ol>"+
       '<button class="btn '+(done?"ghost":"sec")+' sm pnx" id="pln"'+(done?" disabled":"")+">"+(done?"Reja bajarildi ✓":P.cur===n-1?"Yakunlash":"Keyingi bosqich")+"</button>"}
@@ -40,8 +40,11 @@
     try{const r=await api("/prepare",{method:"POST",body:{topic:t}});if(typeof PREP!=="undefined")PREP=r;use(r.plan,true);toast("Reja tayyor")}catch(e){toast(e.message);b.disabled=false;b.textContent="AI tuzsin"}}
   function use(p,force){if(!p||!(p.segments||[]).length)return;if(P&&P.steps&&P.steps.length&&!force)return;
     P={steps:p.segments.map(s=>({name:s.name,min:s.min})),cur:0,at:S.secs,topic:p.topic||"",hide:!!(P&&P.hide)};edit=false;save();draw()}
-  function show(i){const s=P&&P.steps[i];if(!s||!(s.cards||[]).length)return;P.shown=P.shown||[];if(P.shown.includes(i))return;P.shown.push(i);S.started=true;
-    const tok=S.tok,have=new Set([...S.cards.values()].map(x=>x.c.title));s.cards.filter(c=>!have.has(c.title)).forEach((c,j)=>setTimeout(()=>{if(tok===S.tok)addCard(JSON.parse(JSON.stringify(c)))},j*450))}
+  /* har bosqich doskada oʻz sahifasi: bosqich bosilsa yoki doskada oldinga/orqaga qilinsa — oʻsha sahifa ochiladi */
+  function show(i,fromBoard){const s=P&&P.steps[i];if(!s)return;if(!fromBoard&&S.pages<P.steps.length)S.pages=P.steps.length;if(!fromBoard)goPage(i,true);
+    P.shown=P.shown||[];if(P.shown.includes(i)||!(s.cards||[]).length)return;P.shown.push(i);S.started=true;
+    const tok=S.tok,have=new Set([...S.cards.values()].filter(x=>x.c.pg===i).map(x=>x.c.title));s.cards.filter(c=>!have.has(c.title)).forEach((c,j)=>setTimeout(()=>{if(tok===S.tok)addCard({...JSON.parse(JSON.stringify(c)),pg:i})},j*450))}
+  window.onBoardPage=i=>{if(!P||!P.steps||!P.steps.length||i>=P.steps.length)return;if(i!==P.cur){P.cur=i;P.at=S.secs}show(i,true);save();if(!edit&&!P.hide)draw()};
   /* tayyor darsni boshlash: bosqichlar va kartochkalar */
   window.PLANUI={load(p){tok0=S.tok;edit=false;P={steps:p.steps.map(s=>({name:s.name,min:s.min,say:s.say||"",cards:s.cards||[]})),cur:0,at:S.secs,topic:p.topic||"",pid:p.id,shown:[],hide:!!(P&&P.hide)};
     show(0);save();draw()}};

@@ -16,17 +16,17 @@
     w.querySelectorAll(".plc").forEach(c=>{const id=+c.dataset.id;c.querySelector("[data-go]").onclick=()=>startById(id,c.querySelector("[data-go]"));c.querySelector("[data-open]").onclick=()=>openPlan(id)})}
   const _dl=drawLessons;drawLessons=async function(){await Promise.all([_dl(),drawPlans()])};
   /* yangi reja */
-  async function newPlan(pre){pre=pre||{};let mats=[];try{mats=await api("/materials")}catch(_){}
+  async function newPlan(pre){pre=pre||{};const mats=[];
     const lm=(typeof PROF!=="undefined"&&PROF&&PROF.lesson_min)||80;
     sheet('<h2 style="margin:0 0 4px">Darsni tayyorlash</h2><p class="muted" style="margin:0 0 14px;font-size:13px">AI dars bosqichlarini va har bosqichda doskaga chiqadigan kartochkalarni tayyorlaydi. Keyin hammasini tahrirlashingiz mumkin.</p>'+
       '<form id="npf" class="npf"><label><span>Mavzu *</span><input class="inp" id="npt" required maxlength="120" placeholder="Masalan: Fotosintez" value="'+esc(pre.topic||"")+'"></label>'+
       '<div class="two" style="gap:10px"><label><span>Fan</span><input class="inp" id="nps" maxlength="60" placeholder="Biologiya" value="'+esc(pre.subject||"")+'"></label><label><span>Davomiyligi, daqiqa</span><input class="inp" id="npm" type="number" min="10" max="240" value="'+lm+'"></label></div>'+
       '<label><span>Maʼlumotlaringiz</span><textarea class="inp" id="npi" rows="6" maxlength="20000" placeholder="Reja, konspekt, taʼriflar, misollar yoki matnni shu yerga tashlang. AI avvalo shularga tayanadi."></textarea></label>'+
-      '<div><span class="npl">Kitob va fayllar</span><label class="drop" id="npd"><input type="file" id="npf2" accept=".pdf,.docx,.txt,.md" multiple hidden><b>Kitob yoki faylni yuklang</b><span class="muted">PDF, Word yoki matn · 15 MB gacha</span></label><div id="npu"></div>'+
+      '<div><span class="npl">Kitob va fayllar</span><label class="drop" id="npd"><input type="file" id="npf2" accept=".pdf,.docx,.txt,.md" multiple hidden><b>Shu dars uchun kitob yoki fayl yuklang</b><span class="muted">PDF, Word yoki matn · 15 MB gacha · dars tayyor boʻlgach oʻchiriladi</span></label><div id="npu"></div>'+
       '<div class="npm" id="npml">'+mats.map(m=>matRow(m,false)).join("")+"</div></div>"+
       '<p class="err" id="npe"></p><button class="btn primary" id="npg" style="width:100%">AI darsni tayyorlasin</button></form>',true);
     const up=async files=>{for(const f of files){const row=document.createElement("p");row.className="muted";row.textContent=f.name+" yuklanmoqda…";$("#npu").append(row);
-      const fd=new FormData();fd.append("file",f,f.name);try{const m=await api("/materials",{method:"POST",body:fd});row.remove();$("#npml").insertAdjacentHTML("afterbegin",matRow(m,true))}catch(e){row.textContent=f.name+": "+e.message;row.style.color="var(--bad)"}}};
+      const fd=new FormData();fd.append("file",f,f.name);fd.append("temp","1");try{const m=await api("/materials",{method:"POST",body:fd});row.remove();$("#npml").insertAdjacentHTML("afterbegin",matRow(m,true))}catch(e){row.textContent=f.name+": "+e.message;row.style.color="var(--bad)"}}};
     $("#npf2").onchange=e=>up([...e.target.files]);const dz=$("#npd");dz.ondragover=e=>{e.preventDefault();dz.classList.add("over")};dz.ondragleave=()=>dz.classList.remove("over");dz.ondrop=e=>{e.preventDefault();dz.classList.remove("over");up([...e.dataTransfer.files])};
     $("#npf").onsubmit=async e=>{e.preventDefault();const b=$("#npg");b.disabled=true;$("#npe").textContent="";let s=0;b.textContent="AI tayyorlayapti…";const t=setInterval(()=>{s++;b.textContent="AI tayyorlayapti… "+s+" s"},1000);
       try{const p=await api("/plans",{method:"POST",body:{topic:$("#npt").value.trim(),subject:$("#nps").value.trim(),minutes:+$("#npm").value||0,info:$("#npi").value,material_ids:$$("#npml input:checked").map(i=>+i.value)}});

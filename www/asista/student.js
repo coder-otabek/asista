@@ -24,7 +24,7 @@ async function lessonPage(token){showScreen("room","Dars");let L;try{L=await get
       L.quiz.map((q,i)=>'<div class="q" data-i="'+i+'"><b>'+(i+1)+". "+esc(q.q)+"</b>"+q.options.map((o,j)=>'<button class="opt" data-j="'+j+'">'+esc(o)+"</button>").join("")+"</div>").join("")+
       '<p class="ferr" id="qe"></p><button class="btn primary" id="qs">Javoblarni yuborish</button></section>':"");
   try{$("#nm").value=localStorage.getItem("asista_name")||""}catch(_){}
-  adSlot(root,"lesson",SID);const ans=L.quiz.map(()=>-1);
+  const ans=L.quiz.map(()=>-1);
   $$(".q").forEach(q=>q.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{if(q.dataset.done)return;ans[+q.dataset.i]=+o.dataset.j;q.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===o))}));
   const qs=$("#qs");if(qs)qs.onclick=async()=>{const name=$("#nm").value.trim();if(!name){$("#qe").textContent="Ismingizni yozing, natija oʻqituvchiga shu ism bilan boradi";$("#nm").focus();return}
     if(ans.includes(-1)){$("#qe").textContent="Hamma savolga javob bering";return}
@@ -43,7 +43,7 @@ function showScreen(n,title){$$(".screen").forEach(x=>x.classList.toggle("on",x.
   const act=n==="room"?(mode==="s"?"my":"join"):n;$$(".nav").forEach(b=>b.classList.toggle("on",b.dataset.go===act));
   $("#ttl").textContent=title||TTS[n]||"ASISTA";$(".screens").scrollTop=0;
   if(TTS[n]){if(location.hash.slice(1)!==n)history.replaceState(null,"","#"+n);document.title=TTS[n]+" · ASISTA"}
-  if(n!=="join")stopScan();if(n!=="chat"&&typeof CHAT!=="undefined"&&CHAT)CHAT.leave();if(n==="join"){renderJoin();adSlot($("#s-join"),"join",SID)}if(n==="my")loadMy();if(n==="groups")loadGroups();if(n==="chat")initChat();if(n==="saved")loadNotes();if(n==="prof")renderProf()}
+  if(n!=="join")stopScan();if(n!=="chat"&&typeof CHAT!=="undefined"&&CHAT)CHAT.leave();if(n==="join"){renderJoin();}if(n==="my")loadMy();if(n==="groups")loadGroups();if(n==="chat")initChat();if(n==="saved")loadNotes();if(n==="prof")renderProf()}
 /* darsdan chiqishni tasdiqlash (dock tugmasi, orqaga, tabni yopish) */
 let leaveGuard=false;
 function confirmLeave(go){if(document.querySelector(".leave-ov"))return;const m=document.createElement("div");m.className="leave-ov";m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");
@@ -240,7 +240,7 @@ function liveView(code){document.title="Jonli dars · ASISTA";showScreen("room",
       '<p class="muted">Oʻqituvchi efirni yakunladi. '+(share?"Darsning konspekti, doskasi va mini-testi saqlandi.":"Dars konspekti tayyor boʻlsa, «Darslarim»da paydo boʻladi.")+"</p>"+
       '<div class="row" style="justify-content:center;flex-wrap:wrap;margin-top:8px">'+(share?'<a class="btn primary" href="/asista/s/'+encodeURIComponent(share)+'">📖 Dars konspektini ochish</a>':"")+
       '<a class="btn '+(share?"ghost":"primary")+'" href="/asista/l/#my">Darslarim</a><a class="btn ghost" href="/asista/l/#join">Boshqa darsga qoʻshilish</a></div></section>';
-    adSlot(root,"end",SID);try{root.scrollIntoView({block:"start"})}catch(_){}}
+    try{root.scrollIntoView({block:"start"})}catch(_){}}
   let fails=0,started=false;
   (function load(){get("/live/"+encodeURIComponent(code)).then(st=>{lastBoard=st.board;render(st);started=true;connect()}).catch(e=>{
     if(e.status===410){document.body.classList.remove("need-join");if(e.data.topic)$("#lt").textContent=tex(e.data.topic);if(e.data.teacher)$("#lteach").textContent="Oʻqituvchi: "+e.data.teacher;return finish(e.data.share||"")}

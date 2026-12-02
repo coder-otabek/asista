@@ -76,3 +76,13 @@ body .board[data-grid=bir][data-skin]{grid-template-columns:minmax(0,1fr)}
 .lyp[data-skin=gologramma]{border-color:#1e8dff;box-shadow:inset 0 0 16px rgba(30,141,255,.5);border-radius:14px 3px}
 body.pj #ov{z-index:90}
 @media print{.board[data-skin]{--wb-bg:#fff;--wb-ink:#111;--wb-blue:#1556d6;--wb-red:#b3261a;--wb-green:#14663a;--wb-line:#ccc;background:#fff!important;border:0!important;border-image:none!important;box-shadow:none!important}.board[data-skin] *{text-shadow:none!important}}
+
+/* doska shrifti (oʻqituvchi tanlaydi) — skin shriftidan ustun */
+[data-font][data-font=qol]{--hand:"Caveat","Segoe Print",cursive}
+[data-font][data-font=bola]{--hand:"Pangolin","Comic Sans MS",cursive}
+[data-font][data-font=oddiy]{--hand:var(--ui)}
+[data-font][data-font=kitob]{--hand:"Lora",Georgia,serif}
+[data-font][data-font=yumaloq]{--hand:"Comfortaa",var(--ui)}
+[data-font][data-font=kod]{--hand:var(--mono)}
+.board:is([data-font=bola],[data-font=oddiy],[data-font=kitob],[data-font=yumaloq],[data-font=kod]){font-size-adjust:.42}
+.lyf{height:52px}.lyf b{font-size:22px}

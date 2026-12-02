@@ -154,7 +154,7 @@ CREATE TABLE IF NOT EXISTS attempts(
 MIGRATE = [("users", "role", "TEXT NOT NULL DEFAULT 'teacher'"), ("users", "email", "TEXT"), ("users", "blocked", "INTEGER NOT NULL DEFAULT 0"), ("users", "email_verified", "INTEGER NOT NULL DEFAULT 0"),
            ("users", "phone", "TEXT"), ("notifications", "ref", "TEXT"), ("users", "phone_verified", "INTEGER NOT NULL DEFAULT 0"), ("users", "avatar", "TEXT"), ("lessons", "user_id", "INTEGER"), ("lessons", "board", "TEXT NOT NULL DEFAULT '{}'"),
            ("lessons", "share", "TEXT"), ("lessons", "homework", "TEXT NOT NULL DEFAULT '[]'"),
-           ("lessons", "attendance", "TEXT NOT NULL DEFAULT '[]'"), ("attempts", "sid", "TEXT")]
+           ("lessons", "attendance", "TEXT NOT NULL DEFAULT '[]'"), ("attempts", "sid", "TEXT"), ("materials", "temp", "INTEGER NOT NULL DEFAULT 0")]
 
 DEFAULT_PROFILE = {
     "name": "", "title": "", "department": "", "university": "", "group": "",
@@ -436,7 +436,21 @@ def image_card(res, board):
     q, title = str(im.get("query") or "").strip()[:80], str(im.get("title") or im.get("query") or "").strip()[:80]
     if not q or title.lower() in {t.lower() for t in board}:
         return
-    res["cards"] = cards + [{"type": "image", "label": "Rasm", "title": title, "query": q, "text": str(im.get("text") or "")[:240]}]
+    res["cards"] = cards + [{"type": "image", "label": "Rasm", "title": title, "query": q, "prompt": str(im.get("prompt") or "")[:400],
+                             "style": str(im.get("style") or "")[:20], "text": str(im.get("text") or "")[:240]}]
+
+
+def uniq_cards(cards, board):
+    """Bir xil (yoki doskada allaqachon bor) sarlavhali kartochkalar takror chiqmasin."""
+    key = lambda t: re.sub(r"[^\w]+", "", str(t).lower().replace("ʻ", "").replace("ʼ", "").replace("'", ""))
+    seen, out = {key(t) for t in board}, []
+    for c in cards:
+        k = key(c.get("title", ""))
+        if k and k in seen:
+            continue
+        seen.add(k)
+        out.append(c)
+    return out
 
 
 def clean_cards(cards, n=3):
@@ -456,13 +470,16 @@ BOARD_CARDS, BOARD_NOTES, BOARD_SIZE = 150, 150, 400_000
 
 BOARD_SKINS = ("oddiy", "gologramma", "bor", "daftar", "toza")
 BOARD_GRIDS = ("avto", "bir", "ikki", "uch", "diqqat", "konspekt")
+BOARD_FONTS = ("avto", "qol", "bola", "oddiy", "kitob", "yumaloq", "kod")
 
 
 def clean_layout(v):
     """Oʻqituvchi tanlagan doska koʻrinishi va joylashuvi (faqat maʼlum qiymatlar)."""
     v = v if isinstance(v, dict) else {}
     skin, grid = str(v.get("skin") or ""), str(v.get("grid") or "")
-    return {"skin": skin if skin in BOARD_SKINS else "oddiy", "grid": grid if grid in BOARD_GRIDS else "avto"}
+    font = str(v.get("font") or "")
+    return {"skin": skin if skin in BOARD_SKINS else "oddiy", "grid": grid if grid in BOARD_GRIDS else "avto",
+            "font": font if font in BOARD_FONTS else "avto"}
 
 
 def clean_board(b):
@@ -627,7 +644,7 @@ _MAT_CACHE: dict[int, list] = {}
 def user_docs(user_id):
     if user_id not in _MAT_CACHE:
         with db() as con:
-            rows = con.execute("SELECT name, chunks FROM materials WHERE user_id=?", (user_id,)).fetchall()
+            rows = con.execute("SELECT name, chunks FROM materials WHERE user_id=? AND temp=0", (user_id,)).fetchall()
         _MAT_CACHE[user_id] = [(r["name"], json.loads(r["chunks"])) for r in rows]
     return _MAT_CACHE[user_id]
 
@@ -645,7 +662,7 @@ async def sources_for(user_id, query, k=3):
 
 async def list_materials(request):
     with db() as con:
-        rows = con.execute("SELECT id, name, size, chars, created FROM materials WHERE user_id=? ORDER BY created DESC", (uid(request),)).fetchall()
+        rows = con.execute("SELECT id, name, size, chars, created FROM materials WHERE user_id=? AND temp=0 ORDER BY created DESC", (uid(request),)).fetchall()
     return web.json_response([dict(r) for r in rows])
 
 
@@ -653,24 +670,30 @@ async def upload_material(request):
     if limited(request, 10, "mat", key=uid(request)):
         return err("Juda koʻp yuklash, biroz kuting", 429)
     reader = await request.multipart()
-    part = await reader.next()
-    if not part or part.name != "file" or not part.filename:
+    data, name, temp = None, "", 0
+    async for part in reader:
+        if part.name == "file" and part.filename:
+            data = await part.read(decode=False)
+            name = os.path.basename(part.filename)[:120]
+        elif part.name == "temp":
+            temp = 1 if (await part.text()).strip() == "1" else 0
+    if data is None:
         return err("Fayl tanlanmagan")
-    data = await part.read(decode=False)
     if len(data) > 15 * 1024 * 1024:
         return err("Fayl 15 MB dan katta boʻlmasin")
     with db() as con:
-        if con.execute("SELECT COUNT(*) FROM materials WHERE user_id=?", (uid(request),)).fetchone()[0] >= 30:
-            return err("Koʻpi bilan 30 ta material. Keraksizlarini oʻchiring")
-    name = os.path.basename(part.filename)[:120]
+        # dars tayyorlash uchun yuklangan (temp) fayllar: reja tuzilgach oʻchadi; tashlab ketilganlari 1 kundan keyin
+        con.execute("DELETE FROM materials WHERE user_id=? AND temp=1 AND created<?", (uid(request), time.time() - 86400))
+        if con.execute("SELECT COUNT(*) FROM materials WHERE user_id=? AND temp=?", (uid(request), temp)).fetchone()[0] >= (10 if temp else 30):
+            return err("Bitta dars uchun koʻpi bilan 10 ta fayl" if temp else "Koʻpi bilan 30 ta material. Keraksizlarini oʻchiring")
     try:
         text = await asyncio.get_running_loop().run_in_executor(None, mats.extract_text, name, data)
     except mats.MaterialError as e:
         return err(str(e))
     chs = mats.chunks(text)
     with db() as con:
-        mid = con.execute("INSERT INTO materials(user_id,name,size,chars,created,chunks) VALUES(?,?,?,?,?,?)",
-                          (uid(request), name, len(data), len(text), time.time(), json.dumps(chs, ensure_ascii=False))).lastrowid
+        mid = con.execute("INSERT INTO materials(user_id,name,size,chars,created,chunks,temp) VALUES(?,?,?,?,?,?,?)",
+                          (uid(request), name, len(data), len(text), time.time(), json.dumps(chs, ensure_ascii=False), temp)).lastrowid
     _MAT_CACHE.pop(uid(request), None)
     mats.drop_cache(uid(request))
     return web.json_response({"id": mid, "name": name, "size": len(data), "chars": len(text), "chunks": len(chs), "created": time.time()})
@@ -685,6 +708,14 @@ async def delete_material(request):
 
 
 # ---------------- oldindan tayyorlangan darslar ----------------
+def drop_plan_files(user_id, ids):
+    """Dars uchun yuklangan kitob/fayllar reja tuzilgach yoki reja oʻchirilganda oʻchiriladi (kutubxonadagilar emas)."""
+    ids = [int(i) for i in ids or [] if str(i).isdigit()]
+    if ids:
+        with db() as con:
+            con.execute(f"DELETE FROM materials WHERE user_id=? AND temp=1 AND id IN ({','.join('?' * len(ids))})", (user_id, *ids))
+
+
 def clean_plan(b):
     """Reja: {topic, subject, goal, minutes, info, material_ids, steps:[{name,min,say,cards}], questions, homework}."""
     b = b if isinstance(b, dict) else {}
@@ -787,11 +818,13 @@ async def make_plan(request):
         return err(str(e), 502)
     if not p["steps"]:
         return err("AI reja tuza olmadi, qayta urinib koʻring", 502)
+    files, p["material_ids"] = p["material_ids"], []
     now = time.time()
     with db() as con:
         pid = con.execute("INSERT INTO plans(user_id,topic,subject,created,updated,data) VALUES(?,?,?,?,?,?)",
                           (uid(request), p["topic"], p["subject"], now, now, json.dumps(p, ensure_ascii=False))).lastrowid
         r = con.execute("SELECT * FROM plans WHERE id=?", (pid,)).fetchone()
+    drop_plan_files(uid(request), files)
     return web.json_response(plan_row(r, True))
 
 
@@ -804,6 +837,8 @@ async def edit_plan(request):
             return err("Juda koʻp soʻrov, biroz kuting", 429)
         try:
             p = await plan_ai(request, clean_plan({**old, **{k: v for k, v in b.items() if k != "steps"}}))
+            drop_plan_files(uid(request), p["material_ids"])
+            p["material_ids"] = []
         except AIError as e:
             return err(str(e), 502)
     elif b.get("used"):
@@ -825,6 +860,7 @@ async def delete_plan(request):
     r = own_plan(request)
     with db() as con:
         con.execute("DELETE FROM plans WHERE id=?", (r["id"],))
+    drop_plan_files(uid(request), json.loads(r["data"] or "{}").get("material_ids"))
     return web.json_response({"ok": True})
 
 
@@ -877,7 +913,8 @@ async def analyze(request):
     return web.json_response({
         "topic": str(res.get("topic", ""))[:80], "subject": str(res.get("subject", ""))[:60],
         # 3 ta oddiy kartochka + 1 ta rasm (rasm limitga uchib ketmasin)
-        "cards": [c for c in clean_cards(res.get("cards"), 10) if c["type"] != "image"][:3] + [c for c in clean_cards(res.get("cards"), 10) if c["type"] == "image"][:1],
+        # yozib yuborilgan fikr — ixcham: 2 tagacha kartochka + rasm; nutq boʻlagi — 3 tagacha + rasm
+        "cards": uniq_cards([c for c in clean_cards(res.get("cards"), 10) if c["type"] != "image"][:2 if must else 3] + [c for c in clean_cards(res.get("cards"), 10) if c["type"] == "image"][:1], board),
         "notes": [str(n)[:240] for n in (res.get("notes") or [])][:2],
         "keywords": [str(k)[:40] for k in (res.get("keywords") or [])][:4],
     })
@@ -960,6 +997,8 @@ async def stt(request):
     form.add_field("file", audio, filename=f"chunk.{ext}", content_type=ctype.split(";")[0])
     for k, v in (("model", STT_MODEL), ("language", lang), ("response_format", "json"), ("temperature", "0")):
         form.add_field(k, v)
+    if lang == "uz":  # Whisper lotin yozuvi va oʻzbekcha imloga moslashsin
+        prompt = ("Oʻzbek tilidagi dars. " + prompt)[:400]
     if prompt:
         form.add_field("prompt", prompt)
     try:

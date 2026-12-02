@@ -3150,5 +3150,1033 @@
 "Notoʻgʻri til": {
 "ru": "Неправильный язык",
 "en": "Incorrect language"
+},
+"Hayotiy misol: xonadagi gullar kunduzi kislorod chiqaradi, shuning uchun ularni yorugʻ joyga qoʻyamiz.": {
+"ru": "Живой пример: комнатные растения днем выделяют кислород, поэтому их ставим на светлое место.",
+"en": "Living example: house plants release oxygen during the day, so we place them in a bright spot."
+},
+"Qayta yuborish": {
+"ru": "Повторить отправку",
+"en": "Resend"
+},
+"Oldingi sahifa (←)": {
+"ru": "Предыдущая страница (←)",
+"en": "Previous page (←)"
+},
+"Oldingi sahifa": {
+"ru": "Предыдущая страница",
+"en": "Previous page"
+},
+"Keyingi sahifa (→)": {
+"ru": "Следующая страница (→)",
+"en": "Next page (→)"
+},
+"Keyingi sahifa": {
+"ru": "Следующая страница",
+"en": "Next page"
+},
+"Yangi boʻsh sahifa": {
+"ru": "Новая пустая страница",
+"en": "New blank page"
+},
+"Yangi sahifa": {
+"ru": "Новая страница",
+"en": "New page"
+},
+"Dars saqlandi, efir yakunlandi": {
+"ru": "Урок сохранён, трансляция завершена",
+"en": "Lesson saved, broadcast ended"
+},
+"Fotosintez qaysi darsda tushuntirilgan?": {
+"ru": "На каком уроке объяснялась фотосинтез?",
+"en": "In which lesson was photosynthesis explained?"
+},
+"Nyuton qonunlari haqida dars": {
+"ru": "Урок о законах Ньютона",
+"en": "Lesson on Newton's laws"
+},
+"Amir Temur davri mavzusi": {
+"ru": "Тема эпохи Амир Тимура",
+"en": "Topic of the Amir Timur era"
+},
+"Doska koʻrinishi": {
+"ru": "Вид доски",
+"en": "Board view"
+},
+"Tanlaganingiz talabalar ekranida ham shunday chiqadi.": {
+"ru": "Выбранное будет отображаться так же на экране студентов.",
+"en": "What you select will appear the same on students' screens."
+},
+"Aa": {
+"ru": "Aa",
+"en": "Aa"
+},
+"Shrift": {
+"ru": "Шрифт",
+"en": "Font"
+},
+"Aa Bb": {
+"ru": "Aa Bb",
+"en": "Aa Bb"
+},
+"Kartochkalar joylashuvi": {
+"ru": "Расположение карточек",
+"en": "Card layout"
+},
+"Efir boshqa oynada davom etmoqda": {
+"ru": "Трансляция продолжается в другом окне",
+"en": "Broadcast is continuing in another window"
+},
+"Efir yakunlangan": {
+"ru": "Трансляция завершена",
+"en": "Broadcast ended"
+},
+"Efir davom etmoqda:": {
+"ru": "Трансляция продолжается:",
+"en": "Broadcast ongoing:"
+},
+"Jonli efiringiz ochiq": {
+"ru": "Ваш живой эфир открыт",
+"en": "Your live broadcast is open"
+},
+"Shu yerda davom ettirish": {
+"ru": "Продолжить здесь",
+"en": "Continue here"
+},
+"Internet yoʻq: efir aloqa tiklanganda yakunlanadi": {
+"ru": "Нет интернета: трансляция завершится при восстановлении связи",
+"en": "No internet: broadcast will end when connection is restored"
+},
+"Server bilan aloqa yoʻq. Qayta urinib koʻring": {
+"ru": "Нет связи с сервером. Попробуйте снова",
+"en": "No connection to server. Please try again"
+},
+"Ochiq efiringiz davom ettirildi": {
+"ru": "Открытый эфир возобновлён",
+"en": "Open broadcast resumed"
+},
+"Xabar yozish": {
+"ru": "Написать сообщение",
+"en": "Write a message"
+},
+"Efir yoki guruh kodi": {
+"ru": "Код трансляции или группы",
+"en": "Broadcast or group code"
+},
+"Efir kodi 5 belgi, guruh kodi 6 belgi": {
+"ru": "Код трансляции 5 символов, код группы 6 символов",
+"en": "Broadcast code 5 characters, group code 6 characters"
+},
+"doska:": {
+"ru": "доска:",
+"en": "board:"
+},
+"Oʻqituvchi efirni yakunladi.": {
+"ru": "Учитель завершил трансляцию.",
+"en": "Teacher ended the broadcast."
+},
+"Darsning konspekti, doskasi va mini-testi saqlandi.": {
+"ru": "Конспект, доска и мини‑тест урока сохранены.",
+"en": "Lesson notes, board and mini‑test saved."
+},
+"Dars konspekti tayyor boʻlsa, «Darslarim»da paydo boʻladi.": {
+"ru": "Когда конспект готов, он появится в «Мои уроки».",
+"en": "When the lesson notes are ready, they will appear in “My Lessons.”"
+},
+"Boshqa darsga qoʻshilish": {
+"ru": "Присоединиться к другому уроку",
+"en": "Join another lesson"
+},
+"Guruhga qoʻshilmoqda…": {
+"ru": "Присоединяемся к группе…",
+"en": "Joining group…"
+},
+"Dars ochilmoqda…": {
+"ru": "Открывается урок…",
+"en": "Opening lesson…"
+},
+"Bu ASISTA kodi emas": {
+"ru": "Это не код ASISTA",
+"en": "This is not an ASISTA code"
+},
+"Fanlar": {
+"ru": "Предметы",
+"en": "Subjects"
+},
+"Oddiy doska": {
+"ru": "Обычная доска",
+"en": "Standard board"
+},
+"Gologramma": {
+"ru": "Голограмма",
+"en": "Hologram"
+},
+"Boʻr doska": {
+"ru": "Черная доска",
+"en": "Blackboard"
+},
+"Daftar": {
+"ru": "Тетрадь",
+"en": "Notebook"
+},
+"Toza ekran": {
+"ru": "Чистый экран",
+"en": "Clean screen"
+},
+"Avto": {
+"ru": "Авто",
+"en": "Auto"
+},
+"Bitta ustun": {
+"ru": "Один столбец",
+"en": "One column"
+},
+"Ikki ustun": {
+"ru": "Два столбца",
+"en": "Two columns"
+},
+"Uch ustun": {
+"ru": "Три столбца",
+"en": "Three columns"
+},
+"Oxirgisi katta": {
+"ru": "Последний большой",
+"en": "Last one large"
+},
+"Konspekt yonda": {
+"ru": "Конспект сбоку",
+"en": "Notes on the side"
+},
+"Qoʻlyozma": {
+"ru": "Рукописный",
+"en": "Handwritten"
+},
+"Bolalar": {
+"ru": "Дети",
+"en": "Children"
+},
+"Pangolin": {
+"ru": "Пангвин",
+"en": "Pangolin"
+},
+"Oddiy": {
+"ru": "Обычный",
+"en": "Normal"
+},
+"Kitob": {
+"ru": "Книга",
+"en": "Book"
+},
+"Yumaloq": {
+"ru": "Круглый",
+"en": "Round"
+},
+"Kod": {
+"ru": "Код",
+"en": "Code"
+},
+"Reklama": {
+"ru": "Реклама",
+"en": "Ad"
+},
+"\" autoplay muted playsinline": {
+"ru": "\" autoplay muted playsinline",
+"en": "\" autoplay muted playsinline"
+},
+"loop": {
+"ru": "loop",
+"en": "loop"
+},
+"Bu ilova oʻrnatilmaydi": {
+"ru": "Это приложение не устанавливается",
+"en": "This app cannot be installed"
+},
+"Androidda ASISTA alohida ilova sifatida ishlaydi: toʻliq ekran, tez, brauzersiz.": {
+"ru": "На Android ASISTA работает как отдельное приложение: полноэкранный режим, быстро, без браузера.",
+"en": "On Android ASISTA runs as a standalone app: full‑screen, fast, no browser."
+},
+"Yuklangan faylni oching va": {
+"ru": "Откройте загруженный файл и",
+"en": "Open the downloaded file and"
+},
+"«Oʻrnatish»": {
+"ru": "«Установить»",
+"en": "«Install»"
+},
+"Telefon": {
+"ru": "Телефон",
+"en": "Phone"
+},
+"«Nomaʼlum manbalar»": {
+"ru": "«Неизвестные источники»",
+"en": "«Unknown sources»"
+},
+"ruxsatini soʻrasa — ruxsat bering": {
+"ru": "если запрашивает разрешение — дайте его",
+"en": "if it asks for permission — grant it"
+},
+"opacity .25s": {
+"ru": "opacity .25s",
+"en": "opacity .25s"
+},
+"translate(": {
+"ru": "translate(",
+"en": "translate("
+},
+"Kirish kerak": {
+"ru": "Требуется вход",
+"en": "Login required"
+},
+"Xato": {
+"ru": "Ошибка",
+"en": "Error"
+},
+"Umumiy": {
+"ru": "Общее",
+"en": "General"
+},
+"Foydalanuvchilar": {
+"ru": "Пользователи",
+"en": "Users"
+},
+"Jonli efirlar": {
+"ru": "Прямые эфиры",
+"en": "Live streams"
+},
+"Xabar yuborish": {
+"ru": "Отправить сообщение",
+"en": "Send message"
+},
+"Jurnal": {
+"ru": "Журнал",
+"en": "Log"
+},
+"mavzu yoʻq": {
+"ru": "тема отсутствует",
+"en": "no topic"
+},
+"· kod": {
+"ru": "· код",
+"en": "· code"
+},
+"talaba ·": {
+"ru": "студент ·",
+"en": "student ·"
+},
+"Hozir efir yoʻq.": {
+"ru": "Сейчас трансляций нет.",
+"en": "No live broadcast now."
+},
+"Talaba akkauntlari": {
+"ru": "Учётные записи студентов",
+"en": "Student accounts"
+},
+"Yangi (7 kun)": {
+"ru": "Новые (7 дней)",
+"en": "New (7 days)"
+},
+"Darslar (7 kun)": {
+"ru": "Уроки (7 дней)",
+"en": "Classes (7 days)"
+},
+"Reklama koʻrildi": {
+"ru": "Реклама просмотрена",
+"en": "Ad viewed"
+},
+"Reklama bosildi": {
+"ru": "Реклама нажата",
+"en": "Ad clicked"
+},
+"soʻm": {
+"ru": "сом",
+"en": "sum"
+},
+"Hisoblangan daromad": {
+"ru": "Учтённый доход",
+"en": "Calculated revenue"
+},
+"Tizim holati": {
+"ru": "Состояние системы",
+"en": "System status"
+},
+"ulangan ·": {
+"ru": "подключён ·",
+"en": "connected ·"
+},
+"kalit yoʻq": {
+"ru": "ключ отсутствует",
+"en": "key missing"
+},
+"Server": {
+"ru": "Сервер",
+"en": "Server"
+},
+"soat": {
+"ru": "час",
+"en": "hour"
+},
+"daqiqadan beri ishlayapti · baza": {
+"ru": "работает уже минуту · база",
+"en": "running for a minute · database"
+},
+"MB · diskda": {
+"ru": "MB · на диске",
+"en": "MB · on disk"
+},
+"GB boʻsh · ochiq fayllar": {
+"ru": "GB свободно · открытые файлы",
+"en": "GB free · open files"
+},
+"· oxirgi zaxira": {
+"ru": "· последняя резервная копия",
+"en": "· last backup"
+},
+"Efir yopilsinmi? Talabalar darsdan chiqadi.": {
+"ru": "Завершить эфир? Студенты выйдут из урока.",
+"en": "End the broadcast? Students will leave the class."
+},
+"Efir yopildi": {
+"ru": "Эфир завершён",
+"en": "Broadcast ended"
+},
+"Amallar jurnali": {
+"ru": "Журнал действий",
+"en": "Action log"
+},
+"Hali amal yoʻq.": {
+"ru": "Пока нет действий.",
+"en": "No actions yet."
+},
+"Ism, login, email yoki telefon": {
+"ru": "Имя, логин, email или телефон",
+"en": "Name, login, email or phone"
+},
+"dars · oxirgi kirish": {
+"ru": "урок · последнее посещение",
+"en": "lesson · last entry"
+},
+"Blokdan chiqarish": {
+"ru": "Выйти из блока",
+"en": "Exit block"
+},
+"Bloklash": {
+"ru": "Блокировать",
+"en": "Block"
+},
+"Rahbarlikni olish": {
+"ru": "Получить руководство",
+"en": "Take leadership"
+},
+"Rahbar qilish": {
+"ru": "Стать руководителем",
+"en": "Become leader"
+},
+"? Tasdiqlaysizmi?": {
+"ru": "? Вы уверены?",
+"en": "? Are you sure?"
+},
+"Yangi parol": {
+"ru": "Новый пароль",
+"en": "New password"
+},
+"Faqat hozir koʻrinadi, egasiga yuboring:": {
+"ru": "Только сейчас видно, отправьте владельцу:",
+"en": "Visible only now, send to owner:"
+},
+"Bajarildi": {
+"ru": "Выполнено",
+"en": "Done"
+},
+"Dars yoʻq.": {
+"ru": "Уроков нет.",
+"en": "No lessons."
+},
+"Dars va test natijalari butunlay oʻchadi. Davom etilsinmi?": {
+"ru": "Результаты урока и теста будут полностью удалены. Продолжить?",
+"en": "Lesson and test results will be completely erased. Continue?"
+},
+"Oʻchirildi": {
+"ru": "Удалено",
+"en": "Deleted"
+},
+"Hammaga bildirishnoma": {
+"ru": "Уведомление всем",
+"en": "Notification to all"
+},
+"Kimga": {
+"ru": "Кому",
+"en": "To whom"
+},
+"Hammaga": {
+"ru": "Всем",
+"en": "Everyone"
+},
+"Oʻqituvchilarga": {
+"ru": "Учителям",
+"en": "To teachers"
+},
+"Talabalarga": {
+"ru": "Студентам",
+"en": "To students"
+},
+"Sarlavha": {
+"ru": "Заголовок",
+"en": "Title"
+},
+"Matn": {
+"ru": "Текст",
+"en": "Text"
+},
+"Bildirishnoma yuborilsinmi?": {
+"ru": "Отправить уведомление?",
+"en": "Send notification?"
+},
+"kishiga yuborildi": {
+"ru": "отправлено человеку",
+"en": "sent to the person"
+},
+"Koʻrishlar": {
+"ru": "Просмотры",
+"en": "Views"
+},
+"Bosishlar": {
+"ru": "Нажатия",
+"en": "Clicks"
+},
+"+ Yangi reklama": {
+"ru": "+ Новая реклама",
+"en": "+ New ad"
+},
+"Hamma reklamani toʻxtatish": {
+"ru": "Остановить всю рекламу",
+"en": "Stop all ads"
+},
+"Reklamani yoqish": {
+"ru": "Включить рекламу",
+"en": "Enable ad"
+},
+"Reklamalar": {
+"ru": "Реклама",
+"en": "Ads"
+},
+"oʻchiq": {
+"ru": "открыть",
+"en": "open"
+},
+"Video": {
+"ru": "Видео",
+"en": "Video"
+},
+"Rasm": {
+"ru": "Изображение",
+"en": "Image"
+},
+"X tugmasi bor": {
+"ru": "С кнопкой X",
+"en": "With X button"
+},
+"X tugmasisiz": {
+"ru": "Без кнопки X",
+"en": "Without X button"
+},
+"koʻrish": {
+"ru": "просмотр",
+"en": "view"
+},
+"bosish ·": {
+"ru": "нажатие ·",
+"en": "click ·"
+},
+"gacha": {
+"ru": "до",
+"en": "until"
+},
+"Hali reklama yoʻq.": {
+"ru": "Пока рекламы нет.",
+"en": "No ads yet."
+},
+"Kunlar boʻyicha": {
+"ru": "По дням",
+"en": "By days"
+},
+"koʻrish ·": {
+"ru": "просмотр ·",
+"en": "view ·"
+},
+"bosish": {
+"ru": "нажатие",
+"en": "click"
+},
+"Reklama va statistikasi oʻchadi. Davom etilsinmi?": {
+"ru": "Реклама и статистика будут удалены. Продолжить?",
+"en": "Ad and statistics will be removed. Continue?"
+},
+"Reklamani tahrirlash": {
+"ru": "Редактировать рекламу",
+"en": "Edit ad"
+},
+"Yangi reklama": {
+"ru": "Новая реклама",
+"en": "New ad"
+},
+"Reklama fayli (rasm yoki video)": {
+"ru": "Файл рекламы (изображение или видео)",
+"en": "Ad file (image or video)"
+},
+"required": {
+"ru": "обязательно",
+"en": "required"
+},
+"Hozirgi fayl saqlanadi, yangisini tanlasangiz almashtiriladi.": {
+"ru": "Текущий файл сохранится, при выборе нового будет заменён.",
+"en": "Current file will be kept, choosing a new one will replace it."
+},
+"Rasm: JPG, PNG, WEBP · 8 MB gacha. Video: MP4, WEBM · 60 MB gacha.": {
+"ru": "Изображение: JPG, PNG, WEBP · до 8 МБ. Видео: MP4, WEBM · до 60 МБ.",
+"en": "Image: JPG, PNG, WEBP · up to 8 MB. Video: MP4, WEBM · up to 60 MB."
+},
+"Bosilganda ochiladigan havola": {
+"ru": "Ссылка, открывающаяся при нажатии",
+"en": "Link opened on click"
+},
+"Tugmasiz reklama video tugaganda yoki rasm 10 soniyadan keyin oʻzi yopiladi.": {
+"ru": "Рекламное видео без кнопки закрывается автоматически после окончания или изображение через 10 секунд.",
+"en": "Ad video without a button closes automatically after finishing or image after 10 seconds."
+},
+"Qoʻshimcha (ixtiyoriy)": {
+"ru": "Дополнительно (необязательно)",
+"en": "Additional (optional)"
+},
+"Nomi (faqat sizga koʻrinadi)": {
+"ru": "Название (видно только вам)",
+"en": "Name (visible to you only)"
+},
+"Reklama beruvchi": {
+"ru": "Рекламодатель",
+"en": "Advertiser"
+},
+"Boshlanishi": {
+"ru": "Начало",
+"en": "Start"
+},
+"Tugashi": {
+"ru": "Конец",
+"en": "End"
+},
+"Koʻrish chegarasi (0: cheksiz)": {
+"ru": "Лимит просмотров (0: без ограничений)",
+"en": "View limit (0: unlimited)"
+},
+"Yuklanmoqda…": {
+"ru": "Загрузка…",
+"en": "Loading…"
+},
+"Dars eslatkichi": {
+"ru": "Напоминание о занятии",
+"en": "Lesson reminder"
+},
+"Koʻrsatish": {
+"ru": "Показать",
+"en": "Show"
+},
+"Yashirish": {
+"ru": "Скрыть",
+"en": "Hide"
+},
+"Kamida bitta bosqich yozing": {
+"ru": "Введите хотя бы один этап",
+"en": "Enter at least one step"
+},
+"Kirish — 5\nTakrorlash — 5\nYangi mavzu — 15\nMashq — 10\nXulosa — 5": {
+"ru": "Ввод — 5\nПовторение — 5\nНовая тема — 15\nУпражнение — 10\nИтоги — 5",
+"en": "Intro — 5\nReview — 5\nNew topic — 15\nExercise — 10\nSummary — 5"
+},
+"Har qatorga bitta bosqich, oxiriga daqiqasini yozing.": {
+"ru": "Для каждой строки укажите один этап и его длительность в минутах.",
+"en": "For each line, add one step and its duration in minutes."
+},
+"AI tuzsin": {
+"ru": "AI создаст",
+"en": "AI will create"
+},
+"ta kartochka doskada": {
+"ru": "карточка на доске",
+"en": "card on the board"
+},
+"Reja bajarildi ✓": {
+"ru": "План выполнен ✓",
+"en": "Plan completed ✓"
+},
+"Yakunlash": {
+"ru": "Завершить",
+"en": "Finish"
+},
+"Keyingi bosqich": {
+"ru": "Следующий этап",
+"en": "Next step"
+},
+"Dars mavzusi:": {
+"ru": "Тема занятия:",
+"en": "Lesson topic:"
+},
+"AI tuzyapti…": {
+"ru": "AI создаёт…",
+"en": "AI is creating…"
+},
+"bosqich ·": {
+"ru": "этап ·",
+"en": "step ·"
+},
+"kartochka": {
+"ru": "карточка",
+"en": "card"
+},
+"Tayyorlangan darslar": {
+"ru": "Подготовленные занятия",
+"en": "Prepared lessons"
+},
+"+ Darsni tayyorlash": {
+"ru": "+ Подготовить занятие",
+"en": "+ Prepare lesson"
+},
+"· oʻtilgan": {
+"ru": "· пройдено",
+"en": "· completed"
+},
+"▶ Darsni boshlash": {
+"ru": "▶ Начать занятие",
+"en": "▶ Start lesson"
+},
+"Koʻrish": {
+"ru": "Просмотр",
+"en": "View"
+},
+"Darsni oldindan tayyorlang": {
+"ru": "Подготовьте занятие заранее",
+"en": "Prepare the lesson in advance"
+},
+"Mavzu, oʻz maʼlumotlaringiz va kitobni bering. AI dars bosqichlarini va doskaga chiqadigan kartochkalarni tayyorlaydi. Darsda bitta tugma bilan boshlaysiz.": {
+"ru": "Укажите тему, свои материалы и книгу. AI подготовит этапы занятия и карточки для доски. На занятии всё запускается одной кнопкой.",
+"en": "Provide the topic, your materials and a book. AI will generate lesson steps and board cards. You start the lesson with a single button."
+},
+"Darsni tayyorlash": {
+"ru": "Подготовка занятия",
+"en": "Lesson preparation"
+},
+"AI dars bosqichlarini va har bosqichda doskaga chiqadigan kartochkalarni tayyorlaydi. Keyin hammasini tahrirlashingiz mumkin.": {
+"ru": "AI подготовит этапы занятия и карточки, появляющиеся на доске на каждом этапе. Затем их можно редактировать.",
+"en": "AI will generate lesson steps and board cards for each stage. You can edit everything afterwards."
+},
+"Masalan: Fotosintez": {
+"ru": "Например: Фотосинтез",
+"en": "Example: Photosynthesis"
+},
+"Mavzu *": {
+"ru": "Тема *",
+"en": "Topic *"
+},
+"Davomiyligi, daqiqa": {
+"ru": "Продолжительность, минут",
+"en": "Duration, minutes"
+},
+"Reja, konspekt, taʼriflar, misollar yoki matnni shu yerga tashlang. AI avvalo shularga tayanadi.": {
+"ru": "Перетащите сюда план, конспект, определения, примеры или текст. AI будет опираться на это.",
+"en": "Drop your plan, notes, definitions, examples or text here. AI will base on it."
+},
+"Maʼlumotlaringiz": {
+"ru": "Ваши данные",
+"en": "Your information"
+},
+"Kitob va fayllar": {
+"ru": "Книга и файлы",
+"en": "Book and files"
+},
+"Shu dars uchun kitob yoki fayl yuklang": {
+"ru": "Загрузите книгу или файл для этого занятия",
+"en": "Upload a book or file for this lesson"
+},
+"PDF, Word yoki matn · 15 MB gacha · dars tayyor boʻlgach oʻchiriladi": {
+"ru": "PDF, Word или текст · до 15 МБ · удаляется после подготовки занятия",
+"en": "PDF, Word or text · up to 15 MB · deleted after lesson is prepared"
+},
+"AI darsni tayyorlasin": {
+"ru": "AI подготовит занятие",
+"en": "AI will prepare the lesson"
+},
+"AI tayyorlayapti…": {
+"ru": "AI готовит…",
+"en": "AI is preparing…"
+},
+"Dars tayyor": {
+"ru": "Занятие готово",
+"en": "Lesson ready"
+},
+"Qayta tayyorlash": {
+"ru": "Переподготовить",
+"en": "Re‑prepare"
+},
+"Bosqich nomi": {
+"ru": "Название этапа",
+"en": "Step name"
+},
+"Daqiqa": {
+"ru": "Минуты",
+"en": "Minutes"
+},
+"Bosqichni oʻchirish": {
+"ru": "Удалить этап",
+"en": "Delete step"
+},
+"Oʻzingizga eslatma": {
+"ru": "Личная заметка",
+"en": "Personal note"
+},
+"Kartochkani olib tashlash": {
+"ru": "Удалить карточку",
+"en": "Remove card"
+},
+"Bu bosqichda kartochka yoʻq: darsda gapirganingizda AI chizadi.": {
+"ru": "На этом этапе нет карточки: AI рисует, когда вы говорите.",
+"en": "No card at this step: AI draws while you speak."
+},
+"Kamida bitta bosqich qoladi": {
+"ru": "Остался хотя бы один этап",
+"en": "At least one step must remain"
+},
+"Bosqich va kartochkalar yangilanadi. Yana bosing": {
+"ru": "Этапы и карточки обновлены. Нажмите снова",
+"en": "Steps and cards updated. Tap again"
+},
+"Qayta tayyorlandi": {
+"ru": "Переподготовлен",
+"en": "Re‑prepared"
+},
+"Reja oʻchirildi": {
+"ru": "План удалён",
+"en": "Plan deleted"
+},
+"Doskadagi hozirgi dars tozalanib, «": {
+"ru": "Текущий урок на доске очищен, «",
+"en": "Current board lesson cleared, «"
+},
+"» boshlanadi. Davom etilsinmi?": {
+"ru": "» будет начат. Продолжить?",
+"en": "» will start. Continue?"
+},
+"Bugungi mavzu: «": {
+"ru": "Тема дня: «",
+"en": "Today's topic: «"
+},
+"» doskaga oʻtkazildi": {
+"ru": "» перенесена на доску",
+"en": "» moved to the board"
+},
+"Tayyor darslaringiz:": {
+"ru": "Ваши готовые уроки:",
+"en": "Your prepared lessons:"
+},
+"Doska sahifalari": {
+"ru": "Страницы доски",
+"en": "Board pages"
+},
+"Doska koʻrinishi va kartochkalar joylashuvi": {
+"ru": "Вид доски и расположение карточек",
+"en": "Board view and card layout"
+},
+"Masalan: Fotosintez qaysi darsda tushuntirilgan?": {
+"ru": "Пример: в каком уроке объяснялась фотосинтез?",
+"en": "Example: Which lesson covered photosynthesis?"
+},
+"Efir": {
+"ru": "Эфир",
+"en": "Live"
+},
+"Baza": {
+"ru": "База",
+"en": "Base"
+},
+"Panel": {
+"ru": "Панель",
+"en": "Panel"
+},
+"Tizim boshqaruvi va reklama": {
+"ru": "Управление системой и реклама",
+"en": "System management and ads"
+},
+"Ilovaga qaytish": {
+"ru": "Вернуться в приложение",
+"en": "Return to app"
+},
+"ASISTA boshqaruv": {
+"ru": "Управление ASISTA",
+"en": "ASISTA control"
+},
+"Boshqaruv paneli": {
+"ru": "Панель управления",
+"en": "Control panel"
+},
+") or": {
+"ru": ") или",
+"en": ") or"
+},
+"Akkauntingiz bloklangan. Rahbariyatga murojaat qiling": {
+"ru": "Ваш аккаунт заблокирован. Обратитесь к руководству",
+"en": "Your account is blocked. Contact administration"
+},
+"Bitta dars uchun koʻpi bilan 10 ta fayl": {
+"ru": "Для одного урока не более 10 файлов",
+"en": "Up to 10 files per lesson"
+},
+"Reja topilmadi": {
+"ru": "План не найден",
+"en": "Plan not found"
+},
+"Dars mavzusini yozing": {
+"ru": "Введите тему урока",
+"en": "Enter lesson topic"
+},
+"Koʻpi bilan 100 ta reja. Eskilarini oʻchiring": {
+"ru": "До 100 планов. Удалите старые",
+"en": "Up to 100 plans. Delete old ones"
+},
+"AI reja tuza olmadi, qayta urinib koʻring": {
+"ru": "AI не смог создать план, попробуйте снова",
+"en": "AI couldn't create a plan, try again"
+},
+"Mavzu va kamida bitta bosqich kerak": {
+"ru": "Требуются тема и минимум один этап",
+"en": "Topic and at least one step required"
+},
+"Profil topilmadi": {
+"ru": "Профиль не найден",
+"en": "Profile not found"
+},
+"Bu boʻlim faqat tizim egasi uchun": {
+"ru": "Этот раздел только для владельца системы",
+"en": "This section is for system owner only"
+},
+"Fayl 60 MB dan katta boʻlmasin": {
+"ru": "Файл не должен превышать 60 MB",
+"en": "File must not exceed 60 MB"
+},
+"Fayl oʻqilmadi. Rasm (JPG, PNG, WEBP) yoki video (MP4, WEBM) yuklang": {
+"ru": "Файл не прочитан. Загрузите изображение (JPG, PNG, WEBP) или видео (MP4, WEBM)",
+"en": "File could not be read. Upload an image (JPG, PNG, WEBP) or video (MP4, WEBM)"
+},
+"Tizim egasini oʻzgartirib boʻlmaydi": {
+"ru": "Невозможно изменить владельца системы",
+"en": "System owner cannot be changed"
+},
+"Foydalanuvchi topilmadi": {
+"ru": "Пользователь не найден",
+"en": "User not found"
+},
+"Sarlavha va kimga ekanini kiriting": {
+"ru": "Введите заголовок и получателя",
+"en": "Enter title and recipient"
+},
+"Ulanish blok tugashi bilan yopiladi: sqlite3 ning oʻz `with` i faqat commit/rollback qiladi, fayl esa ochiq qolib ketardi.": {
+"ru": "Соединение закрывается при блокировке: у sqlite3 свой `with` только commit/rollback, файл оставался открытым",
+"en": "Connection ends when blocked: sqlite3's `with` only does commit/rollback, otherwise the file stays open"
+},
+"soʻrovini rasm kartochkasiga aylantiradi (cards ichida rasm boʻlmasa).": {
+"ru": "преобразует запрос в карточку‑изображение (если внутри cards нет изображения)",
+"en": "converts the query to an image card (if no image inside cards)"
+},
+"Oʻqituvchi tanlagan doska koʻrinishi va joylashuvi (faqat maʼlum qiymatlar).": {
+"ru": "Вид и расположение доски, выбранные учителем (только определённые значения)",
+"en": "Board view and layout selected by teacher (specific values only)"
+},
+"Dars uchun yuklangan kitob/fayllar reja tuzilgach yoki reja oʻchirilganda oʻchiriladi (kutubxonadagilar emas).": {
+"ru": "Книги/файлы, загруженные для урока, удаляются вместе с планом или при его удалении (не из библиотеки)",
+"en": "Books/files uploaded for a lesson are deleted when the plan is created or deleted (not from library)"
+},
+"Ustoz maʼlumoti": {
+"ru": "Информация о преподавателе",
+"en": "Teacher information"
+},
+"Oʻqituvchi shu matnni doskaga chizish uchun ataylab yubordi. Kamida 1 ta kartochka qaytar (savol boʻlsa javobini).": {
+"ru": "Учитель специально отправил этот текст на доску. Верните минимум одну карточку (если вопрос — ответ)",
+"en": "Teacher deliberately sent this text to the board. Return at least one card (answer if it's a question)"
+},
+"cards boʻsh boʻlmasin.": {
+"ru": "cards не должны быть пустыми",
+"en": "cards must not be empty"
+},
+"Oʻzbek tilidagi dars.": {
+"ru": "Урок на узбекском языке",
+"en": "Lesson in Uzbek"
+},
+"Bitta talaba oqimi. Navbat yoʻq: uygʻonganda doskaning eng oxirgi holati yuboriladi (sekin telefon eskirib qolmaydi).": {
+"ru": "Один поток студента. Нет очереди: при пробуждении отправляется последнее состояние доски (медленно, телефон не устареет)",
+"en": "Single student stream. No queue: on wake‑up the latest board state is sent (slow, phone won’t become outdated)"
+},
+"Koʻpi bilan 5 soniyada bir marta yozadi, lekin oxirgi oʻzgarish ham albatta yoziladi.": {
+"ru": "Записывает не более одного раза каждые 5 секунд, но последнее изменение обязательно сохраняется",
+"en": "Writes at most once every 5 seconds, but the final change is always saved"
+},
+"Oʻqituvchining ochiq efiri (sahifa yangilansa yoki boshqa oynadan davom ettirish uchun).": {
+"ru": "Открытый эфир учителя (при обновлении страницы или для продолжения в другом окне)",
+"en": "Teacher's open live (when page refreshes or to continue in another window)"
+},
+"Uxlab qolgan telefon (ochiq, lekin oʻqimayotgan ulanish) oqimni abadiy ushlab turmasin.": {
+"ru": "Уснувший телефон (открыт, но без активного потока) не должен удерживать поток бесконечно",
+"en": "Sleeping phone (open but no active stream) should not hold the stream forever"
+},
+"talaba oʻqimayapti": {
+"ru": "Студент не читает",
+"en": "Student not reading"
+},
+"Faqat aʼzolar": {
+"ru": "Только члены",
+"en": "Members only"
+},
+"Taʼrif": {
+"ru": "Описание",
+"en": "Description"
+},
+"Koʻrish va bosish: bitta qurilma bir daqiqada bittadan sanaladi.": {
+"ru": "Просмотры и клики: одно устройство считается один раз в минуту",
+"en": "Views and clicks: one device counts once per minute"
+},
+"reklama oʻchirildi": {
+"ru": "реклама удалена",
+"en": "ad removed"
+},
+"oʻchirildi (hammasi)": {
+"ru": "удалено (все)",
+"en": "deleted (all)"
+},
+"dars oʻchirildi": {
+"ru": "урок удалён",
+"en": "lesson deleted"
+},
+"Reklama koʻrilgan vaqt": {
+"ru": "Время просмотра рекламы",
+"en": "Ad view time"
+},
+"Jami koʻrilgan vaqt": {
+"ru": "Общее время просмотра",
+"en": "Total view time"
+},
+"Oʻrtacha koʻrish vaqti": {
+"ru": "Среднее время просмотра",
+"en": "Average view time"
+},
+"bosish · jami": {
+"ru": "нажатий · всего",
+"en": "clicks · total"
+},
+"· oʻrtacha": {
+"ru": "· среднее",
+"en": "· average"
+},
+"Rasm necha soniya koʻrinsin": {
+"ru": "Сколько секунд показывать изображение",
+"en": "How many seconds the image should be shown"
+},
+"Video tugaganda, rasm shu vaqtdan keyin oʻzi yopiladi. Foydalanuvchi faqat X tugmasi bilan yopa oladi.": {
+"ru": "Когда видео заканчивается, изображение автоматически закрывается. Пользователь может закрыть его только кнопкой X",
+"en": "When the video ends, the image automatically closes. The user can only close it with the X button"
 }
 }

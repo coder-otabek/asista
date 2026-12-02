@@ -40,21 +40,48 @@ function cardHTML(c){return'<div class="vc" data-k="'+esc(c.type)+'"><header><sp
 /* doska koʻrinishi (skin) va kartochkalar joylashuvi (grid): oʻqituvchi tanlaydi, talabada ham shunday chiqadi */
 const WB_SKINS=[["oddiy","Oddiy doska"],["gologramma","Gologramma"],["bor","Boʻr doska"],["daftar","Daftar"],["toza","Toza ekran"]];
 const WB_GRIDS=[["avto","Avto"],["bir","Bitta ustun"],["ikki","Ikki ustun"],["uch","Uch ustun"],["diqqat","Oxirgisi katta"],["konspekt","Konspekt yonda"]];
-function wbLook(v){v=v||{};const ok=(l,k)=>l.some(x=>x[0]===k)?k:l[0][0];return{skin:ok(WB_SKINS,v.skin),grid:ok(WB_GRIDS,v.grid)}}
-function setLook(el,v,wrap){if(!el)return;v=wbLook(v);[el,wrap].forEach(n=>{if(!n)return;if(n.dataset.skin!==v.skin)n.dataset.skin=v.skin});if(el.dataset.grid!==v.grid)el.dataset.grid=v.grid}
-const lookAttr=b=>{const v=wbLook(b&&b.layout);return' data-skin="'+v.skin+'" data-grid="'+v.grid+'"'};
+/* doska shrifti: "avto" — skin oʻzi tanlaydi (Toza ekran — oddiy, qolganlari — qoʻlyozma) */
+const WB_FONTS=[["avto","Avto",""],["qol","Qoʻlyozma","Caveat:wght@500;700"],["bola","Bolalar","Pangolin"],["oddiy","Oddiy","Onest:wght@400;600;700"],["kitob","Kitob","Lora:wght@500;700"],["yumaloq","Yumaloq","Comfortaa:wght@500;700"],["kod","Kod","JetBrains+Mono:wght@500;700"]];
+const fontCSS=f=>{const x=WB_FONTS.find(y=>y[0]===f);if(!x||!x[2]||document.getElementById("wbf-"+f))return;const l=document.createElement("link");l.id="wbf-"+f;l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family="+x[2]+"&display=swap";document.head.appendChild(l)};
+function wbLook(v){v=v||{};const ok=(l,k)=>l.some(x=>x[0]===k)?k:l[0][0];return{skin:ok(WB_SKINS,v.skin),grid:ok(WB_GRIDS,v.grid),font:ok(WB_FONTS,v.font)}}
+function setLook(el,v,wrap){if(!el)return;v=wbLook(v);fontCSS(v.font);[el,wrap].forEach(n=>{if(!n)return;if(n.dataset.skin!==v.skin)n.dataset.skin=v.skin;if(n.dataset.font!==v.font)n.dataset.font=v.font});if(el.dataset.grid!==v.grid)el.dataset.grid=v.grid}
+const lookAttr=b=>{const v=wbLook(b&&b.layout);fontCSS(v.font);return' data-skin="'+v.skin+'" data-grid="'+v.grid+'" data-font="'+v.font+'"'};
 /* butun doska holatini HTML ga aylantiradi */
 function boardHTML(b){b=b||{};const cards=(b.cards||[]).filter(c=>c.type!=="supply_demand");
   return(b.topic?'<div class="wbt">'+esc(b.topic)+"</div>":"")+(b.sd?'<div class="vc" id="sdv"><header><span>Talab va taklif grafigi</span></header>'+sdSVG(b.sd)+"</div>":"")+cards.map(cardHTML).join("")+
     ((b.notes||[]).length?'<div class="vc nb"><header><span>Muhim fikrlar</span></header><div class="notes">'+b.notes.map(n=>'<div class="note">'+esc(n)+"</div>").join("")+"</div></div>":"")}
 
-/* reklama: joyiga mos bittasini koʻrsatadi; jonli dars paytida chiqmaydi */
-async function adSlot(box,place,sid){try{if(!box||!box.isConnected)return;const r=await fetch("/asista/api/public/ad?place="+place);const a=(await r.json()).ad;if(!a||!box.isConnected||!/^https?:\/\//.test(a.link))return;
-  box.querySelectorAll(":scope>.adbox").forEach(n=>n.remove());const el=document.createElement("a");el.className="card adbox noprint";el.href=a.link;el.target="_blank";el.rel="sponsored noopener noreferrer";
-  el.innerHTML=(a.image?'<img src="'+esc(a.image)+'" alt="">':"")+"<span><small>Reklama</small><b>"+esc(a.title)+"</b>"+(a.text?"<em>"+esc(a.text)+"</em>":"")+"</span>";box.append(el);
-  const hit=k=>fetch("/asista/api/public/ad/"+a.id+"/"+k,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({sid})}).catch(()=>{});
-  el.addEventListener("click",()=>hit("click"));
-  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();hit("view")}},{threshold:.5});io.observe(el)}catch(_){}}
+/* reklama: sayt ochilganda popup (rasm yoki video). Faqat X tugmasi bilan yopiladi (Esc/orqaga yopmaydi — orqaga ilovadan chiqaradi);
+   video tugaganda, rasm belgilangan vaqtdan (odatiy 15 s) keyin oʻzi yopiladi. Yopilgach shu sessiyada (refreshda ham) qayta chiqmaydi;
+   yopilmasdan chiqib ketilsa — qayta kirganda yana chiqadi. Bir nechta reklama boʻlsa, har kirishda boshqasi (qurilma koʻrganlari eslab qolinadi). */
+(function(){const ah=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const K="asista_ad_done";
+  let done=false;try{done=!!sessionStorage.getItem(K)}catch(_){done=true}
+  if(done||/\/admin/.test(location.pathname))return;
+  const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(_){}};
+  let sid=ls("asista_adsid")||"";if(!sid){sid="v"+Math.random().toString(36).slice(2,12);ls("asista_adsid",sid)}
+  let seen=[];try{seen=JSON.parse(ls("asista_ad_seen")||"[]").filter(Number.isInteger).slice(-50)}catch(_){}
+  fetch("/asista/api/public/ad?seen="+seen.join(",")).then(r=>r.json()).then(({ad:a})=>{if(!a||!a.media||!/^https?:\/\//.test(a.link))return;
+    const hit=k=>fetch("/asista/api/public/ad/"+a.id+"/"+k,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({sid})}).catch(()=>{});
+    const ov=document.createElement("div");ov.className="adpop";ov.setAttribute("role","dialog");ov.setAttribute("aria-modal","true");ov.setAttribute("aria-label","Reklama");
+    const media=a.kind==="video"?'<video src="'+ah(a.media)+'" autoplay muted playsinline></video>':'<img src="'+ah(a.media)+'" alt="'+ah(a.title||"Reklama")+'">';
+    ov.innerHTML='<div class="adpop-box"><a href="'+ah(a.link)+'" target="_blank" rel="sponsored noopener noreferrer" class="adpop-m">'+media+'</a>'+
+      (a.closable?'<button type="button" class="adpop-x" aria-label="Yopish" title="Yopish"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>':"")+'<small class="adpop-l">Reklama</small></div>';
+    /* ekranda turgan vaqt (soniya) — hisobot uchun; boshqa varaqqa oʻtilgan vaqt sanalmaydi */
+    let t0=0,acc=0,sent=false;const vis=()=>{if(!t0)return;if(document.hidden){if(t0>0)acc+=Date.now()-t0;t0=-1}else if(t0===-1)t0=Date.now()};
+    const sendTime=()=>{if(sent||!t0)return;sent=true;if(t0>0)acc+=Date.now()-t0;document.removeEventListener("visibilitychange",vis);
+      const body=JSON.stringify({sid,s:Math.round(acc/1000)});try{if(navigator.sendBeacon&&navigator.sendBeacon("/asista/api/public/ad/"+a.id+"/time",new Blob([body],{type:"application/json"})))return}catch(_){}
+      fetch("/asista/api/public/ad/"+a.id+"/time",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body}).catch(()=>{})};
+    addEventListener("pagehide",sendTime);
+    let shut=false,timer=0;const close=()=>{if(shut)return;shut=true;clearTimeout(timer);sendTime();try{sessionStorage.setItem(K,"1")}catch(_){}
+      ov.classList.remove("on");setTimeout(()=>ov.remove(),300)};
+    ov.querySelector(".adpop-m").addEventListener("click",()=>hit("click"));
+    if(a.closable)ov.querySelector(".adpop-x").onclick=close;
+    const ready=()=>{if(shut||ov.isConnected)return;document.body.appendChild(ov);requestAnimationFrame(()=>ov.classList.add("on"));hit("view");
+      ls("asista_ad_seen",JSON.stringify([...seen.filter(x=>x!==a.id),a.id].slice(-50)));
+      t0=document.hidden?-1:Date.now();document.addEventListener("visibilitychange",vis);
+      const v=ov.querySelector("video");if(v){v.addEventListener("ended",close);v.addEventListener("error",close)}else timer=setTimeout(close,(a.show_secs||15)*1000)};
+    const m=document.createElement(a.kind==="video"?"video":"img");if(a.kind==="video"){m.preload="auto";m.muted=true;m.oncanplay=ready}else m.onload=ready;m.src=a.media;
+    setTimeout(()=>{if(!ov.isConnected&&!shut)ready()},6000)}).catch(()=>{})})();
 
 /* doska oʻlchami qatʼiy: toʻlsa eng eski kartochkalar (va eski fikrlar) yuqoridan oʻchib boradi.
    Maʼlumot oʻchmaydi, faqat koʻrinmaydi: arxiv va konspektda hammasi qoladi. */
@@ -74,5 +101,5 @@ function boardSize(el,full){if(document.body.matches(".pj,.spj")){el.style.remov
 function boardAuto(el,full){if(!el||el._fit)return;el._fit=1;el.classList.add("wbfit");let q=0,rs=false;
   const run=r=>{rs=rs||r;if(q)return;q=requestAnimationFrame(()=>{q=0;const x=rs;rs=false;boardSize(el,full);boardFit(el,x)})};
   const gone=r=>[...r.removedNodes].some(n=>n.nodeType===1&&(n.matches(".vc,.note")||n.querySelector(".vc,.note")));
-  new MutationObserver(m=>run(m.some(r=>r.type==="attributes"||gone(r)))).observe(el,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["hidden","data-grid","data-skin"]});
+  new MutationObserver(m=>run(m.some(r=>r.type==="attributes"||gone(r)))).observe(el,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:["hidden","data-grid","data-skin","data-font"]});
   new ResizeObserver(()=>run(true)).observe(el);addEventListener("resize",()=>run(true));el.addEventListener("load",()=>run(false),true);run(true)}

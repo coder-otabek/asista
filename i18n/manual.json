@@ -362,5 +362,101 @@
  "oʻtilgan": {
   "ru": "проведён",
   "en": "taught"
+ },
+ "oʻchiq": {
+  "ru": "выключена",
+  "en": "off"
+ },
+ "soat": {
+  "ru": "ч",
+  "en": "h"
+ },
+ "daqiqadan beri ishlayapti · baza": {
+  "ru": "мин в работе · база",
+  "en": "min uptime · database"
+ },
+ "Rahbar qilish": {
+  "ru": "Назначить руководителем",
+  "en": "Make leader"
+ },
+ "Rahbarlikni olish": {
+  "ru": "Снять с руководства",
+  "en": "Remove leader role"
+ },
+ "Tugmasiz reklama video tugaganda yoki rasm 10 soniyadan keyin oʻzi yopiladi.": {
+  "ru": "Без кнопки реклама закроется сама: видео — по окончании, изображение — через 10 секунд.",
+  "en": "Without the button the ad closes by itself: a video when it ends, an image after 10 seconds."
+ },
+ "ta kartochka doskada": {
+  "ru": "карт. на доске",
+  "en": "cards on the board"
+ },
+ "Bolalar": {
+  "ru": "Детский",
+  "en": "Kids"
+ },
+ "Yumaloq": {
+  "ru": "Округлый",
+  "en": "Rounded"
+ },
+ "Kitob": {
+  "ru": "Книжный",
+  "en": "Book"
+ },
+ "Oddiy": {
+  "ru": "Обычный",
+  "en": "Plain"
+ },
+ "dars · oxirgi kirish": {
+  "ru": "уроков · последний вход",
+  "en": "lessons · last login"
+ },
+ "soʻm": {
+  "ru": "сум",
+  "en": "UZS"
+ },
+ "Reklama": {
+  "ru": "Реклама",
+  "en": "Ad"
+ },
+ "\" autoplay muted playsinline": null,
+ "loop": null,
+ "opacity .25s": null,
+ "translate(": null,
+ "required": null,
+ "Pangolin": null,
+ ") or": null,
+ "Ulanish blok tugashi bilan yopiladi: sqlite3 ning oʻz `with` i faqat commit/rollback qiladi, fayl esa ochiq qolib ketardi.": null,
+ "Yopish (X) tugmasi chiqsin": {
+  "ru": "Показывать кнопку закрытия (X)",
+  "en": "Show the close (X) button"
+ },
+ "1000 koʻrish narxi, soʻm": {
+  "ru": "Цена за 1000 показов, сум",
+  "en": "Price per 1000 views, UZS"
+ },
+ "1 bosish narxi, soʻm": {
+  "ru": "Цена за 1 клик, сум",
+  "en": "Price per click, UZS"
+ },
+ "Video tugaganda, rasm shu vaqtdan keyin oʻzi yopiladi. Foydalanuvchi faqat X tugmasi bilan yopa oladi.": {
+  "ru": "Видео закрывается само по окончании, изображение — через это время. Пользователь может закрыть рекламу только кнопкой X.",
+  "en": "A video closes by itself when it ends, an image after this time. Users can close the ad only with the X button."
+ },
+ "rahbar": {
+  "ru": "руководитель",
+  "en": "leader"
+ },
+ "Rasm necha soniya koʻrinsin": {
+  "ru": "Сколько секунд показывать изображение",
+  "en": "Image display time, seconds"
+ },
+ "gap ·": {
+  "ru": "фраз ·",
+  "en": "lines ·"
+ },
+ "fotosintez": {
+  "ru": "фотосинтез",
+  "en": "photosynthesis"
  }
 }

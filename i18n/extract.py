@@ -31,13 +31,13 @@ found = {}
 def add(s, src):
     k = keep(s)
     if k: found.setdefault(k, src)
-for f in ["app.js", "student.js", "account.js", "board.js", "pwa.js", "lens.js", "fx.js"]:
+for f in ["app.js", "student.js", "account.js", "board.js", "pwa.js", "lens.js", "fx.js", "admin.js", "plan.js", "plans.js"]:
     for m in LIT.finditer(open(W + f).read()):
         lit = next(g for g in m.groups() if g is not None)
         keep.frag = bool(re.match(r"^[\s·+:(]|.*[\s·:(]$", lit)) or bool(re.search(r"(^|>)[^<]*\s$", lit))
         for s in segs(lit): add(s, f)
         keep.frag = False
-for f in ["index.html", "student.html", "404.html"]:
+for f in ["index.html", "student.html", "404.html", "admin.html"]:
     t = open(W + f).read()
     body = re.sub(r"<style.*?</style>", "", t, flags=re.S)
     scripts = re.findall(r"<script>(.*?)</script>", body, re.S)
@@ -47,7 +47,7 @@ for f in ["index.html", "student.html", "404.html"]:
     for sc in scripts:
         for m in LIT.finditer(sc):
             for s in segs(next(g for g in m.groups() if g is not None)): add(s, f)
-srv = open("/opt/asista/server.py").read()
+srv = open("/opt/asista/server.py").read() + "\n" + open("/opt/asista/control.py").read()
 for m in re.finditer(r'(?:err|AIError|web\.json_response|notify|\"note\"|\"title\"|\"body\"|\"name\")[^\n]*', srv):
     for mm in re.finditer(r'f?"((?:[^"\\\n]|\\.)*)"', m.group(0)):
         for s in re.split(r"\{[^}]*\}", mm.group(1)): add(s, "server.py")
