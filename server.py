@@ -48,8 +48,14 @@ _load_env()
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
 LLM_MODEL = os.environ.get("LLM_MODEL", "openai/gpt-oss-120b")
 STT_MODEL = os.environ.get("STT_MODEL", "whisper-large-v3")
+# nutqni tanish: "local" — /opt/asr xizmati (oʻzbekchaga oʻqitilgan Whisper, serverning oʻzida); "groq" — eski yoʻl
+STT_PROVIDER = os.environ.get("STT_PROVIDER", "local")
+STT_URL = os.environ.get("STT_URL", "http://127.0.0.1:8131/stt")
 PORT = int(os.environ.get("PORT", "8096"))
 GROQ_URL = "https://api.groq.com/openai/v1"
+# matn AI: "groq" (hozirgi) yoki "ollama" (serverning oʻzida, masalan LLM_MODEL=qwen3:8b) — faqat .env da almashtiriladi
+LLM_PROVIDER = os.environ.get("LLM_PROVIDER", "groq")
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434")
 COOKIE = "asista_sid"
 SESSION_DAYS = 30
 
@@ -362,9 +368,32 @@ def uz_deep(v):
     return v
 
 
+async def llm_local(app, system, user, max_tokens, temperature):
+    """Ollama (lokal). JSON rejimida; qwen3 ning "oʻylash" qismi oʻchiriladi — tezroq."""
+    payload = {"model": LLM_MODEL, "stream": False, "format": "json", "keep_alive": "30m",
+               "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+               "options": {"temperature": temperature, "num_predict": max_tokens, "num_ctx": 8192},
+               **({"think": False} if LLM_MODEL.startswith("qwen3") else {})}
+    for attempt in range(3):
+        try:
+            async with app["http"].post(f"{OLLAMA_URL}/api/chat", json=payload,
+                                        timeout=aiohttp.ClientTimeout(total=120)) as r:
+                data = await r.json(content_type=None)
+                if r.status != 200:
+                    raise AIError(str(data.get("error") or f"HTTP {r.status}"))
+                return json.loads(data["message"]["content"])
+        except (aiohttp.ClientError, asyncio.TimeoutError, json.JSONDecodeError, KeyError) as e:
+            log.warning("lokal LLM xato (%s): %s", attempt, e)
+            await asyncio.sleep(1)
+    raise AIError("AI javob bermadi, qayta urinib koʻring")
+
+
 async def llm_json(app, system, user, max_tokens=1800, temperature=0.4):
     lang = LANG.get()
     system = system + (LANG_RULE.get(lang) or UZ_ALIFBO)
+    if LLM_PROVIDER == "ollama":
+        res = await llm_local(app, system, user, max_tokens, temperature)
+        return uz_deep(res) if lang == "uz" else res
     if not GROQ_KEY:
         raise AIError("AI kaliti sozlanmagan")
     payload = {
@@ -866,7 +895,7 @@ async def delete_plan(request):
 
 # ---------------- AI handlers ----------------
 async def health(request):
-    return web.json_response({"ok": True, "ai": bool(GROQ_KEY), "model": LLM_MODEL})
+    return web.json_response({"ok": True, "ai": LLM_PROVIDER == "ollama" or bool(GROQ_KEY), "model": LLM_MODEL})
 
 
 async def analyze(request):
@@ -975,10 +1004,29 @@ STT_LANG = {"uz-UZ": "uz", "ru-RU": "ru", "en-US": "en"}
 STT_JUNK = {"", "rahmat", "subtitr", "продолжение следует", "thank you", "спасибо", "субтитры"}
 
 
+async def stt_local(app, audio, ctype, lang, prompt):
+    """Lokal asr xizmati (127.0.0.1:8131). Matn yoki xato boʻlsa None."""
+    form = aiohttp.FormData()
+    form.add_field("audio", audio, filename="chunk", content_type=ctype.split(";")[0])
+    form.add_field("lang", lang)
+    if prompt:
+        form.add_field("prompt", prompt)
+    try:
+        async with app["http"].post(STT_URL, data=form, timeout=aiohttp.ClientTimeout(total=60)) as r:
+            data = await r.json(content_type=None)
+            if r.status != 200:
+                log.warning("asr HTTP %s: %s", r.status, data)
+                return None
+    except (aiohttp.ClientError, asyncio.TimeoutError, json.JSONDecodeError) as e:
+        log.warning("asr xizmati javob bermadi: %s", e)
+        return None
+    return (data.get("text") or "").strip()
+
+
 async def stt(request):
     if limited(request, 40, "stt", key=uid(request)):
         return err("Juda koʻp soʻrov", 429)
-    if not GROQ_KEY:
+    if STT_PROVIDER != "local" and not GROQ_KEY:
         return err("AI kaliti sozlanmagan", 503)
     reader = await request.multipart()
     audio, lang, prompt, ctype = None, "uz", "", "audio/webm"
@@ -992,6 +1040,15 @@ async def stt(request):
             prompt = (await part.text())[:400]
     if not audio or len(audio) < 2000:
         return web.json_response({"text": ""})
+    if STT_PROVIDER == "local":
+        text = await stt_local(request.app, audio, ctype, lang, prompt)
+        if text is None:
+            return err("Nutqni tanib boʻlmadi", 502)
+        if lang == "uz":
+            text = uz_norm(text)
+        if text.lower().strip(" .!") in STT_JUNK:
+            text = ""
+        return web.json_response({"text": text[:1].upper() + text[1:]})
     ext = "ogg" if "ogg" in ctype else "mp4" if "mp4" in ctype else "webm"
     form = aiohttp.FormData()
     form.add_field("file", audio, filename=f"chunk.{ext}", content_type=ctype.split(";")[0])

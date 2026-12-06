@@ -360,7 +360,7 @@ async def overview(request):
         log_rows = [dict(r) for r in con.execute("SELECT a.action, a.info, a.created, u.login FROM audit a LEFT JOIN users u ON u.id=a.user_id ORDER BY a.id DESC LIMIT 40")]
     bk = sorted((H.BASE / "data" / "backups").glob("*"), key=lambda p: p.stat().st_mtime)
     du = shutil.disk_usage(H.BASE)
-    out["system"] = {"up": round(now - START), "ai": bool(H.GROQ_KEY), "model": H.LLM_MODEL, "db_mb": round(H.DB_PATH.stat().st_size / 1e6, 1),
+    out["system"] = {"up": round(now - START), "ai": H.LLM_PROVIDER == "ollama" or bool(H.GROQ_KEY), "model": H.LLM_MODEL, "db_mb": round(H.DB_PATH.stat().st_size / 1e6, 1),
                      "disk_free_gb": round(du.free / 1e9), "fds": len(os.listdir("/proc/self/fd")), "backup": bk[-1].stat().st_mtime if bk else None}
     out["live"] = [{"code": c, "teacher": r["teacher"], "viewers": len(r["subs"]), "topic": r["state"].get("board", {}).get("topic", ""),
                     "updated": r["updated"]} for c, r in H.LIVE.items()]
